@@ -1,0 +1,53 @@
+# ---------------------------------------------------------------------------
+# Environments, caches and build artefacts
+# ---------------------------------------------------------------------------
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+scripts/tables/node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# Editor and assistant settings
+.vscode/
+.idea/
+.claude/
+
+# Office lock files
+~$*
+
+# ---------------------------------------------------------------------------
+# Credentials and local configuration (none are used, kept as a safeguard)
+# ---------------------------------------------------------------------------
+.env
+.env.*
+*.pem
+*.key
+*.p12
+credentials*.json
+secrets*.json
+
+# ---------------------------------------------------------------------------
+# Data
+# The raw PIHPS file (about 105 MB) exceeds the GitHub size limit.
+# The compressed copy data/raw/pihps_daily.csv.gz is tracked instead.
+# ---------------------------------------------------------------------------
+data/raw/pihps_daily.csv
+
+# ---------------------------------------------------------------------------
+# Not for redistribution
+# - Scopus exports and derived reference lists contain licensed metadata and abstracts
+# - the journal template belongs to the publisher
+# - manuscript drafts and internal working notes are not part of the public record
+# ---------------------------------------------------------------------------
+references/*
+!references/VERIFIKASI_TANGGAL.md
+scripts/refs/
+manuscript/
+outputs/**/RINGKASAN_*.md
+
+.git-sha256-backup/

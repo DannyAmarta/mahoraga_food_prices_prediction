@@ -1,0 +1,6 @@
+komoditas,n_hari,missing_%,missing_beruntun_maks,mean,std,min,max,max/min,CV_%,volatilitas_harian_%,kurtosis_return,ADF_p_log_level,KPSS_p_log_level,ADF_p_return
+Beras Medium I,2309,3.38,6,13333,1807,11600.0,16700.0,1.44,13.6,0.23,13.8,0.991,0.01,0.0
+Bawang Merah,2309,3.38,6,37357,7922,21450.0,64800.0,3.02,21.2,1.11,44.4,0.0,0.01,0.0
+Cabai Merah Keriting,2309,3.46,6,46265,12229,25500.0,90350.0,3.54,26.4,2.36,19.7,0.022,0.01,0.0
+Minyak Goreng Curah,2309,3.59,6,15299,2991,11050.0,20750.0,1.88,19.5,0.35,65.8,0.831,0.01,0.0
+Cabai Rawit Merah,2309,3.38,6,57647,17203,30500.0,105450.0,3.46,29.8,2.59,7.9,0.007,0.01,0.0

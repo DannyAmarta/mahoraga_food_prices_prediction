@@ -1,0 +1,41 @@
+commodity,method,n,IS_method,IS_DtACI,selisih_IS,DM,p,p_holm,kesimpulan
+Bawang Merah,ACI,1703,3.7733,3.7493,0.0239,1.686,0.092,0.4599,tidak berbeda signifikan
+Bawang Merah,ACI-VS,1703,3.9328,3.7493,0.1835,2.432,0.0151,0.095,tidak berbeda signifikan
+Bawang Merah,DtACI-VS,1703,3.9376,3.7493,0.1883,2.4711,0.0136,0.095,tidak berbeda signifikan
+Bawang Merah,EnbPI,1703,3.7508,3.7493,0.0015,0.0612,0.9512,0.9512,tidak berbeda signifikan
+Bawang Merah,Gaussian (non-CP),1703,3.9752,3.7493,0.2258,3.6677,0.0003,0.002,lebih buruk dari DtACI
+Bawang Merah,Rolling CP,1703,3.7675,3.7493,0.0182,0.7307,0.465,0.9301,tidak berbeda signifikan
+Bawang Merah,SPCI,1703,3.6977,3.7493,-0.0516,-1.106,0.2689,0.8066,tidak berbeda signifikan
+Bawang Merah,Split CP,1703,3.8241,3.7493,0.0748,1.6833,0.0925,0.4599,tidak berbeda signifikan
+Beras Medium I,ACI,1703,1.0661,1.0414,0.0247,2.1263,0.0336,0.2017,tidak berbeda signifikan
+Beras Medium I,ACI-VS,1703,1.0331,1.0414,-0.0083,-0.5008,0.6166,1.0,tidak berbeda signifikan
+Beras Medium I,DtACI-VS,1703,1.0353,1.0414,-0.0061,-0.363,0.7167,1.0,tidak berbeda signifikan
+Beras Medium I,EnbPI,1703,1.0733,1.0414,0.0319,1.7826,0.0748,0.3741,tidak berbeda signifikan
+Beras Medium I,Gaussian (non-CP),1703,1.1114,1.0414,0.07,3.7735,0.0002,0.0013,lebih buruk dari DtACI
+Beras Medium I,Rolling CP,1703,1.0562,1.0414,0.0148,0.9837,0.3254,1.0,tidak berbeda signifikan
+Beras Medium I,SPCI,1703,1.0449,1.0414,0.0035,0.1539,0.8777,1.0,tidak berbeda signifikan
+Beras Medium I,Split CP,1703,1.0998,1.0414,0.0584,2.3647,0.0182,0.1271,tidak berbeda signifikan
+Cabai Merah Keriting,ACI,1699,9.6243,9.6031,0.0212,0.9055,0.3653,0.7307,tidak berbeda signifikan
+Cabai Merah Keriting,ACI-VS,1699,9.8552,9.6031,0.2521,2.3869,0.0171,0.121,tidak berbeda signifikan
+Cabai Merah Keriting,DtACI-VS,1699,9.8633,9.6031,0.2602,2.432,0.0151,0.121,tidak berbeda signifikan
+Cabai Merah Keriting,EnbPI,1699,9.59,9.6031,-0.0131,-0.3171,0.7512,0.7512,tidak berbeda signifikan
+Cabai Merah Keriting,Gaussian (non-CP),1699,9.7572,9.6031,0.1541,1.6673,0.0956,0.3825,tidak berbeda signifikan
+Cabai Merah Keriting,Rolling CP,1699,9.5308,9.6031,-0.0723,-1.8892,0.059,0.2952,tidak berbeda signifikan
+Cabai Merah Keriting,SPCI,1699,9.3798,9.6031,-0.2233,-2.1451,0.0321,0.1925,tidak berbeda signifikan
+Cabai Merah Keriting,Split CP,1699,9.5308,9.6031,-0.0723,-1.2116,0.2258,0.6774,tidak berbeda signifikan
+Cabai Rawit Merah,ACI,1703,10.4799,10.4232,0.0566,1.3541,0.1759,0.8794,tidak berbeda signifikan
+Cabai Rawit Merah,ACI-VS,1703,10.6472,10.4232,0.2239,2.1218,0.034,0.204,tidak berbeda signifikan
+Cabai Rawit Merah,DtACI-VS,1703,10.6762,10.4232,0.2529,2.441,0.0147,0.1145,tidak berbeda signifikan
+Cabai Rawit Merah,EnbPI,1703,10.3931,10.4232,-0.0301,-0.5234,0.6007,1.0,tidak berbeda signifikan
+Cabai Rawit Merah,Gaussian (non-CP),1703,10.5122,10.4232,0.0889,1.064,0.2875,1.0,tidak berbeda signifikan
+Cabai Rawit Merah,Rolling CP,1703,10.4186,10.4232,-0.0046,-0.0779,0.9379,1.0,tidak berbeda signifikan
+Cabai Rawit Merah,SPCI,1703,10.4613,10.4232,0.038,0.2825,0.7776,1.0,tidak berbeda signifikan
+Cabai Rawit Merah,Split CP,1703,10.7533,10.4232,0.3301,2.452,0.0143,0.1145,tidak berbeda signifikan
+Minyak Goreng Curah,ACI,1699,1.5334,1.536,-0.0026,-0.0359,0.9714,1.0,tidak berbeda signifikan
+Minyak Goreng Curah,ACI-VS,1699,1.5148,1.536,-0.0212,-0.4531,0.6505,1.0,tidak berbeda signifikan
+Minyak Goreng Curah,DtACI-VS,1699,1.5201,1.536,-0.0159,-0.3648,0.7153,1.0,tidak berbeda signifikan
+Minyak Goreng Curah,EnbPI,1699,1.5502,1.536,0.0142,0.1831,0.8547,1.0,tidak berbeda signifikan
+Minyak Goreng Curah,Gaussian (non-CP),1699,1.6269,1.536,0.0909,1.2123,0.2256,1.0,tidak berbeda signifikan
+Minyak Goreng Curah,Rolling CP,1699,1.5607,1.536,0.0247,0.3207,0.7485,1.0,tidak berbeda signifikan
+Minyak Goreng Curah,SPCI,1699,1.4934,1.536,-0.0426,-0.5758,0.5648,1.0,tidak berbeda signifikan
+Minyak Goreng Curah,Split CP,1699,1.6753,1.536,0.1393,1.7625,0.0782,0.6253,tidak berbeda signifikan
