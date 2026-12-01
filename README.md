@@ -30,6 +30,8 @@ Perintah di atas hanya menyiapkan kernel agar notebook dapat dibuka. Pilih kerne
 
 Jalankan sel dari atas ke bawah pada notebook yang sedang dikerjakan. Untuk analisis horizon, sel inference harus dijalankan untuk horizon 1, 5, dan 20 hari agar berkas metrik pembanding tersedia. Nama `06_extereme_case.ipynb` dipertahankan agar sesuai dengan berkas proyek.
 
+Pembuatan DOCX dari tabel bersifat opsional dan memerlukan Node.js. Dari folder utama, pasang dependensinya dengan `npm install --prefix scripts/tables`; notebook 05 akan membuat DOCX bila dependensi tersebut tersedia.
+
 ## Keluaran
 
 Data antara berada di `data/raw/` dan `data/processed/`. Ramalan dan eksperimen tersimpan di `outputs/forecasts*/` serta `outputs/experiments/`; grafik dan tabel berada di subfolder output terkait. Notebook evaluasi membaca keluaran tahap sebelumnya, sehingga jalankan tahap yang menghasilkan berkas yang dibutuhkan sebelum evaluasi.

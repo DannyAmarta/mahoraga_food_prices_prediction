@@ -1,6 +1,7 @@
 # Verifikasi Tanggal Peristiwa dan Ramadan (09-11-2026)
 
-Dipakai di `scripts/exp/common.py`, `scripts/eda.py`, `scripts/figures/paper_figures.py`. Sumber berupa situs web,
+Tanggal dan jendela ini dipakai di `02_cleaning.ipynb`, `_shared_helpers.ipynb`, `04_inference.ipynb`,
+`05_evaluation.ipynb`, dan `06_extereme_case.ipynb`. Sumber berupa situs web,
 sehingga **tidak masuk daftar referensi** (aturan jurnal), tetapi dapat disebut di teks Methods.
 
 ## Awal Ramadan dan Idul Fitri (penetapan pemerintah / sidang isbat Kemenag)
