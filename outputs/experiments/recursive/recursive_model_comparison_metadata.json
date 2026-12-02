@@ -1,0 +1,44 @@
+{
+  "origin_step_business_days": 60,
+  "max_horizon": 5,
+  "bagging_members": 10,
+  "lstm_seed_count": 1,
+  "lstm_epochs": 15,
+  "lstm_note": "exploratory single seed; baseline notebook uses five seeds",
+  "arima_orders": {
+    "com_3": [
+      3,
+      0,
+      3
+    ],
+    "com_11": [
+      2,
+      0,
+      3
+    ],
+    "com_14": [
+      3,
+      0,
+      3
+    ],
+    "com_17": [
+      0,
+      0,
+      1
+    ],
+    "com_16": [
+      1,
+      0,
+      1
+    ]
+  },
+  "candidates": [
+    "Naive",
+    "ARIMA",
+    "LightGBM",
+    "LightGBM-Bagging",
+    "LightGBM-BlockBagging",
+    "LSTM"
+  ],
+  "prediction_artifact_model": "LightGBM"
+}

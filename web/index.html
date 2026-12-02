@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prediksi Harga Pangan</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="topbar"><div class="brand-mark">P</div><div><p class="eyebrow">Riset harga pangan Indonesia</p><h1>Prediksi harga</h1></div></header>
+    <section class="intro">
+      <div><p class="eyebrow">PROYEKSI JANGKA PENDEK</p><h2>Perkiraan harga, dengan rentang ketidakpastian.</h2><p class="muted">Pilih komoditas dan horizon prediksi. Model menggunakan data harga nasional PIHPS.</p></div>
+      <div class="date-card"><span>DATA TERAKHIR</span><strong id="last-date">Memuat…</strong></div>
+    </section>
+    <aside class="notice"><strong>Batas penggunaan</strong><span id="caveat">Memuat catatan model…</span></aside>
+    <section class="panel">
+      <form id="forecast-form">
+        <label>Komoditas<select id="commodity" required></select></label>
+        <label>Horizon prediksi<select id="horizon" required><option value="1">1 hari kerja</option><option value="2">2 hari kerja</option><option value="3">3 hari kerja</option><option value="4">4 hari kerja</option><option value="5">5 hari kerja</option></select></label>
+        <button id="submit" type="submit">Lihat prediksi <span aria-hidden="true">→</span></button>
+      </form>
+      <p class="hint">Hari kerja dihitung Senin–Jumat. Hari libur nasional belum dikecualikan.</p>
+      <p id="error" role="alert" class="error" hidden></p>
+    </section>
+    <section id="result" class="result" hidden>
+      <div class="result-head"><div><p class="eyebrow">HASIL PROYEKSI</p><h2 id="result-name"></h2><p class="muted">Tanggal tujuan: <strong id="target-date"></strong> · <span id="result-horizon"></span></p></div><div class="price-card"><span>ESTIMASI HARGA</span><strong id="point-price"></strong><small>rupiah per kg</small></div></div>
+      <div class="interval"><div><span>Rentang prediksi empiris 90%</span><strong id="interval-range"></strong></div><span class="interval-tag">batas bawah — atas</span></div>
+      <div class="chart-card"><div class="chart-title"><h3>Riwayat dan proyeksi</h3><span>rupiah/kg</span></div><canvas id="chart" height="230" aria-label="Grafik riwayat dan proyeksi harga"></canvas><div class="legend"><span><i class="actual"></i>Harga aktual</span><span><i class="projected"></i>Proyeksi</span><span><i class="band"></i>Rentang empiris</span></div></div>
+      <p class="footnote">Interval dihitung dari residual backtest multi-langkah. Coverage historis pada periode gejolak dapat di bawah target 90%; hasil bukan jaminan harga.</p>
+    </section>
+    <footer><span>Backtest dan model: PIHPS · Eksperimen penelitian</span><span>Model dibatasi pada horizon tervalidasi 1–5 hari kerja</span></footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

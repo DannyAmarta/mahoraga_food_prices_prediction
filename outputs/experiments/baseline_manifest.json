@@ -1,0 +1,42 @@
+{
+  "captured_at": "2026-12-02",
+  "source_run": "User confirmed notebook run completed the day before this request; repository does not contain a saved run log. This manifest fingerprints the available baseline artifacts and data snapshot.",
+  "data": {
+    "file": "data\\processed\\national_main.csv",
+    "rows": 2327,
+    "min_date": "2018-01-02",
+    "max_date": "2026-12-02",
+    "sha256": "dc3606e395632eccbe538daf08c49186fbd79afd9e77c1a840bd9c6e8cc6a22e"
+  },
+  "environment": {
+    "python": "3.11.9",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "lightgbm": "4.7.0",
+    "statsmodels": "0.15.0",
+    "joblib": "1.6.0"
+  },
+  "baseline_files": {
+    "outputs/experiments/point_forecast_metrics_by_commodity.csv": {
+      "bytes": 6673,
+      "sha256": "3538c8ea550b3ce609987e7c1cdbca4f34953bca33b837e192b509de75134c36"
+    },
+    "outputs/experiments/point_forecast_metrics_summary.csv": {
+      "bytes": 1178,
+      "sha256": "02fcdad457a89478f6ec5cbad1156a337efb246dde0b25bd36e0bac2b3504f9a"
+    },
+    "outputs/experiments/metrics_overall.csv": {
+      "bytes": 20205,
+      "sha256": "bb5b346a1b5285e05056b2b59f3fa6ecc2bf2a8d9887727682b18dbf025fa3c3"
+    },
+    "outputs/experiments/h5/metrics_overall.csv": {
+      "bytes": 16870,
+      "sha256": "5f2f6f7eb1c93ce4336df2e619bf2a542a24ea13d3cfa37458598c76d07c7eb2"
+    },
+    "outputs/experiments/h20/metrics_overall.csv": {
+      "bytes": 17151,
+      "sha256": "f94b1c17ab51c3a587e164a0e329d89edbf4a26fcb11c83e8e5e80990fec6460"
+    }
+  }
+}

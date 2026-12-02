@@ -103,6 +103,11 @@ Model prediksi titik mencakup lima model pada horizon 1 hari dan empat model pad
 | [`03_training.ipynb`](03_training.ipynb) | Membuat prediksi rolling-origin untuk model dan horizon penelitian | `outputs/forecasts/`, `outputs/forecasts_h5/`, `outputs/forecasts_h20/` |
 | [`04_inference.ipynb`](04_inference.ipynb) | Membentuk interval dan metrik untuk horizon 1/5/20 dalam satu Run All | `outputs/experiments/` dan subfolder `h5/`, `h20/` |
 | [`05_evaluation.ipynb`](05_evaluation.ipynb) | Mengukur akurasi semua model, menguji interval, sensitivity dan provinsi, membandingkan horizon, serta menganalisis extreme case | `outputs/experiments/` |
+| [`06_recursive_horizon.ipynb`](06_recursive_horizon.ipynb) | Membandingkan prediksi berulang, Naive, dan prediksi langsung pada horizon 1–365 | `outputs/experiments/recursive/` |
+| [`07_multi_step_intervals.ipynb`](07_multi_step_intervals.ipynb) | Mengkalibrasi serta mengevaluasi interval prediksi berulang | `outputs/experiments/recursive/` |
+| [`08_joblib_creation.ipynb`](08_joblib_creation.ipynb) | Membuat dan memvalidasi artefak model aplikasi | `artifacts/` |
+| [`09_joblib_evaluation.ipynb`](09_joblib_evaluation.ipynb) | Membandingkan enam kandidat untuk prediksi rekursif dan mengevaluasi pilihan di Joblib | `outputs/experiments/recursive/` |
+| [`10_final_joblib.ipynb`](10_final_joblib.ipynb) | Memilih strategi per komoditas, mengecek holdout, dan membangun artefak final | `artifacts/food_price_model.joblib` |
 
 Notebook pendamping [`_shared_helpers.ipynb`](_shared_helpers.ipynb) berisi konfigurasi, fitur, model, dan metode interval yang dipakai bersama. Notebook tersebut diimpor oleh tahap terkait; tidak perlu dijalankan sendiri.
 
@@ -118,7 +123,7 @@ python -m pip install ipykernel==7.4.0 ipython==9.19.1
 python -m ipykernel install --user --name food-prices-py311 --display-name "Python 3.11 (food prices)"
 ```
 
-Buka notebook dari folder utama repo, pilih kernel **Python 3.11 (food prices)**, lalu jalankan 00 untuk memasang dan memverifikasi semua dependency. Setelah itu jalankan notebook 01 sampai 05 sesuai urutan tabel. Pengumpulan data memerlukan internet; training, sensitivity, dan evaluasi provinsi dapat memerlukan waktu cukup lama.
+Buka notebook dari folder utama repo, pilih kernel **Python 3.11 (food prices)**, lalu jalankan 00 untuk memasang dan memverifikasi semua dependency. Setelah itu jalankan notebook 01 sampai 05 sesuai urutan tabel. Untuk memperbarui eksperimen aplikasi dan model, lanjutkan dengan notebook 06 sampai 08. Pengumpulan data memerlukan internet; training, sensitivity, dan evaluasi provinsi dapat memerlukan waktu cukup lama.
 
 Notebook 03 cukup dijalankan sekali. Notebook 04 menjalankan semua horizon penelitian sekaligus. Notebook 05 memerlukan hasil training dan inference. Notebook ini otomatis menyimpan MAE/RMSE per model dan komoditas ke `outputs/experiments/point_forecast_metrics_by_commodity.csv`, ringkasan per horizon ke `outputs/experiments/point_forecast_metrics_summary.csv`, serta analisis extreme case ke `outputs/experiments/extreme_cases.csv`. Beberapa bagiannya juga melatih ulang model untuk sensitivity dan analisis provinsi.
 
@@ -127,10 +132,23 @@ Notebook 03 cukup dijalankan sekali. Notebook 04 menjalankan semua horizon penel
 - `data/raw/` dan `data/processed/`: data sumber serta seri hasil pembersihan.
 - `outputs/forecasts*/`: ramalan titik dan residual untuk training/evaluasi.
 - `outputs/experiments/`: metrik prediksi titik dan interval, uji statistik, evaluasi provinsi, sensitivity, grafik, serta ringkasan extreme case dan horizon.
+- `outputs/experiments/baseline_manifest.json`: fingerprint snapshot data, versi paket, serta hash keluaran baseline.
 - `outputs/eda/`: grafik dan ringkasan pemeriksaan data.
 - `references/VERIFIKASI_TANGGAL.md`: catatan tanggal peristiwa dan Ramadan/Idul Fitri yang digunakan.
 - `requirements.txt`: versi dependency Python yang dipatok.
 
 ## Batas cakupan yang perlu diketahui
 
-Hasil notebook adalah backtest historis, bukan ramalan operasional setelah tanggal terakhir data. Model sekarang diteliti untuk horizon 1, 5, dan 20 hari kerja; website dengan input horizon bebas atau tanggal tujuan belum dibuat. Untuk tujuan aplikasi, strategi ramalan multi-langkah dan interval ketidakpastiannya perlu diuji sebelum model disimpan dan disajikan ke pengguna.
+Backtest notebook adalah evaluasi historis. Aplikasi lokal eksperimental tersedia dengan horizon terbatas 1–5 hari kerja; hasilnya bukan jaminan harga dan perlu diperbarui serta dievaluasi ulang sebelum dipakai secara operasional.
+
+## Aplikasi prediksi lokal (eksperimental)
+
+Eksperimen rekursif multi-horizon tersedia di `06_recursive_horizon.ipynb`; evaluasi intervalnya ada di `07_multi_step_intervals.ipynb`; perbandingan kandidat ada di `09_joblib_evaluation.ipynb`; seleksi dan artefak final ada di `10_final_joblib.ipynb`. Jalankan 06–09 berurutan, lalu 10 untuk membuat snapshot Joblib final.
+
+Dengan environment Python 3.11 yang dependensinya sudah terpasang, jalankan dari folder repo:
+
+```powershell
+python app.py
+```
+
+Buka `http://127.0.0.1:8000`. Aplikasi menerima horizon 1–5 hari kerja, memakai kalender Senin–Jumat tanpa pengecualian hari libur nasional, dan menampilkan interval empiris. Joblib final memilih model berbeda per komoditas. Coverage holdout gabungan mendekati target, tetapi sampel sedikit dan coverage tiap komoditas/horizon tidak selalu mencapai 90%; hasil bukan jaminan harga aktual. Prosedur pembaruan snapshot dan validasi tercatat di [MODEL_MAINTENANCE.md](MODEL_MAINTENANCE.md).

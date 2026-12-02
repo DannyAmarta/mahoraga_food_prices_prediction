@@ -1,0 +1,16 @@
+{
+  "calendar": "Monday-Friday business days; public holidays are not excluded",
+  "max_horizon": 365,
+  "origin_step_business_days": 60,
+  "evaluation_start": "2020-01-01",
+  "forecast_start": "2019-01-01",
+  "commodities": {
+    "com_3": "Beras Medium I",
+    "com_11": "Bawang Merah",
+    "com_14": "Cabai Merah Keriting",
+    "com_17": "Minyak Goreng Curah",
+    "com_16": "Cabai Rawit Merah"
+  },
+  "direct_comparison": "Existing direct LightGBM-Bagging forecasts at matching target dates (h=5,20); only valid pairs included.",
+  "note": "Point forecast experiment only; uncertainty intervals are evaluated in plan stage 3."
+}

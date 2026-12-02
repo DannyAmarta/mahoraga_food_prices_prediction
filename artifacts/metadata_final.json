@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "created_at_utc": "2026-12-02T11:42:40.205071+00:00",
+  "last_data_date": "2026-12-02",
+  "calendar": "Monday-Friday business days; public holidays not excluded",
+  "max_horizon": 5,
+  "alpha": 0.1,
+  "commodities": {
+    "com_3": "Beras Medium I",
+    "com_11": "Bawang Merah",
+    "com_14": "Cabai Merah Keriting",
+    "com_17": "Minyak Goreng Curah",
+    "com_16": "Cabai Rawit Merah"
+  },
+  "feature_columns": [
+    "lag1",
+    "lag2",
+    "lag3",
+    "lag4",
+    "lag5",
+    "lag6",
+    "lag7",
+    "lag8",
+    "lag9",
+    "lag10",
+    "mean5",
+    "std5",
+    "mean20",
+    "std20",
+    "mean60",
+    "std60",
+    "dev20",
+    "dev60",
+    "dow",
+    "month",
+    "days_from_ramadan",
+    "days_from_eid",
+    "in_ramadan"
+  ],
+  "strategy_by_commodity": {
+    "Bawang Merah": "ARIMA",
+    "Beras Medium I": "Naive",
+    "Cabai Merah Keriting": "ARIMA",
+    "Cabai Rawit Merah": "LightGBM-BlockBagging",
+    "Minyak Goreng Curah": "LightGBM-Bagging"
+  },
+  "arima_convergence": {
+    "Beras Medium I": null,
+    "Bawang Merah": true,
+    "Cabai Merah Keriting": true
+  },
+  "versions": {
+    "python": "3.11.9",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "lightgbm": "4.7.0",
+    "scikit_learn": "1.6.1",
+    "statsmodels": "0.15.0"
+  },
+  "caveat": "Snapshot prototype; empirical intervals, limited origins, ARIMA convergence may vary, and public holidays are not excluded."
+}
