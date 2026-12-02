@@ -1,9 +1,10 @@
-// Membuat Tabel 1–6 naskah dalam format template JISI (judul di atas, rata tengah,
+// Membuat Tabel 1–7 naskah dalam format template JISI (judul di atas, rata tengah,
 // hanya garis horizontal di atas tabel, di bawah header, dan di akhir tabel).
 //
-// Jalankan (dari folder proyek):
-//   .venv/bin/python scripts/tables/build_table_data.py
-//   node scripts/tables/make_tables_docx.js
+// Input dibuat oleh sel "Data tabel" di 05_evaluation.ipynb.
+// Jalankan dari folder proyek:
+//   npm ci --prefix scripts/tables
+//   npm run build --prefix scripts/tables
 // Output: outputs/tables/manuscript_tables.docx
 
 const fs = require("fs");

@@ -1,14 +1,11 @@
 {
   "name": "tables",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "private": true,
+  "description": "Membuat dokumen DOCX dari data tabel notebook evaluasi.",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "node make_tables_docx.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "dependencies": {
     "docx": "^9.15.3"
   }
