@@ -17,6 +17,20 @@ Rencana ini mengasumsikan seluruh notebook terbaru sudah dijalankan ulang tanpa 
 
 ## Tahapan kerja
 
+### Status saat ini
+
+| Tahap | Status |
+|---|---|
+| 1. Baseline hasil notebook | Dianggap selesai sesuai asumsi bahwa semua notebook sudah dijalankan ulang; hasil run belum saya verifikasi langsung. |
+| 2. Prediksi satu hari berulang sampai horizon tujuan | Belum dimulai |
+| 3. Evaluasi interval multi-langkah | Belum dimulai |
+| 4. Pemilihan strategi model untuk aplikasi | Belum dimulai |
+| 5. Pembuatan dan validasi artefak Joblib | Belum dimulai |
+| 6. Backend prediksi dan web interaktif | Belum dimulai |
+| 7. Validasi alur pengguna dan pemeliharaan | Belum dimulai |
+
+Status ini membedakan pipeline notebook yang sudah ada dari pekerjaan lanjutan di bawah. Tahap 2–7 adalah rencana kerja, belum merupakan implementasi yang selesai.
+
 ### 1. Tetapkan baseline hasil notebook
 
 **Tujuan:** Menyimpan hasil terbaru sebagai acuan yang konsisten sebelum eksperimen strategi prediksi baru.
