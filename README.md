@@ -10,7 +10,7 @@ Ini adalah pipeline eksperimen dan evaluasi historis. Model belum melayani permi
 
 ## Data
 
-Sumber harga adalah [PIHPS Bank Indonesia](https://www.bi.go.id/hargapangan/), khusus harga harian pasar tradisional. Notebook pengumpulan mengambil data mulai 2018; batas atasnya mengikuti tanggal saat data dikumpulkan, dengan tahun maksimum 2026 pada konfigurasi sekarang.
+Sumber harga adalah [PIHPS Bank Indonesia](https://www.bi.go.id/hargapangan/), khusus harga harian pasar tradisional. Notebook pengumpulan hanya mengambil lima komoditas yang dipakai model, mulai 2018 sampai tanggal pengumpulan (tahun maksimum 2026 pada konfigurasi sekarang).
 
 Lima komoditas utama:
 
@@ -85,33 +85,13 @@ Kinerja dinilai melalui:
 
 Hari yang diimputasi ditandai dan tidak dinilai sebagai observasi aktual. Perbandingan pada periode ekstrem merangkum coverage, lebar, dan interval score di dalam jendela peristiwa yang ditentukan.
 
-### Ringkasan hasil keluaran saat ini
+### Status hasil yang tersimpan
 
-Ringkasan ini dihitung dari CSV yang saat ini tersedia di `outputs/`. Skor prediksi titik menggunakan observasi `valid` dan dirata-ratakan dengan bobot sama untuk lima komoditas. Target model adalah perubahan log harga, sehingga angka MAE/RMSE di bawah **bukan rupiah**. Horizon 5 dan 20 mengukur perubahan kumulatif sampai hari target.
+Berkas di `outputs/` merupakan hasil run terdahulu yang dipertahankan karena terkait langsung dengan training dan evaluasi model. Hasil tersebut belum diperbarui setelah audit memperbaiki pemakaian observasi terimputasi pada analisis eksploratif dan perhitungan persentase coverage bergulir. Karena itu, angka di berkas keluaran saat ini **belum menjadi bukti bahwa versi notebook yang sekarang sudah menghasilkan ulang hasil yang sama**.
 
-| Horizon | Model dengan MAE/RMSE terendah pada run ini | MAE | RMSE |
-|---|---|---:|---:|
-| 1 hari | LightGBM-Bagging | 0,006829 | 0,011170 |
-| 5 hari | LightGBM-Bagging | 0,028990 | 0,039095 |
-| 20 hari | Naive | 0,091531 | 0,117545 |
+Untuk mendapatkan hasil yang sejalan dengan kode terkini, jalankan notebook 01 sampai 05 berurutan. Setelah itu, gunakan `outputs/experiments/point_forecast_metrics_summary.csv` untuk perbandingan akurasi semua model dan horizon, `metrics_overall.csv` untuk metrik interval, `metrics_events.csv` serta `extreme_cases.csv` untuk periode peristiwa, dan berkas di folder `sensitivity/` serta `province/` untuk analisis tambahan.
 
-Run default berisi lima model pada horizon 1 hari (Naive, ARIMA, LightGBM, LightGBM-Bagging, dan LightGBM-BlockBagging), serta empat model pada horizon 5 dan 20 hari (tanpa ARIMA). LSTM bersifat opsional dan tidak tercakup dalam hasil default di atas. Karena itu, hasil ini bukan perbandingan enam model yang semuanya dijalankan pada seluruh horizon.
-
-Untuk melihat trade-off interval, tabel berikut merangkum LightGBM-Bagging. Coverage target adalah 90%; interval score lebih rendah biasanya lebih baik, tetapi harus dibaca bersama coverage dan kestabilan coverage lokal.
-
-| Horizon | Metode | Coverage | Interval score | Hari dengan rolling coverage <80% |
-|---|---|---:|---:|---:|
-| 1 hari | DtACI | 90,1% | 5,249 | 1,5% |
-| 5 hari | Rolling CP | 89,9% | 17,368 | 12,9% |
-| 20 hari | ACI | 90,3% | 63,521 | 19,1% |
-
-Angka tersebut menunjukkan tidak ada satu metode interval yang unggul di semua horizon. Pada 1 hari, SPCI memiliki interval score rata-rata terendah (5,194), tetapi coverage rolling lokalnya lebih tidak stabil daripada DtACI. Pada 5 hari, Rolling CP memiliki interval score terendah dari metode yang dibandingkan, sementara periode dengan coverage lokal rendah masih cukup sering terjadi. Pada 20 hari, ACI paling dekat dengan target coverage di antara metode yang dirangkum, tetapi coverage lokal tetap melemah. Interval yang lebih sempit atau interval score lebih rendah saja tidak cukup untuk memilih metode jika coverage-nya jauh dari target.
-
-Uji Diebold–Mariano yang tersimpan membandingkan interval score metode lain dengan DtACI untuk LightGBM-Bagging pada horizon 1 hari. Setelah koreksi Holm, tidak ada metode conformal pembanding yang berbeda signifikan dari DtACI pada lima komoditas tersebut. Hasil ini berarti run ini belum memberi bukti statistik kuat bahwa satu metode conformal mengalahkan DtACI; hasilnya tidak membuktikan bahwa semua metode setara.
-
-Pada evaluasi periode ekstrem, krisis minyak goreng dan HET menjadi salah satu periode yang sulit. Contohnya, pada horizon 20 hari, coverage DtACI untuk Minyak Goreng Curah pada periode tersebut tercatat 61,5%. Jadi coverage rata-rata seluruh periode tidak menjamin interval tetap mencakup aktual saat terjadi gejolak.
-
-Nilai ringkasan di atas terikat pada berkas hasil yang tersedia saat README ini diperbarui. Jika data, konfigurasi, atau hasil notebook dibuat ulang, baca kembali `outputs/forecasts*/` dan `outputs/experiments/` sebelum menganggap angka di README tetap berlaku. Hasil inference dan evaluation saat ini berasal dari backtest historis; hasil tersebut belum merupakan prediksi operasional untuk tanggal setelah data terakhir.
+Model prediksi titik mencakup lima model pada horizon 1 hari dan empat model pada horizon 5 serta 20 hari. LSTM bersifat opsional dan tidak termasuk run default. MAE/RMSE dihitung pada perubahan log harga (bukan rupiah); horizon 5 dan 20 mengukur perubahan kumulatif sampai hari target. Hasil ini adalah backtest historis, bukan prediksi operasional setelah tanggal terakhir data.
 
 ## Alur notebook
 
@@ -122,7 +102,7 @@ Nilai ringkasan di atas terikat pada berkas hasil yang tersedia saat README ini 
 | [`02_cleaning.ipynb`](02_cleaning.ipynb) | Membersihkan data, membuat seri nasional/provinsi, dan memeriksa karakteristiknya | `data/processed/`, `outputs/eda/` |
 | [`03_training.ipynb`](03_training.ipynb) | Membuat prediksi rolling-origin untuk model dan horizon penelitian | `outputs/forecasts/`, `outputs/forecasts_h5/`, `outputs/forecasts_h20/` |
 | [`04_inference.ipynb`](04_inference.ipynb) | Membentuk interval dan metrik untuk horizon 1/5/20 dalam satu Run All | `outputs/experiments/` dan subfolder `h5/`, `h20/` |
-| [`05_evaluation.ipynb`](05_evaluation.ipynb) | Mengukur akurasi semua model, menguji interval, sensitivity dan provinsi, membandingkan horizon, serta menganalisis extreme case | `outputs/experiments/`, `outputs/figures/`, `outputs/tables/table_data.json` |
+| [`05_evaluation.ipynb`](05_evaluation.ipynb) | Mengukur akurasi semua model, menguji interval, sensitivity dan provinsi, membandingkan horizon, serta menganalisis extreme case | `outputs/experiments/` |
 
 Notebook pendamping [`_shared_helpers.ipynb`](_shared_helpers.ipynb) berisi konfigurasi, fitur, model, dan metode interval yang dipakai bersama. Notebook tersebut diimpor oleh tahap terkait; tidak perlu dijalankan sendiri.
 
@@ -146,21 +126,10 @@ Notebook 03 cukup dijalankan sekali. Notebook 04 menjalankan semua horizon penel
 
 - `data/raw/` dan `data/processed/`: data sumber serta seri hasil pembersihan.
 - `outputs/forecasts*/`: ramalan titik dan residual untuk training/evaluasi.
-- `outputs/experiments/`: metrik prediksi titik dan interval, uji, hasil provinsi, serta ringkasan extreme case.
-- `outputs/eda/` dan `outputs/figures/`: grafik pemeriksaan dan grafik naskah.
-- `outputs/tables/table_data.json`: data tabel yang disiapkan notebook 05.
+- `outputs/experiments/`: metrik prediksi titik dan interval, uji statistik, evaluasi provinsi, sensitivity, grafik, serta ringkasan extreme case dan horizon.
+- `outputs/eda/`: grafik dan ringkasan pemeriksaan data.
 - `references/VERIFIKASI_TANGGAL.md`: catatan tanggal peristiwa dan Ramadan/Idul Fitri yang digunakan.
 - `requirements.txt`: versi dependency Python yang dipatok.
-- `scripts/tables/`: generator dokumen Word; JavaScript ini bukan website.
-
-Pembuatan DOCX bersifat opsional dan memerlukan Node.js. Setelah notebook 05 menghasilkan data tabel, jalankan dari folder utama:
-
-```powershell
-npm ci --prefix scripts/tables
-npm run build --prefix scripts/tables
-```
-
-Dokumen dibuat di `outputs/tables/manuscript_tables.docx`.
 
 ## Batas cakupan yang perlu diketahui
 
