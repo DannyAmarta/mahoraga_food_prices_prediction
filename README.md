@@ -28,7 +28,7 @@ Perintah di atas hanya menyiapkan kernel agar notebook dapat dibuka. Pilih kerne
 5. [`05_evaluation.ipynb`](05_evaluation.ipynb) — menjalankan uji statistik, sensitivity, analisis provinsi, serta perbandingan horizon. Tahap ini memerlukan keluaran inference; sensitivity/provinsi juga menghitung ulang model terkait.
 6. [`06_extereme_case.ipynb`](06_extereme_case.ipynb) — membandingkan coverage, lebar interval, dan interval score pada periode ekstrem; memerlukan hasil inference.
 
-Jalankan sel dari atas ke bawah pada notebook yang sedang dikerjakan. Untuk analisis horizon, sel inference harus dijalankan untuk horizon 1, 5, dan 20 hari agar berkas metrik pembanding tersedia. Nama `06_extereme_case.ipynb` dipertahankan agar sesuai dengan berkas proyek.
+Jalankan sel dari atas ke bawah pada notebook yang sedang dikerjakan. Notebook 03 cukup dijalankan sekali. Notebook 04 memproses horizon 1, 5, dan 20 dalam satu kali **Run All**; hasilnya tersimpan di folder terpisah dan menjadi masukan perbandingan notebook 05. Nama `06_extereme_case.ipynb` dipertahankan agar sesuai dengan berkas proyek.
 
 Pembuatan DOCX dari tabel bersifat opsional dan memerlukan Node.js. Dari folder utama, pasang dependensinya dengan `npm install --prefix scripts/tables`; notebook 05 akan membuat DOCX bila dependensi tersebut tersedia.
 

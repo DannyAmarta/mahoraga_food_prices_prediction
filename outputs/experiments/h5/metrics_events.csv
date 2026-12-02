@@ -1,1021 +1,1021 @@
 commodity,model,method,event,n,coverage,width_pct,interval_score_pct,max_consecutive_miss
-Beras Medium I,Naive,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),108,0.8611,0.8586,1.0355,4
-Beras Medium I,Naive,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),170,0.8647,0.789,1.7541,10
-Beras Medium I,Naive,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.8736,1.0164,1.7783,8
-Beras Medium I,Naive,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),213,0.7512,1.4947,3.9402,15
-Beras Medium I,Naive,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),256,0.8711,1.1132,1.9273,6
-Beras Medium I,Naive,Gaussian (non-CP),Periode tenang,956,0.9195,1.1316,1.4206,7
-Beras Medium I,Naive,Split CP,COVID-19 (Mar-Agu 2020),108,0.9815,0.8493,1.0029,2
-Beras Medium I,Naive,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8882,0.8493,1.5136,10
+Beras Medium I,Naive,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),93,0.8495,0.8447,0.9818,3
+Beras Medium I,Naive,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),157,0.8854,0.7896,1.8378,10
+Beras Medium I,Naive,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.8736,1.0253,1.7795,8
+Beras Medium I,Naive,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),211,0.7583,1.4987,3.9584,15
+Beras Medium I,Naive,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),241,0.8838,1.1334,1.961,6
+Beras Medium I,Naive,Gaussian (non-CP),Periode tenang,948,0.9156,1.1301,1.435,7
+Beras Medium I,Naive,Split CP,COVID-19 (Mar-Agu 2020),93,0.9892,0.8493,0.9385,1
+Beras Medium I,Naive,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.879,0.8493,1.5686,10
 Beras Medium I,Naive,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.8736,0.8493,1.8288,8
-Beras Medium I,Naive,Split CP,El Nino (Jul 2023-Apr 2024),213,0.5822,0.8493,5.7652,19
-Beras Medium I,Naive,Split CP,Ramadan-Lebaran (±2 minggu),256,0.832,0.8493,2.4871,8
-Beras Medium I,Naive,Split CP,Periode tenang,956,0.9226,0.8493,1.3676,7
-Beras Medium I,Naive,Rolling CP,COVID-19 (Mar-Agu 2020),108,0.9815,0.8474,1.0011,2
-Beras Medium I,Naive,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8882,0.8507,1.518,10
-Beras Medium I,Naive,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,0.8736,0.8503,1.8298,8
-Beras Medium I,Naive,Rolling CP,El Nino (Jul 2023-Apr 2024),213,0.8263,1.7344,3.5445,12
-Beras Medium I,Naive,Rolling CP,Ramadan-Lebaran (±2 minggu),256,0.9297,1.2223,1.6673,5
-Beras Medium I,Naive,Rolling CP,Periode tenang,956,0.9498,1.2025,1.4063,6
-Beras Medium I,Naive,ACI,COVID-19 (Mar-Agu 2020),108,0.963,0.8445,0.9995,2
-Beras Medium I,Naive,ACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8647,0.6441,1.9592,10
-Beras Medium I,Naive,ACI,Kenaikan BBM (Sep-Des 2022),87,0.8736,0.8487,1.8312,8
-Beras Medium I,Naive,ACI,El Nino (Jul 2023-Apr 2024),213,0.8451,2.1687,3.7632,11
-Beras Medium I,Naive,ACI,Ramadan-Lebaran (±2 minggu),256,0.9219,1.3865,1.7443,4
-Beras Medium I,Naive,ACI,Periode tenang,956,0.9435,1.1488,1.4339,5
-Beras Medium I,Naive,DtACI,COVID-19 (Mar-Agu 2020),108,0.8704,0.8404,0.9993,4
-Beras Medium I,Naive,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.9,1.2256,1.9366,10
-Beras Medium I,Naive,DtACI,Kenaikan BBM (Sep-Des 2022),87,0.8736,0.8488,1.8308,8
-Beras Medium I,Naive,DtACI,El Nino (Jul 2023-Apr 2024),213,0.8498,2.0512,3.6189,9
-Beras Medium I,Naive,DtACI,Ramadan-Lebaran (±2 minggu),256,0.9102,1.4405,1.7427,4
-Beras Medium I,Naive,DtACI,Periode tenang,956,0.9362,1.064,1.3907,6
-Beras Medium I,Naive,SPCI,COVID-19 (Mar-Agu 2020),108,0.963,0.845,0.9998,2
-Beras Medium I,Naive,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8235,0.5776,1.5417,10
-Beras Medium I,Naive,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.8736,0.5654,1.5479,8
-Beras Medium I,Naive,SPCI,El Nino (Jul 2023-Apr 2024),213,0.6808,0.9896,4.1521,10
-Beras Medium I,Naive,SPCI,Ramadan-Lebaran (±2 minggu),256,0.8398,0.8604,2.2549,8
-Beras Medium I,Naive,SPCI,Periode tenang,956,0.9414,0.8014,1.1246,4
-Beras Medium I,Naive,ACI-VS,COVID-19 (Mar-Agu 2020),108,0.8889,1.0123,1.205,4
-Beras Medium I,Naive,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.9176,2.0061,2.3439,7
-Beras Medium I,Naive,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.931,1.7675,1.9671,5
-Beras Medium I,Naive,ACI-VS,El Nino (Jul 2023-Apr 2024),213,0.8451,2.3688,3.5539,9
-Beras Medium I,Naive,ACI-VS,Ramadan-Lebaran (±2 minggu),256,0.9023,1.7974,2.1373,5
-Beras Medium I,Naive,ACI-VS,Periode tenang,956,0.9331,1.0579,1.3193,5
-Beras Medium I,Naive,DtACI-VS,COVID-19 (Mar-Agu 2020),108,0.8704,1.0062,1.2135,4
-Beras Medium I,Naive,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.9176,1.9455,2.3315,7
-Beras Medium I,Naive,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.931,1.9055,2.0512,5
-Beras Medium I,Naive,DtACI-VS,El Nino (Jul 2023-Apr 2024),213,0.8638,2.4412,3.4353,9
-Beras Medium I,Naive,DtACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8945,1.7992,2.1265,5
-Beras Medium I,Naive,DtACI-VS,Periode tenang,956,0.931,1.095,1.3471,5
-Beras Medium I,LightGBM,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),108,0.8611,0.8551,1.1904,3
-Beras Medium I,LightGBM,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),170,0.8,0.7461,1.6592,11
-Beras Medium I,LightGBM,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.8161,0.9988,1.8923,10
-Beras Medium I,LightGBM,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),213,0.7465,1.8655,3.4579,19
-Beras Medium I,LightGBM,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),256,0.8828,1.1808,1.6278,5
-Beras Medium I,LightGBM,Gaussian (non-CP),Periode tenang,956,0.931,1.1638,1.4795,11
-Beras Medium I,LightGBM,Split CP,COVID-19 (Mar-Agu 2020),108,0.963,1.1513,1.2719,2
-Beras Medium I,LightGBM,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.9353,1.1518,1.5132,8
-Beras Medium I,LightGBM,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.8621,1.1524,1.7889,8
-Beras Medium I,LightGBM,Split CP,El Nino (Jul 2023-Apr 2024),213,0.554,1.154,5.0878,29
-Beras Medium I,LightGBM,Split CP,Ramadan-Lebaran (±2 minggu),256,0.8359,1.1537,2.1449,7
-Beras Medium I,LightGBM,Split CP,Periode tenang,956,0.9383,1.1533,1.4749,7
-Beras Medium I,LightGBM,Rolling CP,COVID-19 (Mar-Agu 2020),108,0.9167,0.9114,1.1816,2
-Beras Medium I,LightGBM,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8,0.7113,1.6445,11
-Beras Medium I,LightGBM,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,0.8506,1.0869,1.8446,8
-Beras Medium I,LightGBM,Rolling CP,El Nino (Jul 2023-Apr 2024),213,0.7653,1.9066,3.4146,19
-Beras Medium I,LightGBM,Rolling CP,Ramadan-Lebaran (±2 minggu),256,0.957,1.3121,1.6088,2
-Beras Medium I,LightGBM,Rolling CP,Periode tenang,956,0.9414,1.2035,1.4049,7
-Beras Medium I,LightGBM,ACI,COVID-19 (Mar-Agu 2020),108,0.8241,0.8097,1.2297,3
-Beras Medium I,LightGBM,ACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8,0.6851,1.7777,11
-Beras Medium I,LightGBM,ACI,Kenaikan BBM (Sep-Des 2022),87,0.8851,1.5082,1.8233,8
-Beras Medium I,LightGBM,ACI,El Nino (Jul 2023-Apr 2024),213,0.8873,2.584,3.3412,8
-Beras Medium I,LightGBM,ACI,Ramadan-Lebaran (±2 minggu),256,0.9219,1.4018,1.6668,5
-Beras Medium I,LightGBM,ACI,Periode tenang,956,0.9372,1.1754,1.3616,7
-Beras Medium I,LightGBM,DtACI,COVID-19 (Mar-Agu 2020),108,0.8519,0.8428,1.2287,3
-Beras Medium I,LightGBM,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8353,0.7869,1.7565,10
-Beras Medium I,LightGBM,DtACI,Kenaikan BBM (Sep-Des 2022),87,0.8736,1.387,1.8879,8
-Beras Medium I,LightGBM,DtACI,El Nino (Jul 2023-Apr 2024),213,0.8826,2.4566,3.3156,8
-Beras Medium I,LightGBM,DtACI,Ramadan-Lebaran (±2 minggu),256,0.918,1.3677,1.6574,5
-Beras Medium I,LightGBM,DtACI,Periode tenang,956,0.9195,1.0791,1.3239,7
-Beras Medium I,LightGBM,SPCI,COVID-19 (Mar-Agu 2020),108,0.8611,0.8896,1.2504,3
-Beras Medium I,LightGBM,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8176,0.7365,1.6692,11
-Beras Medium I,LightGBM,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.8391,0.8976,1.3268,8
-Beras Medium I,LightGBM,SPCI,El Nino (Jul 2023-Apr 2024),213,0.6808,1.2601,3.2012,8
-Beras Medium I,LightGBM,SPCI,Ramadan-Lebaran (±2 minggu),256,0.8516,1.0528,2.2073,5
-Beras Medium I,LightGBM,SPCI,Periode tenang,956,0.9247,0.9887,1.3586,8
-Beras Medium I,LightGBM,ACI-VS,COVID-19 (Mar-Agu 2020),108,0.8796,0.901,1.3167,3
-Beras Medium I,LightGBM,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8647,1.4627,2.096,8
-Beras Medium I,LightGBM,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.931,2.0814,2.1884,6
-Beras Medium I,LightGBM,ACI-VS,El Nino (Jul 2023-Apr 2024),213,0.8638,2.5705,3.5093,8
-Beras Medium I,LightGBM,ACI-VS,Ramadan-Lebaran (±2 minggu),256,0.9062,1.5776,1.8857,6
-Beras Medium I,LightGBM,ACI-VS,Periode tenang,956,0.9257,1.0531,1.2985,6
-Beras Medium I,LightGBM,DtACI-VS,COVID-19 (Mar-Agu 2020),108,0.8704,0.9031,1.3355,3
-Beras Medium I,LightGBM,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8588,1.3681,2.0297,10
-Beras Medium I,LightGBM,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.931,2.0027,2.1137,6
-Beras Medium I,LightGBM,DtACI-VS,El Nino (Jul 2023-Apr 2024),213,0.8638,2.4599,3.4041,8
-Beras Medium I,LightGBM,DtACI-VS,Ramadan-Lebaran (±2 minggu),256,0.9023,1.5163,1.8258,7
-Beras Medium I,LightGBM,DtACI-VS,Periode tenang,956,0.9236,1.0389,1.2863,6
-Beras Medium I,LightGBM-Bagging,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),108,0.8611,0.8287,1.1375,3
-Beras Medium I,LightGBM-Bagging,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),170,0.8176,0.7314,1.6516,11
-Beras Medium I,LightGBM-Bagging,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.8506,0.9936,1.784,8
-Beras Medium I,LightGBM-Bagging,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),213,0.7371,1.7841,3.368,19
-Beras Medium I,LightGBM-Bagging,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),256,0.875,1.137,1.5708,5
-Beras Medium I,LightGBM-Bagging,Gaussian (non-CP),Periode tenang,956,0.931,1.1193,1.4199,7
-Beras Medium I,LightGBM-Bagging,Split CP,COVID-19 (Mar-Agu 2020),108,0.9815,1.0889,1.2038,2
-Beras Medium I,LightGBM-Bagging,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.9412,1.0893,1.4872,8
-Beras Medium I,LightGBM-Bagging,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.8621,1.0898,1.7285,8
-Beras Medium I,LightGBM-Bagging,Split CP,El Nino (Jul 2023-Apr 2024),213,0.5587,1.0913,4.9446,29
-Beras Medium I,LightGBM-Bagging,Split CP,Ramadan-Lebaran (±2 minggu),256,0.8438,1.0909,2.0602,5
-Beras Medium I,LightGBM-Bagging,Split CP,Periode tenang,956,0.9372,1.0905,1.3986,7
-Beras Medium I,LightGBM-Bagging,Rolling CP,COVID-19 (Mar-Agu 2020),108,0.9074,0.8901,1.1341,2
-Beras Medium I,LightGBM-Bagging,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8118,0.7276,1.6121,10
-Beras Medium I,LightGBM-Bagging,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,0.8506,1.0528,1.7873,8
-Beras Medium I,LightGBM-Bagging,Rolling CP,El Nino (Jul 2023-Apr 2024),213,0.784,1.8422,3.3593,19
-Beras Medium I,LightGBM-Bagging,Rolling CP,Ramadan-Lebaran (±2 minggu),256,0.9453,1.2703,1.5536,2
-Beras Medium I,LightGBM-Bagging,Rolling CP,Periode tenang,956,0.9425,1.1639,1.3472,7
-Beras Medium I,LightGBM-Bagging,ACI,COVID-19 (Mar-Agu 2020),108,0.8426,0.8146,1.1591,3
-Beras Medium I,LightGBM-Bagging,ACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8118,0.7174,1.7264,11
-Beras Medium I,LightGBM-Bagging,ACI,Kenaikan BBM (Sep-Des 2022),87,0.8851,1.4941,1.7397,8
-Beras Medium I,LightGBM-Bagging,ACI,El Nino (Jul 2023-Apr 2024),213,0.8873,2.5289,3.2974,8
-Beras Medium I,LightGBM-Bagging,ACI,Ramadan-Lebaran (±2 minggu),256,0.9336,1.3551,1.608,3
-Beras Medium I,LightGBM-Bagging,ACI,Periode tenang,956,0.9341,1.1209,1.2998,7
-Beras Medium I,LightGBM-Bagging,DtACI,COVID-19 (Mar-Agu 2020),108,0.8519,0.8231,1.1716,4
-Beras Medium I,LightGBM-Bagging,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8235,0.7572,1.7262,10
-Beras Medium I,LightGBM-Bagging,DtACI,Kenaikan BBM (Sep-Des 2022),87,0.8736,1.349,1.8226,8
-Beras Medium I,LightGBM-Bagging,DtACI,El Nino (Jul 2023-Apr 2024),213,0.8826,2.4146,3.2822,8
-Beras Medium I,LightGBM-Bagging,DtACI,Ramadan-Lebaran (±2 minggu),256,0.9219,1.3335,1.5967,5
-Beras Medium I,LightGBM-Bagging,DtACI,Periode tenang,956,0.9184,1.0223,1.2579,7
-Beras Medium I,LightGBM-Bagging,SPCI,COVID-19 (Mar-Agu 2020),108,0.8704,0.8709,1.2292,3
-Beras Medium I,LightGBM-Bagging,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8235,0.7049,1.6486,9
-Beras Medium I,LightGBM-Bagging,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.8506,0.8403,1.2465,8
-Beras Medium I,LightGBM-Bagging,SPCI,El Nino (Jul 2023-Apr 2024),213,0.6573,1.2439,3.3299,8
-Beras Medium I,LightGBM-Bagging,SPCI,Ramadan-Lebaran (±2 minggu),256,0.8438,1.0325,2.2086,5
-Beras Medium I,LightGBM-Bagging,SPCI,Periode tenang,956,0.9278,0.9526,1.2946,8
-Beras Medium I,LightGBM-Bagging,ACI-VS,COVID-19 (Mar-Agu 2020),108,0.8796,0.9017,1.2845,5
-Beras Medium I,LightGBM-Bagging,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8588,1.4096,2.0295,10
-Beras Medium I,LightGBM-Bagging,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.931,2.0482,2.186,6
-Beras Medium I,LightGBM-Bagging,ACI-VS,El Nino (Jul 2023-Apr 2024),213,0.8592,2.3721,3.3439,8
-Beras Medium I,LightGBM-Bagging,ACI-VS,Ramadan-Lebaran (±2 minggu),256,0.9141,1.4668,1.7782,5
-Beras Medium I,LightGBM-Bagging,ACI-VS,Periode tenang,956,0.9236,1.0019,1.2456,6
-Beras Medium I,LightGBM-Bagging,DtACI-VS,COVID-19 (Mar-Agu 2020),108,0.8796,0.8909,1.2933,5
-Beras Medium I,LightGBM-Bagging,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8588,1.3731,1.9858,10
-Beras Medium I,LightGBM-Bagging,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.9425,2.0529,2.1483,5
-Beras Medium I,LightGBM-Bagging,DtACI-VS,El Nino (Jul 2023-Apr 2024),213,0.8592,2.3308,3.3032,8
-Beras Medium I,LightGBM-Bagging,DtACI-VS,Ramadan-Lebaran (±2 minggu),256,0.9062,1.4536,1.7616,6
-Beras Medium I,LightGBM-Bagging,DtACI-VS,Periode tenang,956,0.9247,0.9968,1.241,6
-Beras Medium I,LightGBM-Bagging,EnbPI,COVID-19 (Mar-Agu 2020),108,0.7778,0.7658,1.1875,5
-Beras Medium I,LightGBM-Bagging,EnbPI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8176,0.6972,1.595,10
-Beras Medium I,LightGBM-Bagging,EnbPI,Kenaikan BBM (Sep-Des 2022),87,0.7586,0.8413,1.9344,9
-Beras Medium I,LightGBM-Bagging,EnbPI,El Nino (Jul 2023-Apr 2024),213,0.5728,1.1507,4.7392,19
-Beras Medium I,LightGBM-Bagging,EnbPI,Ramadan-Lebaran (±2 minggu),256,0.7812,0.8927,1.8788,6
-Beras Medium I,LightGBM-Bagging,EnbPI,Periode tenang,956,0.8609,0.7893,1.2647,8
-Beras Medium I,LightGBM-BlockBagging,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),108,0.8148,0.8333,1.22,3
-Beras Medium I,LightGBM-BlockBagging,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),170,0.8176,0.7156,1.6352,11
-Beras Medium I,LightGBM-BlockBagging,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.5747,1.0214,2.2302,14
-Beras Medium I,LightGBM-BlockBagging,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),213,0.7277,1.7415,3.5314,19
-Beras Medium I,LightGBM-BlockBagging,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),256,0.8672,1.1494,1.6284,5
-Beras Medium I,LightGBM-BlockBagging,Gaussian (non-CP),Periode tenang,956,0.9372,1.1499,1.4343,11
-Beras Medium I,LightGBM-BlockBagging,Split CP,COVID-19 (Mar-Agu 2020),108,0.9722,1.0807,1.2084,2
-Beras Medium I,LightGBM-BlockBagging,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.9412,1.0812,1.4673,8
-Beras Medium I,LightGBM-BlockBagging,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.6322,1.0802,2.0122,8
-Beras Medium I,LightGBM-BlockBagging,Split CP,El Nino (Jul 2023-Apr 2024),213,0.554,1.0831,5.1772,19
-Beras Medium I,LightGBM-BlockBagging,Split CP,Ramadan-Lebaran (±2 minggu),256,0.8438,1.0825,2.1655,7
-Beras Medium I,LightGBM-BlockBagging,Split CP,Periode tenang,956,0.9393,1.0822,1.405,7
-Beras Medium I,LightGBM-BlockBagging,Rolling CP,COVID-19 (Mar-Agu 2020),108,0.8611,0.9176,1.1771,2
-Beras Medium I,LightGBM-BlockBagging,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8176,0.7269,1.6082,11
-Beras Medium I,LightGBM-BlockBagging,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,0.7011,1.156,2.0349,14
-Beras Medium I,LightGBM-BlockBagging,Rolling CP,El Nino (Jul 2023-Apr 2024),213,0.7746,1.7997,3.396,15
-Beras Medium I,LightGBM-BlockBagging,Rolling CP,Ramadan-Lebaran (±2 minggu),256,0.9062,1.2866,1.5738,4
-Beras Medium I,LightGBM-BlockBagging,Rolling CP,Periode tenang,956,0.9487,1.2133,1.3784,7
-Beras Medium I,LightGBM-BlockBagging,ACI,COVID-19 (Mar-Agu 2020),108,0.8148,0.8185,1.261,3
-Beras Medium I,LightGBM-BlockBagging,ACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8118,0.6604,1.7211,11
-Beras Medium I,LightGBM-BlockBagging,ACI,Kenaikan BBM (Sep-Des 2022),87,0.8621,1.4052,1.8287,8
-Beras Medium I,LightGBM-BlockBagging,ACI,El Nino (Jul 2023-Apr 2024),213,0.8826,2.4355,3.3136,8
-Beras Medium I,LightGBM-BlockBagging,ACI,Ramadan-Lebaran (±2 minggu),256,0.9102,1.3579,1.6648,5
-Beras Medium I,LightGBM-BlockBagging,ACI,Periode tenang,956,0.9414,1.1622,1.3371,7
-Beras Medium I,LightGBM-BlockBagging,DtACI,COVID-19 (Mar-Agu 2020),108,0.8519,0.8801,1.233,2
-Beras Medium I,LightGBM-BlockBagging,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8529,0.9166,1.8048,10
-Beras Medium I,LightGBM-BlockBagging,DtACI,Kenaikan BBM (Sep-Des 2022),87,0.8736,1.4521,1.907,8
-Beras Medium I,LightGBM-BlockBagging,DtACI,El Nino (Jul 2023-Apr 2024),213,0.8638,2.3968,3.3925,8
-Beras Medium I,LightGBM-BlockBagging,DtACI,Ramadan-Lebaran (±2 minggu),256,0.8945,1.4285,1.7385,5
-Beras Medium I,LightGBM-BlockBagging,DtACI,Periode tenang,956,0.9278,1.0483,1.281,7
-Beras Medium I,LightGBM-BlockBagging,SPCI,COVID-19 (Mar-Agu 2020),108,0.8611,0.9022,1.2415,2
-Beras Medium I,LightGBM-BlockBagging,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8059,0.6941,1.6685,11
-Beras Medium I,LightGBM-BlockBagging,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.7931,0.808,1.3501,8
-Beras Medium I,LightGBM-BlockBagging,SPCI,El Nino (Jul 2023-Apr 2024),213,0.6432,1.2591,3.3983,13
-Beras Medium I,LightGBM-BlockBagging,SPCI,Ramadan-Lebaran (±2 minggu),256,0.8281,1.073,2.1288,6
-Beras Medium I,LightGBM-BlockBagging,SPCI,Periode tenang,956,0.9425,0.9701,1.2915,8
-Beras Medium I,LightGBM-BlockBagging,ACI-VS,COVID-19 (Mar-Agu 2020),108,0.8519,0.9513,1.3107,4
-Beras Medium I,LightGBM-BlockBagging,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8765,1.4327,1.9976,9
-Beras Medium I,LightGBM-BlockBagging,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.977,2.3717,2.3868,1
-Beras Medium I,LightGBM-BlockBagging,ACI-VS,El Nino (Jul 2023-Apr 2024),213,0.8498,2.3087,3.4437,8
-Beras Medium I,LightGBM-BlockBagging,ACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8828,1.4955,1.8049,5
-Beras Medium I,LightGBM-BlockBagging,ACI-VS,Periode tenang,956,0.931,1.0003,1.2252,5
-Beras Medium I,LightGBM-BlockBagging,DtACI-VS,COVID-19 (Mar-Agu 2020),108,0.8611,0.9605,1.3254,4
-Beras Medium I,LightGBM-BlockBagging,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8706,1.3609,1.9401,10
-Beras Medium I,LightGBM-BlockBagging,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.977,2.3933,2.4011,2
-Beras Medium I,LightGBM-BlockBagging,DtACI-VS,El Nino (Jul 2023-Apr 2024),213,0.8592,2.29,3.3744,8
-Beras Medium I,LightGBM-BlockBagging,DtACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8945,1.4691,1.783,5
-Beras Medium I,LightGBM-BlockBagging,DtACI-VS,Periode tenang,956,0.932,1.0062,1.2303,5
-Beras Medium I,LightGBM-BlockBagging,EnbPI-Block,COVID-19 (Mar-Agu 2020),108,0.8519,0.8887,1.1966,2
-Beras Medium I,LightGBM-BlockBagging,EnbPI-Block,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8176,0.7262,1.5426,11
-Beras Medium I,LightGBM-BlockBagging,EnbPI-Block,Kenaikan BBM (Sep-Des 2022),87,0.6897,1.0946,2.1739,14
-Beras Medium I,LightGBM-BlockBagging,EnbPI-Block,El Nino (Jul 2023-Apr 2024),213,0.6995,1.5747,3.8182,19
-Beras Medium I,LightGBM-BlockBagging,EnbPI-Block,Ramadan-Lebaran (±2 minggu),256,0.875,1.1714,1.6967,5
-Beras Medium I,LightGBM-BlockBagging,EnbPI-Block,Periode tenang,956,0.9372,1.1427,1.3549,7
-Bawang Merah,Naive,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),108,0.8148,14.0354,19.3272,7
-Bawang Merah,Naive,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),170,0.7529,8.1459,24.7349,16
-Bawang Merah,Naive,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,1.0,15.9734,15.9734,0
-Bawang Merah,Naive,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),213,0.7981,10.1046,28.0948,8
-Bawang Merah,Naive,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),256,0.918,13.4636,25.3322,7
-Bawang Merah,Naive,Gaussian (non-CP),Periode tenang,956,0.9289,14.0124,16.6557,13
-Bawang Merah,Naive,Split CP,COVID-19 (Mar-Agu 2020),108,0.7037,12.9539,20.8037,28
-Bawang Merah,Naive,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8588,12.9539,22.1475,14
-Bawang Merah,Naive,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.9885,12.9539,13.0965,1
-Bawang Merah,Naive,Split CP,El Nino (Jul 2023-Apr 2024),213,0.8732,12.9539,26.766,6
-Bawang Merah,Naive,Split CP,Ramadan-Lebaran (±2 minggu),256,0.9023,12.9539,24.6034,6
-Bawang Merah,Naive,Split CP,Periode tenang,956,0.9153,12.9539,16.2627,13
-Bawang Merah,Naive,Rolling CP,COVID-19 (Mar-Agu 2020),108,0.75,12.9396,21.0011,17
-Bawang Merah,Naive,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.7529,8.1189,25.5038,16
+Beras Medium I,Naive,Split CP,El Nino (Jul 2023-Apr 2024),211,0.5782,0.8493,5.8118,19
+Beras Medium I,Naive,Split CP,Ramadan-Lebaran (±2 minggu),241,0.8257,0.8493,2.5624,8
+Beras Medium I,Naive,Split CP,Periode tenang,948,0.9209,0.8493,1.3793,7
+Beras Medium I,Naive,Rolling CP,COVID-19 (Mar-Agu 2020),93,0.9892,0.8478,0.937,1
+Beras Medium I,Naive,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.879,0.848,1.5717,10
+Beras Medium I,Naive,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,0.8736,0.8522,1.8292,8
+Beras Medium I,Naive,Rolling CP,El Nino (Jul 2023-Apr 2024),211,0.8246,1.7387,3.5616,12
+Beras Medium I,Naive,Rolling CP,Ramadan-Lebaran (±2 minggu),241,0.9336,1.2433,1.7155,5
+Beras Medium I,Naive,Rolling CP,Periode tenang,948,0.9589,1.2128,1.3708,5
+Beras Medium I,Naive,ACI,COVID-19 (Mar-Agu 2020),93,0.9677,0.8444,0.9348,1
+Beras Medium I,Naive,ACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8408,0.6,2.2408,10
+Beras Medium I,Naive,ACI,Kenaikan BBM (Sep-Des 2022),87,0.8736,0.8481,1.8302,8
+Beras Medium I,Naive,ACI,El Nino (Jul 2023-Apr 2024),211,0.8246,1.9486,3.7467,11
+Beras Medium I,Naive,ACI,Ramadan-Lebaran (±2 minggu),241,0.9212,1.3853,1.8098,4
+Beras Medium I,Naive,ACI,Periode tenang,948,0.9473,1.1152,1.4213,5
+Beras Medium I,Naive,DtACI,COVID-19 (Mar-Agu 2020),93,0.871,0.8412,0.9353,3
+Beras Medium I,Naive,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8917,1.1362,2.0704,10
+Beras Medium I,Naive,DtACI,Kenaikan BBM (Sep-Des 2022),87,0.8736,0.849,1.831,8
+Beras Medium I,Naive,DtACI,El Nino (Jul 2023-Apr 2024),211,0.8341,2.0167,3.7158,10
+Beras Medium I,Naive,DtACI,Ramadan-Lebaran (±2 minggu),241,0.9087,1.4706,1.8264,3
+Beras Medium I,Naive,DtACI,Periode tenang,948,0.942,1.0257,1.3621,5
+Beras Medium I,Naive,SPCI,COVID-19 (Mar-Agu 2020),93,0.9677,0.8449,0.9352,1
+Beras Medium I,Naive,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8025,0.5564,1.6007,10
+Beras Medium I,Naive,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.8736,0.5989,1.5601,8
+Beras Medium I,Naive,SPCI,El Nino (Jul 2023-Apr 2024),211,0.673,0.9514,3.992,12
+Beras Medium I,Naive,SPCI,Ramadan-Lebaran (±2 minggu),241,0.8133,0.8266,2.3551,8
+Beras Medium I,Naive,SPCI,Periode tenang,948,0.9399,0.8033,1.1663,4
+Beras Medium I,Naive,ACI-VS,COVID-19 (Mar-Agu 2020),93,0.8602,0.9292,1.0811,3
+Beras Medium I,Naive,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.9108,2.0847,2.4645,7
+Beras Medium I,Naive,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.9425,1.9237,2.0591,4
+Beras Medium I,Naive,ACI-VS,El Nino (Jul 2023-Apr 2024),211,0.8436,2.41,3.5418,9
+Beras Medium I,Naive,ACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8963,1.8158,2.1894,5
+Beras Medium I,Naive,ACI-VS,Periode tenang,948,0.9367,1.0672,1.334,5
+Beras Medium I,Naive,DtACI-VS,COVID-19 (Mar-Agu 2020),93,0.8495,0.9448,1.0881,3
+Beras Medium I,Naive,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.9108,2.0259,2.5053,7
+Beras Medium I,Naive,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.954,1.9876,2.1221,3
+Beras Medium I,Naive,DtACI-VS,El Nino (Jul 2023-Apr 2024),211,0.8626,2.4488,3.4426,9
+Beras Medium I,Naive,DtACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8838,1.8086,2.1686,5
+Beras Medium I,Naive,DtACI-VS,Periode tenang,948,0.9357,1.0867,1.3519,5
+Beras Medium I,LightGBM,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),93,0.828,0.9215,1.216,3
+Beras Medium I,LightGBM,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),157,0.8471,0.8514,1.9632,10
+Beras Medium I,LightGBM,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.8621,1.0479,1.4701,8
+Beras Medium I,LightGBM,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),211,0.7867,1.7755,3.3865,19
+Beras Medium I,LightGBM,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),241,0.8714,1.199,1.795,5
+Beras Medium I,LightGBM,Gaussian (non-CP),Periode tenang,948,0.9209,1.1435,1.4335,9
+Beras Medium I,LightGBM,Split CP,COVID-19 (Mar-Agu 2020),93,0.914,1.0667,1.2083,3
+Beras Medium I,LightGBM,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.9363,1.066,1.7432,8
+Beras Medium I,LightGBM,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.8621,1.0673,1.4692,8
+Beras Medium I,LightGBM,Split CP,El Nino (Jul 2023-Apr 2024),211,0.5782,1.0677,4.8147,29
+Beras Medium I,LightGBM,Split CP,Ramadan-Lebaran (±2 minggu),241,0.834,1.0678,2.224,6
+Beras Medium I,LightGBM,Split CP,Periode tenang,948,0.9209,1.0673,1.3796,7
+Beras Medium I,LightGBM,Rolling CP,COVID-19 (Mar-Agu 2020),93,0.8925,1.0127,1.2003,3
+Beras Medium I,LightGBM,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8025,0.8053,1.8884,9
+Beras Medium I,LightGBM,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,0.8506,0.9795,1.5146,8
+Beras Medium I,LightGBM,Rolling CP,El Nino (Jul 2023-Apr 2024),211,0.7915,1.8254,3.4325,19
+Beras Medium I,LightGBM,Rolling CP,Ramadan-Lebaran (±2 minggu),241,0.9129,1.2813,1.7186,5
+Beras Medium I,LightGBM,Rolling CP,Periode tenang,948,0.9367,1.1908,1.3812,5
+Beras Medium I,LightGBM,ACI,COVID-19 (Mar-Agu 2020),93,0.871,0.9615,1.2189,3
+Beras Medium I,LightGBM,ACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.7898,0.7154,2.1187,10
+Beras Medium I,LightGBM,ACI,Kenaikan BBM (Sep-Des 2022),87,0.8506,1.1273,1.5534,8
+Beras Medium I,LightGBM,ACI,El Nino (Jul 2023-Apr 2024),211,0.8957,2.4712,3.2938,8
+Beras Medium I,LightGBM,ACI,Ramadan-Lebaran (±2 minggu),241,0.9129,1.3975,1.7745,4
+Beras Medium I,LightGBM,ACI,Periode tenang,948,0.9357,1.1502,1.3488,5
+Beras Medium I,LightGBM,DtACI,COVID-19 (Mar-Agu 2020),93,0.8925,0.9962,1.2067,3
+Beras Medium I,LightGBM,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.828,1.0028,2.2014,10
+Beras Medium I,LightGBM,DtACI,Kenaikan BBM (Sep-Des 2022),87,0.8506,1.0591,1.5655,8
+Beras Medium I,LightGBM,DtACI,El Nino (Jul 2023-Apr 2024),211,0.8815,2.3245,3.3491,8
+Beras Medium I,LightGBM,DtACI,Ramadan-Lebaran (±2 minggu),241,0.9087,1.3992,1.7805,4
+Beras Medium I,LightGBM,DtACI,Periode tenang,948,0.9188,1.0613,1.3196,5
+Beras Medium I,LightGBM,SPCI,COVID-19 (Mar-Agu 2020),93,0.9355,0.9663,1.1065,1
+Beras Medium I,LightGBM,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8726,0.8159,1.701,8
+Beras Medium I,LightGBM,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.8851,0.8612,1.3402,8
+Beras Medium I,LightGBM,SPCI,El Nino (Jul 2023-Apr 2024),211,0.7346,1.2779,3.1878,19
+Beras Medium I,LightGBM,SPCI,Ramadan-Lebaran (±2 minggu),241,0.8257,1.0872,2.0335,5
+Beras Medium I,LightGBM,SPCI,Periode tenang,948,0.9167,1.001,1.3485,9
+Beras Medium I,LightGBM,ACI-VS,COVID-19 (Mar-Agu 2020),93,0.8925,1.1208,1.3198,3
+Beras Medium I,LightGBM,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.9045,1.8512,2.5995,8
+Beras Medium I,LightGBM,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.908,1.3216,1.6873,7
+Beras Medium I,LightGBM,ACI-VS,El Nino (Jul 2023-Apr 2024),211,0.872,2.4048,3.359,7
+Beras Medium I,LightGBM,ACI-VS,Ramadan-Lebaran (±2 minggu),241,0.9087,1.6406,2.0381,5
+Beras Medium I,LightGBM,ACI-VS,Periode tenang,948,0.9146,1.0176,1.2799,5
+Beras Medium I,LightGBM,DtACI-VS,COVID-19 (Mar-Agu 2020),93,0.8925,1.101,1.324,3
+Beras Medium I,LightGBM,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8981,1.8533,2.6027,8
+Beras Medium I,LightGBM,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.9195,1.4184,1.6736,6
+Beras Medium I,LightGBM,DtACI-VS,El Nino (Jul 2023-Apr 2024),211,0.872,2.3508,3.2932,7
+Beras Medium I,LightGBM,DtACI-VS,Ramadan-Lebaran (±2 minggu),241,0.9087,1.592,1.9954,5
+Beras Medium I,LightGBM,DtACI-VS,Periode tenang,948,0.9114,1.0098,1.279,5
+Beras Medium I,LightGBM-Bagging,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),93,0.828,0.889,1.1523,3
+Beras Medium I,LightGBM-Bagging,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),157,0.8599,0.8389,1.9564,10
+Beras Medium I,LightGBM-Bagging,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.8621,1.0489,1.4692,8
+Beras Medium I,LightGBM-Bagging,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),211,0.8057,1.7363,3.2657,15
+Beras Medium I,LightGBM-Bagging,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),241,0.8714,1.1714,1.8037,5
+Beras Medium I,LightGBM-Bagging,Gaussian (non-CP),Periode tenang,948,0.9209,1.1136,1.3926,9
+Beras Medium I,LightGBM-Bagging,Split CP,COVID-19 (Mar-Agu 2020),93,0.914,0.9892,1.1535,3
+Beras Medium I,LightGBM-Bagging,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.9172,0.9887,1.7084,8
+Beras Medium I,LightGBM-Bagging,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.8621,0.9896,1.4988,8
+Beras Medium I,LightGBM-Bagging,Split CP,El Nino (Jul 2023-Apr 2024),211,0.5782,0.9902,4.8532,19
+Beras Medium I,LightGBM-Bagging,Split CP,Ramadan-Lebaran (±2 minggu),241,0.7967,0.9902,2.269,6
+Beras Medium I,LightGBM-Bagging,Split CP,Periode tenang,948,0.9209,0.9897,1.3353,7
+Beras Medium I,LightGBM-Bagging,Rolling CP,COVID-19 (Mar-Agu 2020),93,0.9032,0.9541,1.144,3
+Beras Medium I,LightGBM-Bagging,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8153,0.828,1.8204,8
+Beras Medium I,LightGBM-Bagging,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,0.8506,0.928,1.5349,8
+Beras Medium I,LightGBM-Bagging,Rolling CP,El Nino (Jul 2023-Apr 2024),211,0.782,1.7482,3.2973,19
+Beras Medium I,LightGBM-Bagging,Rolling CP,Ramadan-Lebaran (±2 minggu),241,0.9004,1.2641,1.7085,5
+Beras Medium I,LightGBM-Bagging,Rolling CP,Periode tenang,948,0.9441,1.1465,1.326,5
+Beras Medium I,LightGBM-Bagging,ACI,COVID-19 (Mar-Agu 2020),93,0.8925,0.9217,1.1509,3
+Beras Medium I,LightGBM-Bagging,ACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.7962,0.7191,2.0957,10
+Beras Medium I,LightGBM-Bagging,ACI,Kenaikan BBM (Sep-Des 2022),87,0.8621,1.0287,1.5599,8
+Beras Medium I,LightGBM-Bagging,ACI,El Nino (Jul 2023-Apr 2024),211,0.891,2.3349,3.2306,8
+Beras Medium I,LightGBM-Bagging,ACI,Ramadan-Lebaran (±2 minggu),241,0.9087,1.3742,1.7798,5
+Beras Medium I,LightGBM-Bagging,ACI,Periode tenang,948,0.9367,1.1117,1.2994,5
+Beras Medium I,LightGBM-Bagging,DtACI,COVID-19 (Mar-Agu 2020),93,0.8817,0.9295,1.154,3
+Beras Medium I,LightGBM-Bagging,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8217,0.8777,2.1355,10
+Beras Medium I,LightGBM-Bagging,DtACI,Kenaikan BBM (Sep-Des 2022),87,0.8621,0.9946,1.5809,8
+Beras Medium I,LightGBM-Bagging,DtACI,El Nino (Jul 2023-Apr 2024),211,0.8673,2.1674,3.2338,8
+Beras Medium I,LightGBM-Bagging,DtACI,Ramadan-Lebaran (±2 minggu),241,0.8963,1.3857,1.8096,5
+Beras Medium I,LightGBM-Bagging,DtACI,Periode tenang,948,0.9198,1.0118,1.2661,5
+Beras Medium I,LightGBM-Bagging,SPCI,COVID-19 (Mar-Agu 2020),93,0.9247,0.9318,1.1418,2
+Beras Medium I,LightGBM-Bagging,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8153,0.7158,1.8483,8
+Beras Medium I,LightGBM-Bagging,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.8736,0.8268,1.2675,8
+Beras Medium I,LightGBM-Bagging,SPCI,El Nino (Jul 2023-Apr 2024),211,0.7156,1.2451,3.0993,19
+Beras Medium I,LightGBM-Bagging,SPCI,Ramadan-Lebaran (±2 minggu),241,0.8216,1.0592,2.0987,5
+Beras Medium I,LightGBM-Bagging,SPCI,Periode tenang,948,0.9409,0.9812,1.2978,9
+Beras Medium I,LightGBM-Bagging,ACI-VS,COVID-19 (Mar-Agu 2020),93,0.8817,1.0224,1.2607,3
+Beras Medium I,LightGBM-Bagging,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.9045,1.9809,2.6581,8
+Beras Medium I,LightGBM-Bagging,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.9195,1.4857,1.7041,6
+Beras Medium I,LightGBM-Bagging,ACI-VS,El Nino (Jul 2023-Apr 2024),211,0.8673,2.2742,3.2054,7
+Beras Medium I,LightGBM-Bagging,ACI-VS,Ramadan-Lebaran (±2 minggu),241,0.9129,1.5996,1.9846,4
+Beras Medium I,LightGBM-Bagging,ACI-VS,Periode tenang,948,0.9156,0.994,1.2469,5
+Beras Medium I,LightGBM-Bagging,DtACI-VS,COVID-19 (Mar-Agu 2020),93,0.8817,1.0355,1.2837,3
+Beras Medium I,LightGBM-Bagging,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8981,1.947,2.6419,8
+Beras Medium I,LightGBM-Bagging,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.931,1.5432,1.704,5
+Beras Medium I,LightGBM-Bagging,DtACI-VS,El Nino (Jul 2023-Apr 2024),211,0.8673,2.2669,3.1389,7
+Beras Medium I,LightGBM-Bagging,DtACI-VS,Ramadan-Lebaran (±2 minggu),241,0.9129,1.5786,1.9746,4
+Beras Medium I,LightGBM-Bagging,DtACI-VS,Periode tenang,948,0.9146,0.9861,1.2444,5
+Beras Medium I,LightGBM-BlockBagging,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),93,0.8172,0.8884,1.1629,3
+Beras Medium I,LightGBM-BlockBagging,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),157,0.8535,0.8308,1.9392,10
+Beras Medium I,LightGBM-BlockBagging,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.8736,1.0518,1.5064,8
+Beras Medium I,LightGBM-BlockBagging,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),211,0.7962,1.608,3.201,14
+Beras Medium I,LightGBM-BlockBagging,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),241,0.8755,1.1359,1.6873,5
+Beras Medium I,LightGBM-BlockBagging,Gaussian (non-CP),Periode tenang,948,0.9272,1.1006,1.3714,7
+Beras Medium I,LightGBM-BlockBagging,Split CP,COVID-19 (Mar-Agu 2020),93,0.9355,1.0229,1.1377,3
+Beras Medium I,LightGBM-BlockBagging,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.9299,1.0225,1.7006,8
+Beras Medium I,LightGBM-BlockBagging,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.8736,1.0228,1.5194,8
+Beras Medium I,LightGBM-BlockBagging,Split CP,El Nino (Jul 2023-Apr 2024),211,0.5735,1.0242,4.5244,19
+Beras Medium I,LightGBM-BlockBagging,Split CP,Ramadan-Lebaran (±2 minggu),241,0.834,1.024,2.1522,7
+Beras Medium I,LightGBM-BlockBagging,Split CP,Periode tenang,948,0.9325,1.0234,1.3315,7
+Beras Medium I,LightGBM-BlockBagging,Rolling CP,COVID-19 (Mar-Agu 2020),93,0.914,0.9754,1.1171,3
+Beras Medium I,LightGBM-BlockBagging,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.7962,0.809,1.835,10
+Beras Medium I,LightGBM-BlockBagging,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,0.7471,0.9377,1.5644,8
+Beras Medium I,LightGBM-BlockBagging,Rolling CP,El Nino (Jul 2023-Apr 2024),211,0.7725,1.6293,3.1152,17
+Beras Medium I,LightGBM-BlockBagging,Rolling CP,Ramadan-Lebaran (±2 minggu),241,0.9212,1.2583,1.6019,4
+Beras Medium I,LightGBM-BlockBagging,Rolling CP,Periode tenang,948,0.9473,1.1491,1.3119,5
+Beras Medium I,LightGBM-BlockBagging,ACI,COVID-19 (Mar-Agu 2020),93,0.8495,0.9362,1.1321,3
+Beras Medium I,LightGBM-BlockBagging,ACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.7962,0.715,2.1094,10
+Beras Medium I,LightGBM-BlockBagging,ACI,Kenaikan BBM (Sep-Des 2022),87,0.8276,1.0367,1.5682,8
+Beras Medium I,LightGBM-BlockBagging,ACI,El Nino (Jul 2023-Apr 2024),211,0.8768,2.1385,3.1117,8
+Beras Medium I,LightGBM-BlockBagging,ACI,Ramadan-Lebaran (±2 minggu),241,0.9129,1.3567,1.6874,2
+Beras Medium I,LightGBM-BlockBagging,ACI,Periode tenang,948,0.9388,1.1121,1.2745,5
+Beras Medium I,LightGBM-BlockBagging,DtACI,COVID-19 (Mar-Agu 2020),93,0.8925,0.9933,1.1805,3
+Beras Medium I,LightGBM-BlockBagging,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8344,1.0742,2.2445,10
+Beras Medium I,LightGBM-BlockBagging,DtACI,Kenaikan BBM (Sep-Des 2022),87,0.8161,1.037,1.5664,8
+Beras Medium I,LightGBM-BlockBagging,DtACI,El Nino (Jul 2023-Apr 2024),211,0.8578,2.0602,3.1914,8
+Beras Medium I,LightGBM-BlockBagging,DtACI,Ramadan-Lebaran (±2 minggu),241,0.9087,1.3716,1.7092,4
+Beras Medium I,LightGBM-BlockBagging,DtACI,Periode tenang,948,0.9124,1.0026,1.2322,5
+Beras Medium I,LightGBM-BlockBagging,SPCI,COVID-19 (Mar-Agu 2020),93,0.9247,0.9364,1.1046,2
+Beras Medium I,LightGBM-BlockBagging,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8535,0.6971,1.7399,8
+Beras Medium I,LightGBM-BlockBagging,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.7471,0.7693,1.3564,8
+Beras Medium I,LightGBM-BlockBagging,SPCI,El Nino (Jul 2023-Apr 2024),211,0.7109,1.1811,3.1827,8
+Beras Medium I,LightGBM-BlockBagging,SPCI,Ramadan-Lebaran (±2 minggu),241,0.8216,1.0069,2.1371,5
+Beras Medium I,LightGBM-BlockBagging,SPCI,Periode tenang,948,0.9357,0.9538,1.2715,9
+Beras Medium I,LightGBM-BlockBagging,ACI-VS,COVID-19 (Mar-Agu 2020),93,0.914,1.0985,1.256,3
+Beras Medium I,LightGBM-BlockBagging,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.9045,2.0312,2.5569,8
+Beras Medium I,LightGBM-BlockBagging,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.977,1.7849,1.7982,2
+Beras Medium I,LightGBM-BlockBagging,ACI-VS,El Nino (Jul 2023-Apr 2024),211,0.8578,2.1122,3.0558,8
+Beras Medium I,LightGBM-BlockBagging,ACI-VS,Ramadan-Lebaran (±2 minggu),241,0.9004,1.5557,1.929,5
+Beras Medium I,LightGBM-BlockBagging,ACI-VS,Periode tenang,948,0.9146,0.9891,1.2309,5
+Beras Medium I,LightGBM-BlockBagging,DtACI-VS,COVID-19 (Mar-Agu 2020),93,0.8925,1.0787,1.2701,3
+Beras Medium I,LightGBM-BlockBagging,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.9045,1.9729,2.5532,8
+Beras Medium I,LightGBM-BlockBagging,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.954,1.7621,1.7933,3
+Beras Medium I,LightGBM-BlockBagging,DtACI-VS,El Nino (Jul 2023-Apr 2024),211,0.8626,2.1316,2.9968,8
+Beras Medium I,LightGBM-BlockBagging,DtACI-VS,Ramadan-Lebaran (±2 minggu),241,0.9004,1.5116,1.8923,5
+Beras Medium I,LightGBM-BlockBagging,DtACI-VS,Periode tenang,948,0.9135,0.9774,1.229,5
+Bawang Merah,Naive,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),93,0.7957,14.1613,20.0251,7
+Bawang Merah,Naive,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),157,0.758,8.1039,25.4453,15
+Bawang Merah,Naive,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,1.0,16.2114,16.2114,0
+Bawang Merah,Naive,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),211,0.7915,9.8073,28.3106,8
+Bawang Merah,Naive,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),241,0.9212,13.5035,26.0367,7
+Bawang Merah,Naive,Gaussian (non-CP),Periode tenang,948,0.9346,14.0316,16.6409,12
+Bawang Merah,Naive,Split CP,COVID-19 (Mar-Agu 2020),93,0.6667,12.9446,21.9446,28
+Bawang Merah,Naive,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8471,12.9446,22.9142,14
+Bawang Merah,Naive,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.9885,12.9446,13.0882,1
+Bawang Merah,Naive,Split CP,El Nino (Jul 2023-Apr 2024),211,0.872,12.9446,26.8336,6
+Bawang Merah,Naive,Split CP,Ramadan-Lebaran (±2 minggu),241,0.9046,12.9446,25.0099,6
+Bawang Merah,Naive,Split CP,Periode tenang,948,0.9167,12.9446,16.2505,12
+Bawang Merah,Naive,Rolling CP,COVID-19 (Mar-Agu 2020),93,0.7419,13.0062,21.8283,17
+Bawang Merah,Naive,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.7452,7.7904,27.0809,16
 Bawang Merah,Naive,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,1.0,16.6863,16.6863,0
-Bawang Merah,Naive,Rolling CP,El Nino (Jul 2023-Apr 2024),213,0.8216,10.3081,27.762,8
-Bawang Merah,Naive,Rolling CP,Ramadan-Lebaran (±2 minggu),256,0.9023,13.2264,25.3337,6
-Bawang Merah,Naive,Rolling CP,Periode tenang,956,0.9372,13.7708,16.5018,12
-Bawang Merah,Naive,ACI,COVID-19 (Mar-Agu 2020),108,0.8148,13.596,20.5219,12
-Bawang Merah,Naive,ACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.7412,8.004,25.0013,15
-Bawang Merah,Naive,ACI,Kenaikan BBM (Sep-Des 2022),87,1.0,23.9941,23.9941,0
-Bawang Merah,Naive,ACI,El Nino (Jul 2023-Apr 2024),213,0.8169,11.4942,27.3338,8
-Bawang Merah,Naive,ACI,Ramadan-Lebaran (±2 minggu),256,0.9023,13.728,25.0669,6
-Bawang Merah,Naive,ACI,Periode tenang,956,0.9508,14.7054,16.6403,8
-Bawang Merah,Naive,DtACI,COVID-19 (Mar-Agu 2020),108,0.8611,13.4468,19.8618,10
-Bawang Merah,Naive,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.7882,10.9521,21.6129,9
-Bawang Merah,Naive,DtACI,Kenaikan BBM (Sep-Des 2022),87,1.0,25.0886,25.0886,0
-Bawang Merah,Naive,DtACI,El Nino (Jul 2023-Apr 2024),213,0.7981,10.8824,29.6159,10
-Bawang Merah,Naive,DtACI,Ramadan-Lebaran (±2 minggu),256,0.8945,12.0378,25.1368,7
-Bawang Merah,Naive,DtACI,Periode tenang,956,0.931,13.9656,16.1068,10
-Bawang Merah,Naive,SPCI,COVID-19 (Mar-Agu 2020),108,0.6759,8.7608,20.2206,18
-Bawang Merah,Naive,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8118,7.8219,15.0347,15
-Bawang Merah,Naive,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.954,7.1162,8.3704,3
-Bawang Merah,Naive,SPCI,El Nino (Jul 2023-Apr 2024),213,0.7934,7.7522,23.6608,8
-Bawang Merah,Naive,SPCI,Ramadan-Lebaran (±2 minggu),256,0.8516,8.7658,22.2019,8
-Bawang Merah,Naive,SPCI,Periode tenang,956,0.8818,8.8651,11.5867,6
-Bawang Merah,Naive,ACI-VS,COVID-19 (Mar-Agu 2020),108,0.8889,16.4232,21.493,6
-Bawang Merah,Naive,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8412,15.3563,22.3227,8
-Bawang Merah,Naive,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,1.0,17.5626,17.5626,0
-Bawang Merah,Naive,ACI-VS,El Nino (Jul 2023-Apr 2024),213,0.8685,17.1254,31.043,10
-Bawang Merah,Naive,ACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8594,11.582,24.1316,8
-Bawang Merah,Naive,ACI-VS,Periode tenang,956,0.9132,16.1695,19.8213,11
-Bawang Merah,Naive,DtACI-VS,COVID-19 (Mar-Agu 2020),108,0.8889,16.4368,21.428,6
-Bawang Merah,Naive,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8471,13.7163,21.3741,8
-Bawang Merah,Naive,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,1.0,15.996,15.996,0
-Bawang Merah,Naive,DtACI-VS,El Nino (Jul 2023-Apr 2024),213,0.8685,16.4046,30.7534,10
-Bawang Merah,Naive,DtACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8594,11.2417,23.9368,8
-Bawang Merah,Naive,DtACI-VS,Periode tenang,956,0.9048,15.1849,19.0497,12
-Bawang Merah,LightGBM,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),108,0.8611,10.2907,13.1619,7
-Bawang Merah,LightGBM,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),170,0.7353,7.1091,18.8694,16
-Bawang Merah,LightGBM,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.9655,10.8865,11.3848,3
-Bawang Merah,LightGBM,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),213,0.8545,7.4601,22.2616,8
-Bawang Merah,LightGBM,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),256,0.9219,9.8886,21.5621,6
-Bawang Merah,LightGBM,Gaussian (non-CP),Periode tenang,956,0.9362,10.1334,11.9906,6
-Bawang Merah,LightGBM,Split CP,COVID-19 (Mar-Agu 2020),108,0.787,9.1592,13.71,9
-Bawang Merah,LightGBM,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8235,9.2599,17.9926,16
-Bawang Merah,LightGBM,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.9655,9.2741,10.2927,3
-Bawang Merah,LightGBM,Split CP,El Nino (Jul 2023-Apr 2024),213,0.9108,9.2082,22.3026,6
-Bawang Merah,LightGBM,Split CP,Ramadan-Lebaran (±2 minggu),256,0.9062,9.3124,20.6864,6
-Bawang Merah,LightGBM,Split CP,Periode tenang,956,0.9226,9.1818,11.027,6
-Bawang Merah,LightGBM,Rolling CP,COVID-19 (Mar-Agu 2020),108,0.8241,9.4988,13.2793,8
-Bawang Merah,LightGBM,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.7588,7.4773,19.319,23
-Bawang Merah,LightGBM,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,0.9655,10.8886,11.5506,3
-Bawang Merah,LightGBM,Rolling CP,El Nino (Jul 2023-Apr 2024),213,0.8826,7.7155,22.4269,7
-Bawang Merah,LightGBM,Rolling CP,Ramadan-Lebaran (±2 minggu),256,0.9141,9.3787,21.2698,6
-Bawang Merah,LightGBM,Rolling CP,Periode tenang,956,0.9289,9.2938,11.3282,6
-Bawang Merah,LightGBM,ACI,COVID-19 (Mar-Agu 2020),108,0.8704,10.0958,13.3422,8
-Bawang Merah,LightGBM,ACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.7765,7.7635,18.8764,16
-Bawang Merah,LightGBM,ACI,Kenaikan BBM (Sep-Des 2022),87,1.0,12.0712,12.0712,0
-Bawang Merah,LightGBM,ACI,El Nino (Jul 2023-Apr 2024),213,0.8498,7.109,22.8679,8
-Bawang Merah,LightGBM,ACI,Ramadan-Lebaran (±2 minggu),256,0.8945,8.9125,21.5581,6
-Bawang Merah,LightGBM,ACI,Periode tenang,956,0.9289,9.3992,11.4037,6
-Bawang Merah,LightGBM,DtACI,COVID-19 (Mar-Agu 2020),108,0.8611,9.8965,13.386,8
-Bawang Merah,LightGBM,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8,8.7831,18.6437,14
-Bawang Merah,LightGBM,DtACI,Kenaikan BBM (Sep-Des 2022),87,1.0,12.3738,12.3738,0
-Bawang Merah,LightGBM,DtACI,El Nino (Jul 2023-Apr 2024),213,0.8592,7.406,22.6032,8
-Bawang Merah,LightGBM,DtACI,Ramadan-Lebaran (±2 minggu),256,0.9023,8.9916,21.3776,6
-Bawang Merah,LightGBM,DtACI,Periode tenang,956,0.9195,9.2567,11.4662,6
-Bawang Merah,LightGBM,SPCI,COVID-19 (Mar-Agu 2020),108,0.713,8.8661,14.9104,11
-Bawang Merah,LightGBM,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8,8.258,17.4146,15
-Bawang Merah,LightGBM,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.9195,7.255,10.7721,5
-Bawang Merah,LightGBM,SPCI,El Nino (Jul 2023-Apr 2024),213,0.8357,7.5987,22.9518,7
-Bawang Merah,LightGBM,SPCI,Ramadan-Lebaran (±2 minggu),256,0.8711,8.2068,21.617,7
-Bawang Merah,LightGBM,SPCI,Periode tenang,956,0.8891,8.4688,11.5155,7
-Bawang Merah,LightGBM,ACI-VS,COVID-19 (Mar-Agu 2020),108,0.9444,12.2863,14.5813,3
-Bawang Merah,LightGBM,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8588,12.6791,17.032,11
-Bawang Merah,LightGBM,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.9655,10.8905,11.2179,3
-Bawang Merah,LightGBM,ACI-VS,El Nino (Jul 2023-Apr 2024),213,0.8732,8.984,23.7895,9
-Bawang Merah,LightGBM,ACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8672,8.4119,21.2505,6
-Bawang Merah,LightGBM,ACI-VS,Periode tenang,956,0.9079,10.5025,13.3006,7
-Bawang Merah,LightGBM,DtACI-VS,COVID-19 (Mar-Agu 2020),108,0.9444,12.3221,14.5858,3
-Bawang Merah,LightGBM,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8588,12.0725,16.6447,10
-Bawang Merah,LightGBM,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.931,10.1751,10.9165,5
-Bawang Merah,LightGBM,DtACI-VS,El Nino (Jul 2023-Apr 2024),213,0.8732,9.6259,24.0352,9
-Bawang Merah,LightGBM,DtACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8672,8.315,20.9183,6
-Bawang Merah,LightGBM,DtACI-VS,Periode tenang,956,0.9069,10.4706,13.2727,7
-Bawang Merah,LightGBM-Bagging,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),108,0.8611,10.0868,12.7344,8
-Bawang Merah,LightGBM-Bagging,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),170,0.7529,6.5952,17.712,16
-Bawang Merah,LightGBM-Bagging,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.9655,10.2127,10.6947,3
-Bawang Merah,LightGBM-Bagging,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),213,0.8638,7.1562,21.8644,8
-Bawang Merah,LightGBM-Bagging,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),256,0.9102,9.5643,21.1257,6
-Bawang Merah,LightGBM-Bagging,Gaussian (non-CP),Periode tenang,956,0.9404,9.8723,11.4892,6
-Bawang Merah,LightGBM-Bagging,Split CP,COVID-19 (Mar-Agu 2020),108,0.787,9.1187,13.2604,9
-Bawang Merah,LightGBM-Bagging,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8294,9.2322,16.4539,15
-Bawang Merah,LightGBM-Bagging,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.9655,9.2063,10.0154,3
-Bawang Merah,LightGBM-Bagging,Split CP,El Nino (Jul 2023-Apr 2024),213,0.9155,9.1631,21.9298,6
-Bawang Merah,LightGBM-Bagging,Split CP,Ramadan-Lebaran (±2 minggu),256,0.9102,9.2586,20.3322,6
-Bawang Merah,LightGBM-Bagging,Split CP,Periode tenang,956,0.9362,9.1344,10.7061,6
-Bawang Merah,LightGBM-Bagging,Rolling CP,COVID-19 (Mar-Agu 2020),108,0.8148,9.2521,13.1071,9
-Bawang Merah,LightGBM-Bagging,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.7706,6.8345,18.3666,16
-Bawang Merah,LightGBM-Bagging,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,0.9655,10.2874,10.9099,3
-Bawang Merah,LightGBM-Bagging,Rolling CP,El Nino (Jul 2023-Apr 2024),213,0.8779,7.3761,22.1324,8
-Bawang Merah,LightGBM-Bagging,Rolling CP,Ramadan-Lebaran (±2 minggu),256,0.8906,8.8781,20.8666,6
-Bawang Merah,LightGBM-Bagging,Rolling CP,Periode tenang,956,0.9362,9.0715,10.8717,6
-Bawang Merah,LightGBM-Bagging,ACI,COVID-19 (Mar-Agu 2020),108,0.8704,9.4219,13.0768,8
-Bawang Merah,LightGBM-Bagging,ACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.7529,6.7669,18.0829,15
-Bawang Merah,LightGBM-Bagging,ACI,Kenaikan BBM (Sep-Des 2022),87,1.0,12.1115,12.1115,0
-Bawang Merah,LightGBM-Bagging,ACI,El Nino (Jul 2023-Apr 2024),213,0.8545,6.7511,22.3424,8
-Bawang Merah,LightGBM-Bagging,ACI,Ramadan-Lebaran (±2 minggu),256,0.8867,8.5045,21.0663,6
-Bawang Merah,LightGBM-Bagging,ACI,Periode tenang,956,0.931,9.1154,10.8399,6
-Bawang Merah,LightGBM-Bagging,DtACI,COVID-19 (Mar-Agu 2020),108,0.8704,9.4321,13.0157,8
-Bawang Merah,LightGBM-Bagging,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8,8.3419,17.7868,12
-Bawang Merah,LightGBM-Bagging,DtACI,Kenaikan BBM (Sep-Des 2022),87,1.0,12.0304,12.0304,0
-Bawang Merah,LightGBM-Bagging,DtACI,El Nino (Jul 2023-Apr 2024),213,0.8545,6.9194,22.243,8
-Bawang Merah,LightGBM-Bagging,DtACI,Ramadan-Lebaran (±2 minggu),256,0.8867,8.4621,20.8956,6
-Bawang Merah,LightGBM-Bagging,DtACI,Periode tenang,956,0.9268,8.9705,10.9415,6
-Bawang Merah,LightGBM-Bagging,SPCI,COVID-19 (Mar-Agu 2020),108,0.7222,8.4984,14.1662,11
-Bawang Merah,LightGBM-Bagging,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.7882,7.9607,17.2588,14
-Bawang Merah,LightGBM-Bagging,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.9195,6.9195,9.9383,5
-Bawang Merah,LightGBM-Bagging,SPCI,El Nino (Jul 2023-Apr 2024),213,0.8122,7.3013,23.2401,7
-Bawang Merah,LightGBM-Bagging,SPCI,Ramadan-Lebaran (±2 minggu),256,0.8398,7.975,22.0114,7
-Bawang Merah,LightGBM-Bagging,SPCI,Periode tenang,956,0.9038,8.2001,11.054,6
-Bawang Merah,LightGBM-Bagging,ACI-VS,COVID-19 (Mar-Agu 2020),108,0.9259,12.5645,14.8802,4
-Bawang Merah,LightGBM-Bagging,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8706,11.9693,16.5846,10
-Bawang Merah,LightGBM-Bagging,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.9425,9.6257,10.1451,5
-Bawang Merah,LightGBM-Bagging,ACI-VS,El Nino (Jul 2023-Apr 2024),213,0.8638,9.1914,23.1304,9
-Bawang Merah,LightGBM-Bagging,ACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8555,8.174,20.5328,6
-Bawang Merah,LightGBM-Bagging,ACI-VS,Periode tenang,956,0.9174,10.8931,13.4489,7
-Bawang Merah,LightGBM-Bagging,DtACI-VS,COVID-19 (Mar-Agu 2020),108,0.9259,12.4203,14.6601,4
-Bawang Merah,LightGBM-Bagging,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8706,11.6636,16.4762,10
-Bawang Merah,LightGBM-Bagging,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.9425,9.3548,9.9692,5
-Bawang Merah,LightGBM-Bagging,DtACI-VS,El Nino (Jul 2023-Apr 2024),213,0.8638,9.2701,23.2379,9
-Bawang Merah,LightGBM-Bagging,DtACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8516,8.1155,20.5347,6
-Bawang Merah,LightGBM-Bagging,DtACI-VS,Periode tenang,956,0.9142,10.4249,12.955,7
-Bawang Merah,LightGBM-Bagging,EnbPI,COVID-19 (Mar-Agu 2020),108,0.6667,7.1952,16.6729,11
-Bawang Merah,LightGBM-Bagging,EnbPI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.6118,4.8282,22.6858,25
-Bawang Merah,LightGBM-Bagging,EnbPI,Kenaikan BBM (Sep-Des 2022),87,0.9195,6.3002,8.9746,4
-Bawang Merah,LightGBM-Bagging,EnbPI,El Nino (Jul 2023-Apr 2024),213,0.7793,5.5029,23.5036,8
-Bawang Merah,LightGBM-Bagging,EnbPI,Ramadan-Lebaran (±2 minggu),256,0.8242,6.4784,21.0885,6
-Bawang Merah,LightGBM-Bagging,EnbPI,Periode tenang,956,0.8515,6.9692,10.9676,10
-Bawang Merah,LightGBM-BlockBagging,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),108,0.8148,10.0073,14.4424,8
-Bawang Merah,LightGBM-BlockBagging,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),170,0.7647,6.8325,18.8371,16
-Bawang Merah,LightGBM-BlockBagging,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.977,10.7647,10.8937,2
-Bawang Merah,LightGBM-BlockBagging,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),213,0.8638,7.0009,21.9985,8
-Bawang Merah,LightGBM-BlockBagging,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),256,0.918,9.6496,21.544,6
-Bawang Merah,LightGBM-BlockBagging,Gaussian (non-CP),Periode tenang,956,0.9372,9.9912,11.7831,6
-Bawang Merah,LightGBM-BlockBagging,Split CP,COVID-19 (Mar-Agu 2020),108,0.8241,10.6404,13.7909,7
-Bawang Merah,LightGBM-BlockBagging,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8706,10.7496,16.8362,14
-Bawang Merah,LightGBM-BlockBagging,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.977,10.7048,10.8598,2
-Bawang Merah,LightGBM-BlockBagging,Split CP,El Nino (Jul 2023-Apr 2024),213,0.9249,10.6659,22.139,6
-Bawang Merah,LightGBM-BlockBagging,Split CP,Ramadan-Lebaran (±2 minggu),256,0.9219,10.7805,20.7658,6
-Bawang Merah,LightGBM-BlockBagging,Split CP,Periode tenang,956,0.9582,10.6346,11.5304,4
-Bawang Merah,LightGBM-BlockBagging,Rolling CP,COVID-19 (Mar-Agu 2020),108,0.7963,9.8887,14.9587,8
-Bawang Merah,LightGBM-BlockBagging,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.7706,6.9788,19.3747,16
-Bawang Merah,LightGBM-BlockBagging,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,0.977,11.3173,11.3577,2
-Bawang Merah,LightGBM-BlockBagging,Rolling CP,El Nino (Jul 2023-Apr 2024),213,0.8685,6.907,22.1735,8
-Bawang Merah,LightGBM-BlockBagging,Rolling CP,Ramadan-Lebaran (±2 minggu),256,0.8984,9.0706,21.4912,6
-Bawang Merah,LightGBM-BlockBagging,Rolling CP,Periode tenang,956,0.932,9.2989,11.1428,6
-Bawang Merah,LightGBM-BlockBagging,ACI,COVID-19 (Mar-Agu 2020),108,0.8333,9.7686,15.0884,9
-Bawang Merah,LightGBM-BlockBagging,ACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.7588,6.8461,19.268,16
-Bawang Merah,LightGBM-BlockBagging,ACI,Kenaikan BBM (Sep-Des 2022),87,1.0,13.4944,13.4944,0
-Bawang Merah,LightGBM-BlockBagging,ACI,El Nino (Jul 2023-Apr 2024),213,0.8498,6.4194,22.4839,8
-Bawang Merah,LightGBM-BlockBagging,ACI,Ramadan-Lebaran (±2 minggu),256,0.8906,8.4699,21.6111,6
-Bawang Merah,LightGBM-BlockBagging,ACI,Periode tenang,956,0.9331,9.2512,11.1002,6
-Bawang Merah,LightGBM-BlockBagging,DtACI,COVID-19 (Mar-Agu 2020),108,0.8519,9.9228,14.7999,8
-Bawang Merah,LightGBM-BlockBagging,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8353,8.7144,18.1254,12
-Bawang Merah,LightGBM-BlockBagging,DtACI,Kenaikan BBM (Sep-Des 2022),87,1.0,12.4149,12.4149,0
-Bawang Merah,LightGBM-BlockBagging,DtACI,El Nino (Jul 2023-Apr 2024),213,0.8404,7.0056,22.5391,8
-Bawang Merah,LightGBM-BlockBagging,DtACI,Ramadan-Lebaran (±2 minggu),256,0.8945,8.2513,21.2145,6
-Bawang Merah,LightGBM-BlockBagging,DtACI,Periode tenang,956,0.9289,9.0423,11.1511,6
-Bawang Merah,LightGBM-BlockBagging,SPCI,COVID-19 (Mar-Agu 2020),108,0.6944,8.7172,16.1668,16
-Bawang Merah,LightGBM-BlockBagging,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.7765,7.6731,16.7658,15
-Bawang Merah,LightGBM-BlockBagging,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.908,6.8127,9.8866,5
-Bawang Merah,LightGBM-BlockBagging,SPCI,El Nino (Jul 2023-Apr 2024),213,0.8357,7.4636,22.6034,7
-Bawang Merah,LightGBM-BlockBagging,SPCI,Ramadan-Lebaran (±2 minggu),256,0.8711,7.9819,21.1496,7
-Bawang Merah,LightGBM-BlockBagging,SPCI,Periode tenang,956,0.8818,8.2831,11.4318,6
-Bawang Merah,LightGBM-BlockBagging,ACI-VS,COVID-19 (Mar-Agu 2020),108,0.9167,14.1518,16.4511,4
-Bawang Merah,LightGBM-BlockBagging,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8706,12.6127,17.7459,8
-Bawang Merah,LightGBM-BlockBagging,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.9425,9.7694,10.5458,5
-Bawang Merah,LightGBM-BlockBagging,ACI-VS,El Nino (Jul 2023-Apr 2024),213,0.8592,10.1937,23.033,7
-Bawang Merah,LightGBM-BlockBagging,ACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8398,8.4277,20.5846,6
-Bawang Merah,LightGBM-BlockBagging,ACI-VS,Periode tenang,956,0.9153,11.5741,14.1247,7
-Bawang Merah,LightGBM-BlockBagging,DtACI-VS,COVID-19 (Mar-Agu 2020),108,0.9167,13.9622,16.2657,4
-Bawang Merah,LightGBM-BlockBagging,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8647,11.8559,17.5574,8
-Bawang Merah,LightGBM-BlockBagging,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.9425,9.3941,10.2598,5
-Bawang Merah,LightGBM-BlockBagging,DtACI-VS,El Nino (Jul 2023-Apr 2024),213,0.8545,9.8631,22.9039,7
-Bawang Merah,LightGBM-BlockBagging,DtACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8359,8.212,20.5716,6
-Bawang Merah,LightGBM-BlockBagging,DtACI-VS,Periode tenang,956,0.9121,10.9743,13.5427,7
-Bawang Merah,LightGBM-BlockBagging,EnbPI-Block,COVID-19 (Mar-Agu 2020),108,0.8241,10.0019,13.9717,7
-Bawang Merah,LightGBM-BlockBagging,EnbPI-Block,Krisis migor + HET (Nov 2021-Jul 2022),170,0.7588,6.797,19.554,16
-Bawang Merah,LightGBM-BlockBagging,EnbPI-Block,Kenaikan BBM (Sep-Des 2022),87,0.977,10.9831,11.2492,2
-Bawang Merah,LightGBM-BlockBagging,EnbPI-Block,El Nino (Jul 2023-Apr 2024),213,0.8732,7.1474,22.2401,7
-Bawang Merah,LightGBM-BlockBagging,EnbPI-Block,Ramadan-Lebaran (±2 minggu),256,0.8984,8.9788,21.2862,6
-Bawang Merah,LightGBM-BlockBagging,EnbPI-Block,Periode tenang,956,0.9268,9.2065,11.0763,6
-Cabai Merah Keriting,Naive,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),108,0.9259,24.6802,30.1273,5
-Cabai Merah Keriting,Naive,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),170,0.8765,23.9763,31.2302,7
-Cabai Merah Keriting,Naive,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.8736,26.0732,31.5221,5
-Cabai Merah Keriting,Naive,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),213,0.8404,21.8889,37.0533,11
-Cabai Merah Keriting,Naive,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),256,0.7656,23.8694,47.2103,7
-Cabai Merah Keriting,Naive,Gaussian (non-CP),Periode tenang,952,0.916,24.2645,31.0432,10
-Cabai Merah Keriting,Naive,Split CP,COVID-19 (Mar-Agu 2020),108,0.9074,22.5372,27.633,5
-Cabai Merah Keriting,Naive,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8294,22.5372,31.2868,7
-Cabai Merah Keriting,Naive,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.8276,22.5372,31.7373,5
-Cabai Merah Keriting,Naive,Split CP,El Nino (Jul 2023-Apr 2024),213,0.8638,22.5372,35.5849,8
-Cabai Merah Keriting,Naive,Split CP,Ramadan-Lebaran (±2 minggu),256,0.7383,22.5372,47.0097,8
-Cabai Merah Keriting,Naive,Split CP,Periode tenang,952,0.9149,22.5372,29.9371,11
-Cabai Merah Keriting,Naive,Rolling CP,COVID-19 (Mar-Agu 2020),108,0.9074,22.895,27.6573,5
-Cabai Merah Keriting,Naive,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8941,25.0425,30.4439,7
-Cabai Merah Keriting,Naive,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,0.8506,25.6482,31.2526,5
-Cabai Merah Keriting,Naive,Rolling CP,El Nino (Jul 2023-Apr 2024),213,0.8545,24.1814,37.0213,11
-Cabai Merah Keriting,Naive,Rolling CP,Ramadan-Lebaran (±2 minggu),256,0.7734,24.6435,45.3552,7
-Cabai Merah Keriting,Naive,Rolling CP,Periode tenang,952,0.9212,24.7286,31.4618,10
-Cabai Merah Keriting,Naive,ACI,COVID-19 (Mar-Agu 2020),108,0.9074,22.421,27.8002,5
-Cabai Merah Keriting,Naive,ACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8882,25.6459,30.8533,7
-Cabai Merah Keriting,Naive,ACI,Kenaikan BBM (Sep-Des 2022),87,0.8851,27.5898,31.5249,5
-Cabai Merah Keriting,Naive,ACI,El Nino (Jul 2023-Apr 2024),213,0.8826,26.4615,37.8655,11
-Cabai Merah Keriting,Naive,ACI,Ramadan-Lebaran (±2 minggu),256,0.7812,26.0752,44.5721,6
-Cabai Merah Keriting,Naive,ACI,Periode tenang,952,0.9296,26.3033,32.799,10
-Cabai Merah Keriting,Naive,DtACI,COVID-19 (Mar-Agu 2020),108,0.9074,22.6489,27.9958,5
-Cabai Merah Keriting,Naive,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8941,25.5807,30.8553,7
-Cabai Merah Keriting,Naive,DtACI,Kenaikan BBM (Sep-Des 2022),87,0.8851,26.4909,31.1812,5
-Cabai Merah Keriting,Naive,DtACI,El Nino (Jul 2023-Apr 2024),213,0.8779,25.2098,37.7848,11
-Cabai Merah Keriting,Naive,DtACI,Ramadan-Lebaran (±2 minggu),256,0.7812,24.8455,45.9355,6
-Cabai Merah Keriting,Naive,DtACI,Periode tenang,952,0.9233,25.4099,32.1887,14
-Cabai Merah Keriting,Naive,SPCI,COVID-19 (Mar-Agu 2020),108,0.8611,19.2488,29.3933,5
-Cabai Merah Keriting,Naive,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.7765,21.0072,38.9497,9
-Cabai Merah Keriting,Naive,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.8161,20.0002,34.9201,5
-Cabai Merah Keriting,Naive,SPCI,El Nino (Jul 2023-Apr 2024),213,0.8263,22.1487,41.1167,9
-Cabai Merah Keriting,Naive,SPCI,Ramadan-Lebaran (±2 minggu),256,0.7148,21.6187,53.8353,9
-Cabai Merah Keriting,Naive,SPCI,Periode tenang,952,0.8666,21.3311,31.2749,9
-Cabai Merah Keriting,Naive,ACI-VS,COVID-19 (Mar-Agu 2020),108,0.9167,24.2173,30.1631,5
-Cabai Merah Keriting,Naive,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.9471,32.6176,34.2115,3
-Cabai Merah Keriting,Naive,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.9195,28.6232,34.6321,5
-Cabai Merah Keriting,Naive,ACI-VS,El Nino (Jul 2023-Apr 2024),213,0.9108,29.9615,42.3575,7
-Cabai Merah Keriting,Naive,ACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8672,30.4767,48.0874,9
-Cabai Merah Keriting,Naive,ACI-VS,Periode tenang,952,0.895,26.1746,35.953,12
-Cabai Merah Keriting,Naive,DtACI-VS,COVID-19 (Mar-Agu 2020),108,0.9167,24.7987,30.6445,5
-Cabai Merah Keriting,Naive,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.9294,32.5885,34.4336,4
-Cabai Merah Keriting,Naive,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.9195,29.5116,35.1429,5
-Cabai Merah Keriting,Naive,DtACI-VS,El Nino (Jul 2023-Apr 2024),213,0.9108,30.5598,42.3306,7
-Cabai Merah Keriting,Naive,DtACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8672,30.8278,47.9408,9
-Cabai Merah Keriting,Naive,DtACI-VS,Periode tenang,952,0.9002,26.5394,35.5213,11
-Cabai Merah Keriting,LightGBM,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),108,0.9259,25.8967,29.3363,3
-Cabai Merah Keriting,LightGBM,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),170,0.8588,19.9707,32.5681,13
-Cabai Merah Keriting,LightGBM,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.8851,22.4927,26.3818,5
-Cabai Merah Keriting,LightGBM,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),213,0.8732,21.3153,29.6826,4
-Cabai Merah Keriting,LightGBM,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),256,0.8477,22.3179,33.3305,4
-Cabai Merah Keriting,LightGBM,Gaussian (non-CP),Periode tenang,952,0.9275,22.4396,29.6243,10
-Cabai Merah Keriting,LightGBM,Split CP,COVID-19 (Mar-Agu 2020),108,0.8981,23.9541,28.4837,3
-Cabai Merah Keriting,LightGBM,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.9118,23.988,31.8609,11
-Cabai Merah Keriting,LightGBM,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.931,23.7455,25.7175,4
-Cabai Merah Keriting,LightGBM,Split CP,El Nino (Jul 2023-Apr 2024),213,0.9155,24.0661,29.0879,4
-Cabai Merah Keriting,LightGBM,Split CP,Ramadan-Lebaran (±2 minggu),256,0.8672,23.9748,32.1077,4
-Cabai Merah Keriting,LightGBM,Split CP,Periode tenang,952,0.9391,24.0666,30.1051,6
-Cabai Merah Keriting,LightGBM,Rolling CP,COVID-19 (Mar-Agu 2020),108,0.9259,25.4687,28.796,3
-Cabai Merah Keriting,LightGBM,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8529,19.8416,33.1797,13
-Cabai Merah Keriting,LightGBM,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,0.8851,21.8169,26.7902,5
-Cabai Merah Keriting,LightGBM,Rolling CP,El Nino (Jul 2023-Apr 2024),213,0.8638,21.8558,29.7127,4
-Cabai Merah Keriting,LightGBM,Rolling CP,Ramadan-Lebaran (±2 minggu),256,0.8359,22.0891,33.3546,4
-Cabai Merah Keriting,LightGBM,Rolling CP,Periode tenang,952,0.917,22.0532,30.0703,10
-Cabai Merah Keriting,LightGBM,ACI,COVID-19 (Mar-Agu 2020),108,0.9167,25.3321,29.262,3
-Cabai Merah Keriting,LightGBM,ACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8235,19.7564,33.5508,13
-Cabai Merah Keriting,LightGBM,ACI,Kenaikan BBM (Sep-Des 2022),87,0.908,26.1755,28.2258,4
-Cabai Merah Keriting,LightGBM,ACI,El Nino (Jul 2023-Apr 2024),213,0.892,23.6611,30.1911,4
-Cabai Merah Keriting,LightGBM,ACI,Ramadan-Lebaran (±2 minggu),256,0.8281,22.7759,34.1294,4
-Cabai Merah Keriting,LightGBM,ACI,Periode tenang,952,0.9181,22.6733,30.7957,11
-Cabai Merah Keriting,LightGBM,DtACI,COVID-19 (Mar-Agu 2020),108,0.9074,25.5777,29.2781,3
-Cabai Merah Keriting,LightGBM,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8235,20.1503,33.2324,13
-Cabai Merah Keriting,LightGBM,DtACI,Kenaikan BBM (Sep-Des 2022),87,0.8851,23.4281,27.0781,5
-Cabai Merah Keriting,LightGBM,DtACI,El Nino (Jul 2023-Apr 2024),213,0.8826,23.1063,30.085,4
-Cabai Merah Keriting,LightGBM,DtACI,Ramadan-Lebaran (±2 minggu),256,0.8164,22.2661,33.9317,4
-Cabai Merah Keriting,LightGBM,DtACI,Periode tenang,952,0.9191,22.2083,30.4854,11
-Cabai Merah Keriting,LightGBM,SPCI,COVID-19 (Mar-Agu 2020),108,0.8611,23.1993,30.5726,4
-Cabai Merah Keriting,LightGBM,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8647,20.5865,31.9353,10
-Cabai Merah Keriting,LightGBM,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.8621,19.4393,26.9652,5
-Cabai Merah Keriting,LightGBM,SPCI,El Nino (Jul 2023-Apr 2024),213,0.8732,20.7439,31.3347,5
-Cabai Merah Keriting,LightGBM,SPCI,Ramadan-Lebaran (±2 minggu),256,0.8281,20.3451,33.2484,5
-Cabai Merah Keriting,LightGBM,SPCI,Periode tenang,952,0.8918,21.1189,30.6378,6
-Cabai Merah Keriting,LightGBM,ACI-VS,COVID-19 (Mar-Agu 2020),108,0.9259,28.7503,31.8394,3
-Cabai Merah Keriting,LightGBM,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8647,27.3674,32.2127,5
-Cabai Merah Keriting,LightGBM,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.9425,26.5238,27.1757,2
-Cabai Merah Keriting,LightGBM,ACI-VS,El Nino (Jul 2023-Apr 2024),213,0.8967,28.2341,36.347,5
-Cabai Merah Keriting,LightGBM,ACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8555,26.97,37.1347,8
-Cabai Merah Keriting,LightGBM,ACI-VS,Periode tenang,952,0.9065,25.2954,34.7277,11
-Cabai Merah Keriting,LightGBM,DtACI-VS,COVID-19 (Mar-Agu 2020),108,0.9259,27.8529,31.3319,3
-Cabai Merah Keriting,LightGBM,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8588,26.6315,32.0272,6
-Cabai Merah Keriting,LightGBM,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.931,25.9263,27.5539,3
-Cabai Merah Keriting,LightGBM,DtACI-VS,El Nino (Jul 2023-Apr 2024),213,0.8967,27.8918,36.099,4
-Cabai Merah Keriting,LightGBM,DtACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8477,26.5701,37.3996,8
-Cabai Merah Keriting,LightGBM,DtACI-VS,Periode tenang,952,0.9097,25.1541,34.4695,11
-Cabai Merah Keriting,LightGBM-Bagging,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),108,0.9444,25.222,28.0715,2
-Cabai Merah Keriting,LightGBM-Bagging,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),170,0.8412,19.7518,29.9298,12
-Cabai Merah Keriting,LightGBM-Bagging,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.8736,21.5415,26.33,5
-Cabai Merah Keriting,LightGBM-Bagging,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),213,0.8592,20.5804,30.2915,5
-Cabai Merah Keriting,LightGBM-Bagging,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),256,0.8398,21.6852,35.3175,6
-Cabai Merah Keriting,LightGBM-Bagging,Gaussian (non-CP),Periode tenang,952,0.9296,21.9059,28.9435,11
-Cabai Merah Keriting,LightGBM-Bagging,Split CP,COVID-19 (Mar-Agu 2020),108,0.9167,23.3141,27.1065,3
-Cabai Merah Keriting,LightGBM-Bagging,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.9176,23.4293,29.0658,9
-Cabai Merah Keriting,LightGBM-Bagging,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.931,23.1848,25.5709,5
-Cabai Merah Keriting,LightGBM-Bagging,Split CP,El Nino (Jul 2023-Apr 2024),213,0.9061,23.481,29.3051,4
-Cabai Merah Keriting,LightGBM-Bagging,Split CP,Ramadan-Lebaran (±2 minggu),256,0.8594,23.3827,33.2996,4
-Cabai Merah Keriting,LightGBM-Bagging,Split CP,Periode tenang,952,0.9401,23.4826,29.3652,6
-Cabai Merah Keriting,LightGBM-Bagging,Rolling CP,COVID-19 (Mar-Agu 2020),108,0.9352,24.5522,27.591,2
-Cabai Merah Keriting,LightGBM-Bagging,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8471,20.0608,30.0945,11
-Cabai Merah Keriting,LightGBM-Bagging,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,0.8736,21.8495,26.2187,5
-Cabai Merah Keriting,LightGBM-Bagging,Rolling CP,El Nino (Jul 2023-Apr 2024),213,0.8685,21.3141,30.3096,4
-Cabai Merah Keriting,LightGBM-Bagging,Rolling CP,Ramadan-Lebaran (±2 minggu),256,0.8281,21.8554,35.2913,6
-Cabai Merah Keriting,LightGBM-Bagging,Rolling CP,Periode tenang,952,0.9212,21.8625,29.4881,11
-Cabai Merah Keriting,LightGBM-Bagging,ACI,COVID-19 (Mar-Agu 2020),108,0.9259,23.612,27.3675,3
-Cabai Merah Keriting,LightGBM-Bagging,ACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8529,19.909,30.3774,10
-Cabai Merah Keriting,LightGBM-Bagging,ACI,Kenaikan BBM (Sep-Des 2022),87,0.908,23.9565,27.0854,5
-Cabai Merah Keriting,LightGBM-Bagging,ACI,El Nino (Jul 2023-Apr 2024),213,0.8826,23.182,30.7877,4
-Cabai Merah Keriting,LightGBM-Bagging,ACI,Ramadan-Lebaran (±2 minggu),256,0.8203,22.4687,35.5208,6
-Cabai Merah Keriting,LightGBM-Bagging,ACI,Periode tenang,952,0.9191,22.3296,30.3703,11
-Cabai Merah Keriting,LightGBM-Bagging,DtACI,COVID-19 (Mar-Agu 2020),108,0.9259,24.309,27.8761,3
-Cabai Merah Keriting,LightGBM-Bagging,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8588,19.9175,30.2026,10
-Cabai Merah Keriting,LightGBM-Bagging,DtACI,Kenaikan BBM (Sep-Des 2022),87,0.908,22.7798,26.137,5
-Cabai Merah Keriting,LightGBM-Bagging,DtACI,El Nino (Jul 2023-Apr 2024),213,0.8685,22.4229,30.6238,4
-Cabai Merah Keriting,LightGBM-Bagging,DtACI,Ramadan-Lebaran (±2 minggu),256,0.8242,22.1244,35.6941,6
-Cabai Merah Keriting,LightGBM-Bagging,DtACI,Periode tenang,952,0.9212,21.9682,30.1133,11
-Cabai Merah Keriting,LightGBM-Bagging,SPCI,COVID-19 (Mar-Agu 2020),108,0.8611,22.2469,31.6288,4
-Cabai Merah Keriting,LightGBM-Bagging,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8706,19.931,29.6174,9
-Cabai Merah Keriting,LightGBM-Bagging,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.8736,19.6084,28.0234,5
-Cabai Merah Keriting,LightGBM-Bagging,SPCI,El Nino (Jul 2023-Apr 2024),213,0.8451,20.242,32.8598,5
-Cabai Merah Keriting,LightGBM-Bagging,SPCI,Ramadan-Lebaran (±2 minggu),256,0.7891,20.0557,38.0266,6
-Cabai Merah Keriting,LightGBM-Bagging,SPCI,Periode tenang,952,0.8887,20.7688,29.7663,7
-Cabai Merah Keriting,LightGBM-Bagging,ACI-VS,COVID-19 (Mar-Agu 2020),108,0.9352,26.7391,29.444,2
-Cabai Merah Keriting,LightGBM-Bagging,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8941,25.1266,30.426,4
-Cabai Merah Keriting,LightGBM-Bagging,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.8851,23.7557,27.696,5
-Cabai Merah Keriting,LightGBM-Bagging,ACI-VS,El Nino (Jul 2023-Apr 2024),213,0.8967,29.2114,36.8886,6
-Cabai Merah Keriting,LightGBM-Bagging,ACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8516,26.2064,39.2094,8
-Cabai Merah Keriting,LightGBM-Bagging,ACI-VS,Periode tenang,952,0.9076,23.9499,33.4853,11
-Cabai Merah Keriting,LightGBM-Bagging,DtACI-VS,COVID-19 (Mar-Agu 2020),108,0.9167,26.4209,29.2108,3
-Cabai Merah Keriting,LightGBM-Bagging,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8941,25.0075,30.2833,4
-Cabai Merah Keriting,LightGBM-Bagging,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.8851,23.5112,27.5898,5
-Cabai Merah Keriting,LightGBM-Bagging,DtACI-VS,El Nino (Jul 2023-Apr 2024),213,0.8967,28.6625,36.4449,6
-Cabai Merah Keriting,LightGBM-Bagging,DtACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8438,25.9738,39.0689,8
-Cabai Merah Keriting,LightGBM-Bagging,DtACI-VS,Periode tenang,952,0.9118,23.8772,33.2144,11
-Cabai Merah Keriting,LightGBM-Bagging,EnbPI,COVID-19 (Mar-Agu 2020),108,0.8241,16.5454,28.6703,5
-Cabai Merah Keriting,LightGBM-Bagging,EnbPI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.7647,16.188,34.2831,13
-Cabai Merah Keriting,LightGBM-Bagging,EnbPI,Kenaikan BBM (Sep-Des 2022),87,0.8276,16.69,30.0505,5
-Cabai Merah Keriting,LightGBM-Bagging,EnbPI,El Nino (Jul 2023-Apr 2024),213,0.8169,18.1631,32.2363,6
-Cabai Merah Keriting,LightGBM-Bagging,EnbPI,Ramadan-Lebaran (±2 minggu),256,0.7383,17.3123,39.2542,7
-Cabai Merah Keriting,LightGBM-Bagging,EnbPI,Periode tenang,952,0.8613,17.5259,30.4876,11
-Cabai Merah Keriting,LightGBM-BlockBagging,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),108,0.9352,25.3501,28.6479,3
-Cabai Merah Keriting,LightGBM-BlockBagging,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),170,0.8353,19.928,31.7377,11
-Cabai Merah Keriting,LightGBM-BlockBagging,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.908,22.4544,25.9545,5
-Cabai Merah Keriting,LightGBM-BlockBagging,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),213,0.8498,20.2196,30.4468,6
-Cabai Merah Keriting,LightGBM-BlockBagging,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),256,0.8359,21.973,35.3178,6
-Cabai Merah Keriting,LightGBM-BlockBagging,Gaussian (non-CP),Periode tenang,952,0.9254,22.1973,28.9522,11
-Cabai Merah Keriting,LightGBM-BlockBagging,Split CP,COVID-19 (Mar-Agu 2020),108,0.9167,23.3152,27.7592,3
-Cabai Merah Keriting,LightGBM-BlockBagging,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.9,23.2967,30.6484,11
-Cabai Merah Keriting,LightGBM-BlockBagging,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.9195,23.1472,25.5588,5
-Cabai Merah Keriting,LightGBM-BlockBagging,Split CP,El Nino (Jul 2023-Apr 2024),213,0.9061,23.3693,29.358,5
-Cabai Merah Keriting,LightGBM-BlockBagging,Split CP,Ramadan-Lebaran (±2 minggu),256,0.8555,23.2958,33.3921,5
-Cabai Merah Keriting,LightGBM-BlockBagging,Split CP,Periode tenang,952,0.9338,23.4286,29.1807,6
-Cabai Merah Keriting,LightGBM-BlockBagging,Rolling CP,COVID-19 (Mar-Agu 2020),108,0.9259,24.7337,28.4622,3
-Cabai Merah Keriting,LightGBM-BlockBagging,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8588,20.8624,31.9136,11
-Cabai Merah Keriting,LightGBM-BlockBagging,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,0.908,22.4496,26.0925,5
-Cabai Merah Keriting,LightGBM-BlockBagging,Rolling CP,El Nino (Jul 2023-Apr 2024),213,0.8779,21.1148,30.051,6
-Cabai Merah Keriting,LightGBM-BlockBagging,Rolling CP,Ramadan-Lebaran (±2 minggu),256,0.8281,22.1109,35.4339,6
-Cabai Merah Keriting,LightGBM-BlockBagging,Rolling CP,Periode tenang,952,0.9212,22.1898,29.4711,11
-Cabai Merah Keriting,LightGBM-BlockBagging,ACI,COVID-19 (Mar-Agu 2020),108,0.9259,24.5414,28.6983,3
-Cabai Merah Keriting,LightGBM-BlockBagging,ACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8529,21.0923,32.1438,11
-Cabai Merah Keriting,LightGBM-BlockBagging,ACI,Kenaikan BBM (Sep-Des 2022),87,0.9195,24.7547,27.1579,5
-Cabai Merah Keriting,LightGBM-BlockBagging,ACI,El Nino (Jul 2023-Apr 2024),213,0.8732,22.3532,30.5558,5
-Cabai Merah Keriting,LightGBM-BlockBagging,ACI,Ramadan-Lebaran (±2 minggu),256,0.832,23.0379,35.5872,6
-Cabai Merah Keriting,LightGBM-BlockBagging,ACI,Periode tenang,952,0.9233,23.0747,30.3701,11
-Cabai Merah Keriting,LightGBM-BlockBagging,DtACI,COVID-19 (Mar-Agu 2020),108,0.9259,24.9642,28.9022,3
-Cabai Merah Keriting,LightGBM-BlockBagging,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8529,21.241,31.9408,11
-Cabai Merah Keriting,LightGBM-BlockBagging,DtACI,Kenaikan BBM (Sep-Des 2022),87,0.9195,23.2946,26.6118,5
-Cabai Merah Keriting,LightGBM-BlockBagging,DtACI,El Nino (Jul 2023-Apr 2024),213,0.8779,21.6531,30.566,5
-Cabai Merah Keriting,LightGBM-BlockBagging,DtACI,Ramadan-Lebaran (±2 minggu),256,0.8203,22.2137,36.1652,7
-Cabai Merah Keriting,LightGBM-BlockBagging,DtACI,Periode tenang,952,0.9181,22.4474,30.0556,11
-Cabai Merah Keriting,LightGBM-BlockBagging,SPCI,COVID-19 (Mar-Agu 2020),108,0.8889,21.7092,30.9728,5
-Cabai Merah Keriting,LightGBM-BlockBagging,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8235,20.3787,31.5298,10
-Cabai Merah Keriting,LightGBM-BlockBagging,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.8736,19.643,29.0519,5
-Cabai Merah Keriting,LightGBM-BlockBagging,SPCI,El Nino (Jul 2023-Apr 2024),213,0.8404,20.2736,32.8371,6
-Cabai Merah Keriting,LightGBM-BlockBagging,SPCI,Ramadan-Lebaran (±2 minggu),256,0.7695,20.0647,38.974,6
-Cabai Merah Keriting,LightGBM-BlockBagging,SPCI,Periode tenang,952,0.8897,20.6329,29.7072,7
-Cabai Merah Keriting,LightGBM-BlockBagging,ACI-VS,COVID-19 (Mar-Agu 2020),108,0.9167,25.8276,30.2548,3
-Cabai Merah Keriting,LightGBM-BlockBagging,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.9059,27.4054,32.0814,5
-Cabai Merah Keriting,LightGBM-BlockBagging,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.8966,23.7138,26.9873,5
-Cabai Merah Keriting,LightGBM-BlockBagging,ACI-VS,El Nino (Jul 2023-Apr 2024),213,0.892,29.2248,37.6688,6
-Cabai Merah Keriting,LightGBM-BlockBagging,ACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8555,27.6186,39.8393,8
-Cabai Merah Keriting,LightGBM-BlockBagging,ACI-VS,Periode tenang,952,0.9034,24.9258,34.1806,15
-Cabai Merah Keriting,LightGBM-BlockBagging,DtACI-VS,COVID-19 (Mar-Agu 2020),108,0.9167,26.3954,30.5164,3
-Cabai Merah Keriting,LightGBM-BlockBagging,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.9059,27.2933,31.9997,5
-Cabai Merah Keriting,LightGBM-BlockBagging,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.8966,23.4661,26.7045,5
-Cabai Merah Keriting,LightGBM-BlockBagging,DtACI-VS,El Nino (Jul 2023-Apr 2024),213,0.8873,28.2044,36.9959,6
-Cabai Merah Keriting,LightGBM-BlockBagging,DtACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8516,26.7501,39.3762,8
-Cabai Merah Keriting,LightGBM-BlockBagging,DtACI-VS,Periode tenang,952,0.9044,24.5534,33.6427,15
-Cabai Merah Keriting,LightGBM-BlockBagging,EnbPI-Block,COVID-19 (Mar-Agu 2020),108,0.9167,23.7685,28.0424,3
-Cabai Merah Keriting,LightGBM-BlockBagging,EnbPI-Block,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8294,20.3843,33.089,12
-Cabai Merah Keriting,LightGBM-BlockBagging,EnbPI-Block,Kenaikan BBM (Sep-Des 2022),87,0.8736,21.7518,27.1622,5
-Cabai Merah Keriting,LightGBM-BlockBagging,EnbPI-Block,El Nino (Jul 2023-Apr 2024),213,0.8967,22.0224,29.3125,4
-Cabai Merah Keriting,LightGBM-BlockBagging,EnbPI-Block,Ramadan-Lebaran (±2 minggu),256,0.8242,21.8499,35.2807,4
-Cabai Merah Keriting,LightGBM-BlockBagging,EnbPI-Block,Periode tenang,952,0.9191,22.0145,29.7539,11
-Minyak Goreng Curah,Naive,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),105,0.8952,2.5636,3.8631,6
-Minyak Goreng Curah,Naive,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),170,0.7588,4.8575,15.2886,11
-Minyak Goreng Curah,Naive,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,1.0,8.1871,8.1871,0
-Minyak Goreng Curah,Naive,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),213,0.8873,1.604,2.4275,8
-Minyak Goreng Curah,Naive,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),256,0.8867,2.5337,8.4285,9
-Minyak Goreng Curah,Naive,Gaussian (non-CP),Periode tenang,955,0.9005,2.2226,3.2595,13
-Minyak Goreng Curah,Naive,Split CP,COVID-19 (Mar-Agu 2020),105,0.8286,1.7778,4.3535,8
-Minyak Goreng Curah,Naive,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.4471,1.7778,23.2808,28
+Bawang Merah,Naive,Rolling CP,El Nino (Jul 2023-Apr 2024),211,0.8009,9.8701,27.8216,8
+Bawang Merah,Naive,Rolling CP,Ramadan-Lebaran (±2 minggu),241,0.9004,13.096,26.2485,8
+Bawang Merah,Naive,Rolling CP,Periode tenang,948,0.9367,13.8791,16.656,12
+Bawang Merah,Naive,ACI,COVID-19 (Mar-Agu 2020),93,0.8065,13.6624,21.1782,12
+Bawang Merah,Naive,ACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.7006,7.8172,25.9678,14
+Bawang Merah,Naive,ACI,Kenaikan BBM (Sep-Des 2022),87,1.0,24.2857,24.2857,0
+Bawang Merah,Naive,ACI,El Nino (Jul 2023-Apr 2024),211,0.8199,10.9752,27.7153,8
+Bawang Merah,Naive,ACI,Ramadan-Lebaran (±2 minggu),241,0.8838,13.6172,26.0366,6
+Bawang Merah,Naive,ACI,Periode tenang,948,0.9557,14.5925,16.5499,8
+Bawang Merah,Naive,DtACI,COVID-19 (Mar-Agu 2020),93,0.8495,13.6148,20.7702,11
+Bawang Merah,Naive,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.7834,11.0547,21.6874,9
+Bawang Merah,Naive,DtACI,Kenaikan BBM (Sep-Des 2022),87,1.0,25.5477,25.5477,0
+Bawang Merah,Naive,DtACI,El Nino (Jul 2023-Apr 2024),211,0.7962,11.3522,29.8822,11
+Bawang Merah,Naive,DtACI,Ramadan-Lebaran (±2 minggu),241,0.888,12.2808,25.622,7
+Bawang Merah,Naive,DtACI,Periode tenang,948,0.9409,14.412,16.4498,8
+Bawang Merah,Naive,SPCI,COVID-19 (Mar-Agu 2020),93,0.6559,8.6975,22.6371,26
+Bawang Merah,Naive,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8217,8.3667,14.8293,13
+Bawang Merah,Naive,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.9425,7.1057,8.3408,3
+Bawang Merah,Naive,SPCI,El Nino (Jul 2023-Apr 2024),211,0.7915,7.7834,25.2866,8
+Bawang Merah,Naive,SPCI,Ramadan-Lebaran (±2 minggu),241,0.8672,8.6638,22.7845,8
+Bawang Merah,Naive,SPCI,Periode tenang,948,0.8808,8.9461,11.9046,9
+Bawang Merah,Naive,ACI-VS,COVID-19 (Mar-Agu 2020),93,0.8817,16.5306,22.1129,6
+Bawang Merah,Naive,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8408,13.9728,22.2859,8
+Bawang Merah,Naive,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,1.0,17.0698,17.0698,0
+Bawang Merah,Naive,ACI-VS,El Nino (Jul 2023-Apr 2024),211,0.8673,16.2326,31.2951,10
+Bawang Merah,Naive,ACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8631,11.9481,24.6198,7
+Bawang Merah,Naive,ACI-VS,Periode tenang,948,0.9051,15.7497,19.3183,11
+Bawang Merah,Naive,DtACI-VS,COVID-19 (Mar-Agu 2020),93,0.8817,16.7134,22.0885,6
+Bawang Merah,Naive,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.828,13.206,21.8577,8
+Bawang Merah,Naive,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,1.0,16.539,16.539,0
+Bawang Merah,Naive,DtACI-VS,El Nino (Jul 2023-Apr 2024),211,0.8673,15.9679,31.1844,10
+Bawang Merah,Naive,DtACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8548,11.3417,24.3969,8
+Bawang Merah,Naive,DtACI-VS,Periode tenang,948,0.903,14.9574,18.7216,11
+Bawang Merah,LightGBM,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),93,0.8495,10.6879,14.7806,7
+Bawang Merah,LightGBM,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),157,0.6879,7.6855,20.7954,23
+Bawang Merah,LightGBM,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.977,12.0331,12.1874,2
+Bawang Merah,LightGBM,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),211,0.8341,7.6674,23.6263,8
+Bawang Merah,LightGBM,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),241,0.917,10.5214,22.4498,6
+Bawang Merah,LightGBM,Gaussian (non-CP),Periode tenang,948,0.9314,10.6983,12.6892,6
+Bawang Merah,LightGBM,Split CP,COVID-19 (Mar-Agu 2020),93,0.8065,10.2812,14.707,7
+Bawang Merah,LightGBM,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8153,10.4027,19.1688,23
+Bawang Merah,LightGBM,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.954,10.4354,11.0812,4
+Bawang Merah,LightGBM,Split CP,El Nino (Jul 2023-Apr 2024),211,0.9005,10.3515,23.4989,6
+Bawang Merah,LightGBM,Split CP,Ramadan-Lebaran (±2 minggu),241,0.917,10.466,21.6693,6
+Bawang Merah,LightGBM,Split CP,Periode tenang,948,0.9357,10.3363,11.9944,6
+Bawang Merah,LightGBM,Rolling CP,COVID-19 (Mar-Agu 2020),93,0.7957,9.8555,15.3481,8
+Bawang Merah,LightGBM,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.707,7.9488,21.6367,24
+Bawang Merah,LightGBM,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,0.977,11.9392,12.2529,2
+Bawang Merah,LightGBM,Rolling CP,El Nino (Jul 2023-Apr 2024),211,0.8863,8.704,23.7674,7
+Bawang Merah,LightGBM,Rolling CP,Ramadan-Lebaran (±2 minggu),241,0.9087,9.9356,22.3426,6
+Bawang Merah,LightGBM,Rolling CP,Periode tenang,948,0.9357,10.1566,12.0444,6
+Bawang Merah,LightGBM,ACI,COVID-19 (Mar-Agu 2020),93,0.8172,9.6677,15.7975,8
+Bawang Merah,LightGBM,ACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.7707,8.8993,19.9725,14
+Bawang Merah,LightGBM,ACI,Kenaikan BBM (Sep-Des 2022),87,1.0,13.8316,13.8316,0
+Bawang Merah,LightGBM,ACI,El Nino (Jul 2023-Apr 2024),211,0.872,7.8087,24.3283,8
+Bawang Merah,LightGBM,ACI,Ramadan-Lebaran (±2 minggu),241,0.9087,9.5809,22.7576,6
+Bawang Merah,LightGBM,ACI,Periode tenang,948,0.9251,10.1605,12.1052,7
+Bawang Merah,LightGBM,DtACI,COVID-19 (Mar-Agu 2020),93,0.8387,10.0075,15.4044,8
+Bawang Merah,LightGBM,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.7707,9.5847,20.6483,14
+Bawang Merah,LightGBM,DtACI,Kenaikan BBM (Sep-Des 2022),87,1.0,13.0914,13.0914,0
+Bawang Merah,LightGBM,DtACI,El Nino (Jul 2023-Apr 2024),211,0.8768,8.1636,24.0583,8
+Bawang Merah,LightGBM,DtACI,Ramadan-Lebaran (±2 minggu),241,0.9087,9.5277,22.4721,6
+Bawang Merah,LightGBM,DtACI,Periode tenang,948,0.9219,9.9398,12.2493,7
+Bawang Merah,LightGBM,SPCI,COVID-19 (Mar-Agu 2020),93,0.7957,8.8308,16.2029,7
+Bawang Merah,LightGBM,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.7643,8.5587,20.2361,24
+Bawang Merah,LightGBM,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.908,7.924,11.78,6
+Bawang Merah,LightGBM,SPCI,El Nino (Jul 2023-Apr 2024),211,0.8152,7.895,24.4269,7
+Bawang Merah,LightGBM,SPCI,Ramadan-Lebaran (±2 minggu),241,0.8589,8.5918,22.2255,7
+Bawang Merah,LightGBM,SPCI,Periode tenang,948,0.8987,8.5989,11.7154,6
+Bawang Merah,LightGBM,ACI-VS,COVID-19 (Mar-Agu 2020),93,0.8925,14.4262,17.8629,6
+Bawang Merah,LightGBM,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8726,13.9413,18.6433,8
+Bawang Merah,LightGBM,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.954,11.7413,12.5525,4
+Bawang Merah,LightGBM,ACI-VS,El Nino (Jul 2023-Apr 2024),211,0.8768,11.8182,25.0491,8
+Bawang Merah,LightGBM,ACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8589,9.4843,21.2599,7
+Bawang Merah,LightGBM,ACI-VS,Periode tenang,948,0.9124,12.0664,14.761,6
+Bawang Merah,LightGBM,DtACI-VS,COVID-19 (Mar-Agu 2020),93,0.871,14.1832,17.8821,6
+Bawang Merah,LightGBM,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8726,13.3988,18.4833,8
+Bawang Merah,LightGBM,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.954,10.8302,11.8865,4
+Bawang Merah,LightGBM,DtACI-VS,El Nino (Jul 2023-Apr 2024),211,0.8673,11.6819,24.8759,8
+Bawang Merah,LightGBM,DtACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8631,9.3668,21.0873,6
+Bawang Merah,LightGBM,DtACI-VS,Periode tenang,948,0.9124,11.6347,14.366,6
+Bawang Merah,LightGBM-Bagging,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),93,0.8602,10.6128,14.2254,7
+Bawang Merah,LightGBM-Bagging,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),157,0.6815,7.3559,20.47,15
+Bawang Merah,LightGBM-Bagging,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.9885,11.6276,11.7784,1
+Bawang Merah,LightGBM-Bagging,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),211,0.8436,7.4249,23.3724,7
+Bawang Merah,LightGBM-Bagging,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),241,0.917,10.244,22.426,6
+Bawang Merah,LightGBM-Bagging,Gaussian (non-CP),Periode tenang,948,0.9314,10.4851,12.4363,6
+Bawang Merah,LightGBM-Bagging,Split CP,COVID-19 (Mar-Agu 2020),93,0.8387,10.0428,14.1157,7
+Bawang Merah,LightGBM-Bagging,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8217,10.1622,18.4385,15
+Bawang Merah,LightGBM-Bagging,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.954,10.1648,10.727,4
+Bawang Merah,LightGBM-Bagging,Split CP,El Nino (Jul 2023-Apr 2024),211,0.8957,10.0955,23.3124,6
+Bawang Merah,LightGBM-Bagging,Split CP,Ramadan-Lebaran (±2 minggu),241,0.917,10.2096,21.5965,6
+Bawang Merah,LightGBM-Bagging,Split CP,Periode tenang,948,0.9346,10.0829,11.7437,6
+Bawang Merah,LightGBM-Bagging,Rolling CP,COVID-19 (Mar-Agu 2020),93,0.8065,9.8013,14.5408,8
+Bawang Merah,LightGBM-Bagging,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.707,7.7477,20.9428,23
+Bawang Merah,LightGBM-Bagging,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,0.977,11.4009,11.665,2
+Bawang Merah,LightGBM-Bagging,Rolling CP,El Nino (Jul 2023-Apr 2024),211,0.8863,8.3719,23.5362,7
+Bawang Merah,LightGBM-Bagging,Rolling CP,Ramadan-Lebaran (±2 minggu),241,0.9046,9.6088,22.2157,6
+Bawang Merah,LightGBM-Bagging,Rolling CP,Periode tenang,948,0.9357,9.8062,11.7997,6
+Bawang Merah,LightGBM-Bagging,ACI,COVID-19 (Mar-Agu 2020),93,0.8172,9.8804,14.956,8
+Bawang Merah,LightGBM-Bagging,ACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.758,8.5256,19.685,15
+Bawang Merah,LightGBM-Bagging,ACI,Kenaikan BBM (Sep-Des 2022),87,1.0,13.4326,13.4326,0
+Bawang Merah,LightGBM-Bagging,ACI,El Nino (Jul 2023-Apr 2024),211,0.8626,7.5061,23.9534,8
+Bawang Merah,LightGBM-Bagging,ACI,Ramadan-Lebaran (±2 minggu),241,0.9004,9.3026,22.637,6
+Bawang Merah,LightGBM-Bagging,ACI,Periode tenang,948,0.9314,9.8405,11.7761,7
+Bawang Merah,LightGBM-Bagging,DtACI,COVID-19 (Mar-Agu 2020),93,0.8495,9.9375,14.728,7
+Bawang Merah,LightGBM-Bagging,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.7707,9.3947,20.1944,13
+Bawang Merah,LightGBM-Bagging,DtACI,Kenaikan BBM (Sep-Des 2022),87,1.0,12.8325,12.8325,0
+Bawang Merah,LightGBM-Bagging,DtACI,El Nino (Jul 2023-Apr 2024),211,0.8815,7.9536,23.6316,7
+Bawang Merah,LightGBM-Bagging,DtACI,Ramadan-Lebaran (±2 minggu),241,0.9004,9.2326,22.367,6
+Bawang Merah,LightGBM-Bagging,DtACI,Periode tenang,948,0.9241,9.6071,11.9291,7
+Bawang Merah,LightGBM-Bagging,SPCI,COVID-19 (Mar-Agu 2020),93,0.7419,8.7607,15.6824,7
+Bawang Merah,LightGBM-Bagging,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.7834,8.3611,19.5208,24
+Bawang Merah,LightGBM-Bagging,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.8851,7.8087,11.3331,6
+Bawang Merah,LightGBM-Bagging,SPCI,El Nino (Jul 2023-Apr 2024),211,0.8199,7.7697,23.7034,7
+Bawang Merah,LightGBM-Bagging,SPCI,Ramadan-Lebaran (±2 minggu),241,0.8631,8.4142,21.942,7
+Bawang Merah,LightGBM-Bagging,SPCI,Periode tenang,948,0.8945,8.3967,11.9169,7
+Bawang Merah,LightGBM-Bagging,ACI-VS,COVID-19 (Mar-Agu 2020),93,0.9032,13.825,17.6268,7
+Bawang Merah,LightGBM-Bagging,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8599,13.884,18.1653,8
+Bawang Merah,LightGBM-Bagging,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.954,12.0009,12.7125,4
+Bawang Merah,LightGBM-Bagging,ACI-VS,El Nino (Jul 2023-Apr 2024),211,0.872,11.6853,24.8946,8
+Bawang Merah,LightGBM-Bagging,ACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8631,9.3104,21.5247,6
+Bawang Merah,LightGBM-Bagging,ACI-VS,Periode tenang,948,0.9188,11.7386,14.4136,7
+Bawang Merah,LightGBM-Bagging,DtACI-VS,COVID-19 (Mar-Agu 2020),93,0.914,14.1181,17.9562,6
+Bawang Merah,LightGBM-Bagging,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8599,13.33,17.8942,8
+Bawang Merah,LightGBM-Bagging,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.954,11.2302,12.0184,4
+Bawang Merah,LightGBM-Bagging,DtACI-VS,El Nino (Jul 2023-Apr 2024),211,0.8626,11.2764,24.3723,8
+Bawang Merah,LightGBM-Bagging,DtACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8589,9.0227,21.16,6
+Bawang Merah,LightGBM-Bagging,DtACI-VS,Periode tenang,948,0.9156,11.3272,13.9625,7
+Bawang Merah,LightGBM-BlockBagging,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),93,0.8065,10.589,14.8409,8
+Bawang Merah,LightGBM-BlockBagging,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),157,0.7197,7.4113,20.1163,15
+Bawang Merah,LightGBM-BlockBagging,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.9885,11.7459,11.8873,1
+Bawang Merah,LightGBM-BlockBagging,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),211,0.8531,7.4744,22.9143,8
+Bawang Merah,LightGBM-BlockBagging,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),241,0.917,10.2753,22.2765,6
+Bawang Merah,LightGBM-BlockBagging,Gaussian (non-CP),Periode tenang,948,0.9335,10.5076,12.412,6
+Bawang Merah,LightGBM-BlockBagging,Split CP,COVID-19 (Mar-Agu 2020),93,0.7742,10.5614,14.5267,8
+Bawang Merah,LightGBM-BlockBagging,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8471,10.678,17.9429,14
+Bawang Merah,LightGBM-BlockBagging,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.977,10.6698,11.0224,2
+Bawang Merah,LightGBM-BlockBagging,Split CP,El Nino (Jul 2023-Apr 2024),211,0.91,10.6008,23.0902,6
+Bawang Merah,LightGBM-BlockBagging,Split CP,Ramadan-Lebaran (±2 minggu),241,0.917,10.7211,21.4858,6
+Bawang Merah,LightGBM-BlockBagging,Split CP,Periode tenang,948,0.9462,10.5829,11.9055,5
+Bawang Merah,LightGBM-BlockBagging,Rolling CP,COVID-19 (Mar-Agu 2020),93,0.7849,10.0375,15.5488,9
+Bawang Merah,LightGBM-BlockBagging,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.7516,7.8638,20.3995,15
+Bawang Merah,LightGBM-BlockBagging,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,0.9885,11.4884,11.6698,1
+Bawang Merah,LightGBM-BlockBagging,Rolling CP,El Nino (Jul 2023-Apr 2024),211,0.9005,8.2502,23.362,6
+Bawang Merah,LightGBM-BlockBagging,Rolling CP,Ramadan-Lebaran (±2 minggu),241,0.9087,9.5969,22.1882,6
+Bawang Merah,LightGBM-BlockBagging,Rolling CP,Periode tenang,948,0.9314,9.7532,11.8278,7
+Bawang Merah,LightGBM-BlockBagging,ACI,COVID-19 (Mar-Agu 2020),93,0.7957,10.2629,15.7114,9
+Bawang Merah,LightGBM-BlockBagging,ACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.758,8.0328,19.8653,14
+Bawang Merah,LightGBM-BlockBagging,ACI,Kenaikan BBM (Sep-Des 2022),87,1.0,14.535,14.535,0
+Bawang Merah,LightGBM-BlockBagging,ACI,El Nino (Jul 2023-Apr 2024),211,0.8673,7.5525,23.4433,7
+Bawang Merah,LightGBM-BlockBagging,ACI,Ramadan-Lebaran (±2 minggu),241,0.8921,9.2969,22.5499,6
+Bawang Merah,LightGBM-BlockBagging,ACI,Periode tenang,948,0.9314,10.041,11.9114,7
+Bawang Merah,LightGBM-BlockBagging,DtACI,COVID-19 (Mar-Agu 2020),93,0.7957,10.2088,15.4481,9
+Bawang Merah,LightGBM-BlockBagging,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8025,9.8464,18.8251,11
+Bawang Merah,LightGBM-BlockBagging,DtACI,Kenaikan BBM (Sep-Des 2022),87,0.9655,11.9641,12.0813,3
+Bawang Merah,LightGBM-BlockBagging,DtACI,El Nino (Jul 2023-Apr 2024),211,0.8768,7.8156,23.4116,7
+Bawang Merah,LightGBM-BlockBagging,DtACI,Ramadan-Lebaran (±2 minggu),241,0.888,9.1833,22.5225,6
+Bawang Merah,LightGBM-BlockBagging,DtACI,Periode tenang,948,0.923,9.681,12.0013,7
+Bawang Merah,LightGBM-BlockBagging,SPCI,COVID-19 (Mar-Agu 2020),93,0.6344,8.6389,20.6521,26
+Bawang Merah,LightGBM-BlockBagging,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.7643,8.1588,17.6464,15
+Bawang Merah,LightGBM-BlockBagging,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.908,7.9798,11.4036,5
+Bawang Merah,LightGBM-BlockBagging,SPCI,El Nino (Jul 2023-Apr 2024),211,0.8057,7.8619,24.3824,7
+Bawang Merah,LightGBM-BlockBagging,SPCI,Ramadan-Lebaran (±2 minggu),241,0.8548,8.3449,21.5467,7
+Bawang Merah,LightGBM-BlockBagging,SPCI,Periode tenang,948,0.8924,8.3394,11.5531,6
+Bawang Merah,LightGBM-BlockBagging,ACI-VS,COVID-19 (Mar-Agu 2020),93,0.9032,13.1919,17.1037,5
+Bawang Merah,LightGBM-BlockBagging,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.879,13.2902,18.7579,8
+Bawang Merah,LightGBM-BlockBagging,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.954,11.4692,12.2662,4
+Bawang Merah,LightGBM-BlockBagging,ACI-VS,El Nino (Jul 2023-Apr 2024),211,0.872,10.6253,24.2903,8
+Bawang Merah,LightGBM-BlockBagging,ACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8548,9.2389,21.8508,6
+Bawang Merah,LightGBM-BlockBagging,ACI-VS,Periode tenang,948,0.9061,11.384,14.1072,7
+Bawang Merah,LightGBM-BlockBagging,DtACI-VS,COVID-19 (Mar-Agu 2020),93,0.9032,13.5162,17.3064,5
+Bawang Merah,LightGBM-BlockBagging,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.879,12.5456,18.2708,8
+Bawang Merah,LightGBM-BlockBagging,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.954,10.86,11.7144,4
+Bawang Merah,LightGBM-BlockBagging,DtACI-VS,El Nino (Jul 2023-Apr 2024),211,0.872,10.8264,24.3501,8
+Bawang Merah,LightGBM-BlockBagging,DtACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8506,9.0553,21.594,6
+Bawang Merah,LightGBM-BlockBagging,DtACI-VS,Periode tenang,948,0.9051,11.0763,13.8568,7
+Cabai Merah Keriting,Naive,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),93,0.9247,24.316,28.1308,4
+Cabai Merah Keriting,Naive,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),157,0.8662,23.7462,31.5562,6
+Cabai Merah Keriting,Naive,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.8736,26.1127,31.4474,5
+Cabai Merah Keriting,Naive,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),211,0.8389,21.8634,37.2733,11
+Cabai Merah Keriting,Naive,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),241,0.7676,23.7339,46.9228,7
+Cabai Merah Keriting,Naive,Gaussian (non-CP),Periode tenang,940,0.917,24.2706,31.1454,10
+Cabai Merah Keriting,Naive,Split CP,COVID-19 (Mar-Agu 2020),93,0.914,22.491,25.8153,3
+Cabai Merah Keriting,Naive,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.828,22.491,31.4527,6
+Cabai Merah Keriting,Naive,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.8046,22.491,31.7715,5
+Cabai Merah Keriting,Naive,Split CP,El Nino (Jul 2023-Apr 2024),211,0.8578,22.491,35.7271,8
+Cabai Merah Keriting,Naive,Split CP,Ramadan-Lebaran (±2 minggu),241,0.7469,22.491,46.7702,8
+Cabai Merah Keriting,Naive,Split CP,Periode tenang,940,0.9149,22.491,29.8872,11
+Cabai Merah Keriting,Naive,Rolling CP,COVID-19 (Mar-Agu 2020),93,0.914,22.5548,25.7098,3
+Cabai Merah Keriting,Naive,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8854,24.7988,31.1763,6
+Cabai Merah Keriting,Naive,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,0.8736,25.6535,31.0273,5
+Cabai Merah Keriting,Naive,Rolling CP,El Nino (Jul 2023-Apr 2024),211,0.8531,24.0799,37.6269,11
+Cabai Merah Keriting,Naive,Rolling CP,Ramadan-Lebaran (±2 minggu),241,0.7759,24.536,45.3715,7
+Cabai Merah Keriting,Naive,Rolling CP,Periode tenang,940,0.9234,24.7864,31.3026,10
+Cabai Merah Keriting,Naive,ACI,COVID-19 (Mar-Agu 2020),93,0.8925,22.1995,25.865,3
+Cabai Merah Keriting,Naive,ACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8917,25.5381,31.5632,6
+Cabai Merah Keriting,Naive,ACI,Kenaikan BBM (Sep-Des 2022),87,0.8966,27.2087,31.5917,5
+Cabai Merah Keriting,Naive,ACI,El Nino (Jul 2023-Apr 2024),211,0.8815,25.7114,38.288,11
+Cabai Merah Keriting,Naive,ACI,Ramadan-Lebaran (±2 minggu),241,0.7884,25.8177,44.6068,6
+Cabai Merah Keriting,Naive,ACI,Periode tenang,940,0.9309,25.9359,32.3622,10
+Cabai Merah Keriting,Naive,DtACI,COVID-19 (Mar-Agu 2020),93,0.9032,22.2691,25.8717,3
+Cabai Merah Keriting,Naive,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8917,25.4751,31.4617,6
+Cabai Merah Keriting,Naive,DtACI,Kenaikan BBM (Sep-Des 2022),87,0.8736,26.6627,31.6407,5
+Cabai Merah Keriting,Naive,DtACI,El Nino (Jul 2023-Apr 2024),211,0.8768,25.4022,38.1309,11
+Cabai Merah Keriting,Naive,DtACI,Ramadan-Lebaran (±2 minggu),241,0.7925,25.424,45.2073,6
+Cabai Merah Keriting,Naive,DtACI,Periode tenang,940,0.9223,25.55,32.1582,14
+Cabai Merah Keriting,Naive,SPCI,COVID-19 (Mar-Agu 2020),93,0.8602,18.9892,27.6447,4
+Cabai Merah Keriting,Naive,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.7834,20.3956,37.91,9
+Cabai Merah Keriting,Naive,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.8046,20.3754,37.1147,5
+Cabai Merah Keriting,Naive,SPCI,El Nino (Jul 2023-Apr 2024),211,0.8152,21.8187,39.687,11
+Cabai Merah Keriting,Naive,SPCI,Ramadan-Lebaran (±2 minggu),241,0.7178,21.6167,53.5971,9
+Cabai Merah Keriting,Naive,SPCI,Periode tenang,940,0.8755,21.3283,30.9834,9
+Cabai Merah Keriting,Naive,ACI-VS,COVID-19 (Mar-Agu 2020),93,0.914,23.8007,28.5963,3
+Cabai Merah Keriting,Naive,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.949,32.7519,34.4979,3
+Cabai Merah Keriting,Naive,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.9195,29.3356,34.5573,5
+Cabai Merah Keriting,Naive,ACI-VS,El Nino (Jul 2023-Apr 2024),211,0.91,30.8373,42.9223,7
+Cabai Merah Keriting,Naive,ACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8631,31.1758,48.443,9
+Cabai Merah Keriting,Naive,ACI-VS,Periode tenang,940,0.9,26.2355,35.7116,11
+Cabai Merah Keriting,Naive,DtACI-VS,COVID-19 (Mar-Agu 2020),93,0.9247,23.8579,28.8591,3
+Cabai Merah Keriting,Naive,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.9427,32.7416,34.4721,3
+Cabai Merah Keriting,Naive,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.9195,30.1028,35.0084,5
+Cabai Merah Keriting,Naive,DtACI-VS,El Nino (Jul 2023-Apr 2024),211,0.91,30.6645,42.5227,7
+Cabai Merah Keriting,Naive,DtACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8631,30.9906,48.1359,9
+Cabai Merah Keriting,Naive,DtACI-VS,Periode tenang,940,0.8989,26.4071,35.4602,11
+Cabai Merah Keriting,LightGBM,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),93,0.9462,27.2685,31.9592,3
+Cabai Merah Keriting,LightGBM,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),157,0.8344,21.1607,33.7646,13
+Cabai Merah Keriting,LightGBM,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.908,24.1006,27.3903,4
+Cabai Merah Keriting,LightGBM,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),211,0.8673,21.0691,30.4446,6
+Cabai Merah Keriting,LightGBM,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),241,0.8423,23.3004,34.7958,6
+Cabai Merah Keriting,LightGBM,Gaussian (non-CP),Periode tenang,940,0.9277,23.8137,31.0741,6
+Cabai Merah Keriting,LightGBM,Split CP,COVID-19 (Mar-Agu 2020),93,0.9247,23.5927,30.6915,3
+Cabai Merah Keriting,LightGBM,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8662,23.4818,32.0368,13
+Cabai Merah Keriting,LightGBM,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.9195,23.5034,26.678,4
+Cabai Merah Keriting,LightGBM,Split CP,El Nino (Jul 2023-Apr 2024),211,0.9005,23.639,29.3802,6
+Cabai Merah Keriting,LightGBM,Split CP,Ramadan-Lebaran (±2 minggu),241,0.8506,23.5416,33.2533,6
+Cabai Merah Keriting,LightGBM,Split CP,Periode tenang,940,0.9245,23.6527,30.8913,6
+Cabai Merah Keriting,LightGBM,Rolling CP,COVID-19 (Mar-Agu 2020),93,0.9247,24.6282,31.6508,3
+Cabai Merah Keriting,LightGBM,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8535,22.9784,33.1585,13
+Cabai Merah Keriting,LightGBM,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,0.9195,23.7833,26.9972,4
+Cabai Merah Keriting,LightGBM,Rolling CP,El Nino (Jul 2023-Apr 2024),211,0.872,21.7996,30.7089,6
+Cabai Merah Keriting,LightGBM,Rolling CP,Ramadan-Lebaran (±2 minggu),241,0.8299,23.1613,35.1318,10
+Cabai Merah Keriting,LightGBM,Rolling CP,Periode tenang,940,0.917,23.2648,31.3837,8
+Cabai Merah Keriting,LightGBM,ACI,COVID-19 (Mar-Agu 2020),93,0.9355,25.441,32.1096,3
+Cabai Merah Keriting,LightGBM,ACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8599,23.6347,33.8359,10
+Cabai Merah Keriting,LightGBM,ACI,Kenaikan BBM (Sep-Des 2022),87,0.9425,25.65,28.1391,4
+Cabai Merah Keriting,LightGBM,ACI,El Nino (Jul 2023-Apr 2024),211,0.8815,22.9598,30.7405,4
+Cabai Merah Keriting,LightGBM,ACI,Ramadan-Lebaran (±2 minggu),241,0.8465,24.1764,35.4914,8
+Cabai Merah Keriting,LightGBM,ACI,Periode tenang,940,0.9191,23.877,31.8933,8
+Cabai Merah Keriting,LightGBM,DtACI,COVID-19 (Mar-Agu 2020),93,0.9355,25.6755,32.4203,3
+Cabai Merah Keriting,LightGBM,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8726,23.4503,33.489,10
+Cabai Merah Keriting,LightGBM,DtACI,Kenaikan BBM (Sep-Des 2022),87,0.9425,24.9507,27.7043,4
+Cabai Merah Keriting,LightGBM,DtACI,El Nino (Jul 2023-Apr 2024),211,0.8768,22.5046,30.6452,5
+Cabai Merah Keriting,LightGBM,DtACI,Ramadan-Lebaran (±2 minggu),241,0.834,23.6029,35.5408,8
+Cabai Merah Keriting,LightGBM,DtACI,Periode tenang,940,0.916,23.6554,31.8989,11
+Cabai Merah Keriting,LightGBM,SPCI,COVID-19 (Mar-Agu 2020),93,0.828,22.05,32.0731,5
+Cabai Merah Keriting,LightGBM,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8344,21.0499,33.1545,5
+Cabai Merah Keriting,LightGBM,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.8506,21.6095,28.8779,5
+Cabai Merah Keriting,LightGBM,SPCI,El Nino (Jul 2023-Apr 2024),211,0.8531,21.0324,30.5251,6
+Cabai Merah Keriting,LightGBM,SPCI,Ramadan-Lebaran (±2 minggu),241,0.7759,21.195,38.9508,6
+Cabai Merah Keriting,LightGBM,SPCI,Periode tenang,940,0.9,21.6865,30.8747,7
+Cabai Merah Keriting,LightGBM,ACI-VS,COVID-19 (Mar-Agu 2020),93,0.9247,29.7208,35.887,3
+Cabai Merah Keriting,LightGBM,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8854,29.1352,34.8849,4
+Cabai Merah Keriting,LightGBM,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.9425,25.3931,28.0175,4
+Cabai Merah Keriting,LightGBM,ACI-VS,El Nino (Jul 2023-Apr 2024),211,0.891,28.7835,36.077,5
+Cabai Merah Keriting,LightGBM,ACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8423,27.8023,40.836,7
+Cabai Merah Keriting,LightGBM,ACI-VS,Periode tenang,940,0.9181,25.4514,35.0284,11
+Cabai Merah Keriting,LightGBM,DtACI-VS,COVID-19 (Mar-Agu 2020),93,0.9247,29.1276,35.818,3
+Cabai Merah Keriting,LightGBM,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.879,28.4559,34.5733,4
+Cabai Merah Keriting,LightGBM,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.9425,25.3997,27.9831,4
+Cabai Merah Keriting,LightGBM,DtACI-VS,El Nino (Jul 2023-Apr 2024),211,0.8957,28.7226,35.6982,5
+Cabai Merah Keriting,LightGBM,DtACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8382,27.3143,40.1737,7
+Cabai Merah Keriting,LightGBM,DtACI-VS,Periode tenang,940,0.9181,25.6138,34.9784,11
+Cabai Merah Keriting,LightGBM-Bagging,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),93,0.9355,26.4486,29.8562,3
+Cabai Merah Keriting,LightGBM-Bagging,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),157,0.8408,21.0816,31.8259,11
+Cabai Merah Keriting,LightGBM-Bagging,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.8851,23.5868,27.8298,4
+Cabai Merah Keriting,LightGBM-Bagging,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),211,0.8626,20.483,31.3476,5
+Cabai Merah Keriting,LightGBM-Bagging,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),241,0.8216,22.761,37.2293,7
+Cabai Merah Keriting,LightGBM-Bagging,Gaussian (non-CP),Periode tenang,940,0.9255,23.3144,30.5977,10
+Cabai Merah Keriting,LightGBM-Bagging,Split CP,COVID-19 (Mar-Agu 2020),93,0.8925,21.9783,28.7157,3
+Cabai Merah Keriting,LightGBM-Bagging,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8662,21.9149,31.0848,10
+Cabai Merah Keriting,LightGBM-Bagging,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.8966,21.9292,26.7219,4
+Cabai Merah Keriting,LightGBM-Bagging,Split CP,El Nino (Jul 2023-Apr 2024),211,0.8957,22.077,30.107,5
+Cabai Merah Keriting,LightGBM-Bagging,Split CP,Ramadan-Lebaran (±2 minggu),241,0.8216,21.9366,36.2915,6
+Cabai Merah Keriting,LightGBM-Bagging,Split CP,Periode tenang,940,0.9128,22.0372,30.1624,10
+Cabai Merah Keriting,LightGBM-Bagging,Rolling CP,COVID-19 (Mar-Agu 2020),93,0.9247,24.1032,29.5493,3
+Cabai Merah Keriting,LightGBM-Bagging,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8662,22.9494,32.0564,10
+Cabai Merah Keriting,LightGBM-Bagging,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,0.8966,23.1634,27.3247,4
+Cabai Merah Keriting,LightGBM-Bagging,Rolling CP,El Nino (Jul 2023-Apr 2024),211,0.8768,21.3728,31.4334,5
+Cabai Merah Keriting,LightGBM-Bagging,Rolling CP,Ramadan-Lebaran (±2 minggu),241,0.8133,22.8604,37.1589,9
+Cabai Merah Keriting,LightGBM-Bagging,Rolling CP,Periode tenang,940,0.9149,23.0535,31.052,10
+Cabai Merah Keriting,LightGBM-Bagging,ACI,COVID-19 (Mar-Agu 2020),93,0.9462,25.1714,30.3631,3
+Cabai Merah Keriting,LightGBM-Bagging,ACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8917,23.1621,33.2881,6
+Cabai Merah Keriting,LightGBM-Bagging,ACI,Kenaikan BBM (Sep-Des 2022),87,0.908,23.8595,27.1845,4
+Cabai Merah Keriting,LightGBM-Bagging,ACI,El Nino (Jul 2023-Apr 2024),211,0.872,21.5293,31.981,5
+Cabai Merah Keriting,LightGBM-Bagging,ACI,Ramadan-Lebaran (±2 minggu),241,0.8257,23.9149,37.3843,9
+Cabai Merah Keriting,LightGBM-Bagging,ACI,Periode tenang,940,0.9202,23.8318,31.9112,10
+Cabai Merah Keriting,LightGBM-Bagging,DtACI,COVID-19 (Mar-Agu 2020),93,0.9355,25.2091,30.4674,3
+Cabai Merah Keriting,LightGBM-Bagging,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8854,23.1592,32.9357,6
+Cabai Merah Keriting,LightGBM-Bagging,DtACI,Kenaikan BBM (Sep-Des 2022),87,0.8966,23.67,27.2716,4
+Cabai Merah Keriting,LightGBM-Bagging,DtACI,El Nino (Jul 2023-Apr 2024),211,0.8768,22.0037,31.9307,5
+Cabai Merah Keriting,LightGBM-Bagging,DtACI,Ramadan-Lebaran (±2 minggu),241,0.8091,23.3022,38.0093,9
+Cabai Merah Keriting,LightGBM-Bagging,DtACI,Periode tenang,940,0.917,23.6198,31.7904,11
+Cabai Merah Keriting,LightGBM-Bagging,SPCI,COVID-19 (Mar-Agu 2020),93,0.8602,22.3405,30.9386,4
+Cabai Merah Keriting,LightGBM-Bagging,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8662,21.2246,29.022,4
+Cabai Merah Keriting,LightGBM-Bagging,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.8506,21.8392,30.2897,4
+Cabai Merah Keriting,LightGBM-Bagging,SPCI,El Nino (Jul 2023-Apr 2024),211,0.8389,20.746,32.202,6
+Cabai Merah Keriting,LightGBM-Bagging,SPCI,Ramadan-Lebaran (±2 minggu),241,0.7842,21.1716,38.9274,7
+Cabai Merah Keriting,LightGBM-Bagging,SPCI,Periode tenang,940,0.8957,21.449,30.905,10
+Cabai Merah Keriting,LightGBM-Bagging,ACI-VS,COVID-19 (Mar-Agu 2020),93,0.9355,29.4205,34.0558,3
+Cabai Merah Keriting,LightGBM-Bagging,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8981,29.9663,34.422,4
+Cabai Merah Keriting,LightGBM-Bagging,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.931,26.5347,28.5242,4
+Cabai Merah Keriting,LightGBM-Bagging,ACI-VS,El Nino (Jul 2023-Apr 2024),211,0.8957,29.1152,37.6872,5
+Cabai Merah Keriting,LightGBM-Bagging,ACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8506,28.8767,43.0971,8
+Cabai Merah Keriting,LightGBM-Bagging,ACI-VS,Periode tenang,940,0.9149,25.845,35.3017,11
+Cabai Merah Keriting,LightGBM-Bagging,DtACI-VS,COVID-19 (Mar-Agu 2020),93,0.9247,27.6666,32.8147,3
+Cabai Merah Keriting,LightGBM-Bagging,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8854,29.0663,33.8443,5
+Cabai Merah Keriting,LightGBM-Bagging,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.931,26.4376,28.5498,4
+Cabai Merah Keriting,LightGBM-Bagging,DtACI-VS,El Nino (Jul 2023-Apr 2024),211,0.9005,29.3664,37.5478,5
+Cabai Merah Keriting,LightGBM-Bagging,DtACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8465,28.5575,42.8872,8
+Cabai Merah Keriting,LightGBM-Bagging,DtACI-VS,Periode tenang,940,0.9138,26.106,35.2496,11
+Cabai Merah Keriting,LightGBM-BlockBagging,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),93,0.9355,27.5502,30.2085,3
+Cabai Merah Keriting,LightGBM-BlockBagging,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),157,0.828,20.9588,33.362,13
+Cabai Merah Keriting,LightGBM-BlockBagging,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.8966,24.7668,29.1365,4
+Cabai Merah Keriting,LightGBM-BlockBagging,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),211,0.8626,20.7092,31.8466,6
+Cabai Merah Keriting,LightGBM-BlockBagging,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),241,0.8257,23.0881,36.5142,6
+Cabai Merah Keriting,LightGBM-BlockBagging,Gaussian (non-CP),Periode tenang,940,0.9223,23.4224,30.5983,10
+Cabai Merah Keriting,LightGBM-BlockBagging,Split CP,COVID-19 (Mar-Agu 2020),93,0.9355,23.1578,28.5848,3
+Cabai Merah Keriting,LightGBM-BlockBagging,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8662,22.923,32.2148,12
+Cabai Merah Keriting,LightGBM-BlockBagging,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.8966,23.1304,28.0854,5
+Cabai Merah Keriting,LightGBM-BlockBagging,Split CP,El Nino (Jul 2023-Apr 2024),211,0.891,23.0677,30.583,6
+Cabai Merah Keriting,LightGBM-BlockBagging,Split CP,Ramadan-Lebaran (±2 minggu),241,0.8423,23.0329,34.9944,6
+Cabai Merah Keriting,LightGBM-BlockBagging,Split CP,Periode tenang,940,0.9213,23.108,30.2394,8
+Cabai Merah Keriting,LightGBM-BlockBagging,Rolling CP,COVID-19 (Mar-Agu 2020),93,0.9355,25.249,29.7774,3
+Cabai Merah Keriting,LightGBM-BlockBagging,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8599,23.2003,34.2558,11
+Cabai Merah Keriting,LightGBM-BlockBagging,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,0.8966,23.8955,28.5623,5
+Cabai Merah Keriting,LightGBM-BlockBagging,Rolling CP,El Nino (Jul 2023-Apr 2024),211,0.8673,21.4652,31.7783,6
+Cabai Merah Keriting,LightGBM-BlockBagging,Rolling CP,Ramadan-Lebaran (±2 minggu),241,0.8216,23.0276,36.1645,6
+Cabai Merah Keriting,LightGBM-BlockBagging,Rolling CP,Periode tenang,940,0.9149,23.1325,31.0218,10
+Cabai Merah Keriting,LightGBM-BlockBagging,ACI,COVID-19 (Mar-Agu 2020),93,0.9355,25.8268,30.2158,3
+Cabai Merah Keriting,LightGBM-BlockBagging,ACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8662,23.6353,34.4142,10
+Cabai Merah Keriting,LightGBM-BlockBagging,ACI,Kenaikan BBM (Sep-Des 2022),87,0.931,25.4067,28.8313,4
+Cabai Merah Keriting,LightGBM-BlockBagging,ACI,El Nino (Jul 2023-Apr 2024),211,0.8768,22.7208,32.5507,5
+Cabai Merah Keriting,LightGBM-BlockBagging,ACI,Ramadan-Lebaran (±2 minggu),241,0.8299,24.4207,36.6288,5
+Cabai Merah Keriting,LightGBM-BlockBagging,ACI,Periode tenang,940,0.9202,24.3265,32.041,10
+Cabai Merah Keriting,LightGBM-BlockBagging,DtACI,COVID-19 (Mar-Agu 2020),93,0.9355,25.5631,30.2944,3
+Cabai Merah Keriting,LightGBM-BlockBagging,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8662,23.4886,34.1498,10
+Cabai Merah Keriting,LightGBM-BlockBagging,DtACI,Kenaikan BBM (Sep-Des 2022),87,0.908,24.9069,28.7904,4
+Cabai Merah Keriting,LightGBM-BlockBagging,DtACI,El Nino (Jul 2023-Apr 2024),211,0.8768,22.4021,32.2245,5
+Cabai Merah Keriting,LightGBM-BlockBagging,DtACI,Ramadan-Lebaran (±2 minggu),241,0.8216,23.5152,37.275,6
+Cabai Merah Keriting,LightGBM-BlockBagging,DtACI,Periode tenang,940,0.9138,23.6969,31.7206,11
+Cabai Merah Keriting,LightGBM-BlockBagging,SPCI,COVID-19 (Mar-Agu 2020),93,0.8602,21.5848,29.6904,4
+Cabai Merah Keriting,LightGBM-BlockBagging,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8153,21.3055,32.9229,6
+Cabai Merah Keriting,LightGBM-BlockBagging,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.8276,21.6797,31.0287,5
+Cabai Merah Keriting,LightGBM-BlockBagging,SPCI,El Nino (Jul 2023-Apr 2024),211,0.8673,21.3629,32.3085,6
+Cabai Merah Keriting,LightGBM-BlockBagging,SPCI,Ramadan-Lebaran (±2 minggu),241,0.7967,21.2893,39.518,6
+Cabai Merah Keriting,LightGBM-BlockBagging,SPCI,Periode tenang,940,0.8872,21.3519,30.8614,10
+Cabai Merah Keriting,LightGBM-BlockBagging,ACI-VS,COVID-19 (Mar-Agu 2020),93,0.9355,26.9488,32.1728,3
+Cabai Merah Keriting,LightGBM-BlockBagging,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.9172,31.2387,35.5486,5
+Cabai Merah Keriting,LightGBM-BlockBagging,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.9425,27.9301,30.0691,4
+Cabai Merah Keriting,LightGBM-BlockBagging,ACI-VS,El Nino (Jul 2023-Apr 2024),211,0.891,29.1651,38.163,5
+Cabai Merah Keriting,LightGBM-BlockBagging,ACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8631,28.9637,43.2417,8
+Cabai Merah Keriting,LightGBM-BlockBagging,ACI-VS,Periode tenang,940,0.9032,26.0717,35.5141,15
+Cabai Merah Keriting,LightGBM-BlockBagging,DtACI-VS,COVID-19 (Mar-Agu 2020),93,0.9355,26.6508,32.2257,3
+Cabai Merah Keriting,LightGBM-BlockBagging,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.9045,30.4252,35.245,5
+Cabai Merah Keriting,LightGBM-BlockBagging,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.9425,27.801,29.8274,4
+Cabai Merah Keriting,LightGBM-BlockBagging,DtACI-VS,El Nino (Jul 2023-Apr 2024),211,0.8957,28.8275,37.7743,5
+Cabai Merah Keriting,LightGBM-BlockBagging,DtACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8589,28.3342,43.0514,8
+Cabai Merah Keriting,LightGBM-BlockBagging,DtACI-VS,Periode tenang,940,0.9011,25.723,35.0354,15
+Minyak Goreng Curah,Naive,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),87,0.8621,2.5053,4.1361,6
+Minyak Goreng Curah,Naive,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),157,0.7643,4.7949,15.8125,11
+Minyak Goreng Curah,Naive,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,1.0,8.3544,8.3544,0
+Minyak Goreng Curah,Naive,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),211,0.8863,1.612,2.4353,8
+Minyak Goreng Curah,Naive,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),241,0.8797,2.5059,8.595,9
+Minyak Goreng Curah,Naive,Gaussian (non-CP),Periode tenang,946,0.9059,2.2003,3.1683,13
+Minyak Goreng Curah,Naive,Split CP,COVID-19 (Mar-Agu 2020),87,0.8161,1.7778,4.7366,8
+Minyak Goreng Curah,Naive,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.4395,1.7778,24.0462,28
 Minyak Goreng Curah,Naive,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.8391,1.7778,2.3756,5
-Minyak Goreng Curah,Naive,Split CP,El Nino (Jul 2023-Apr 2024),213,0.8967,1.7778,2.1544,8
-Minyak Goreng Curah,Naive,Split CP,Ramadan-Lebaran (±2 minggu),256,0.8203,1.7778,8.9929,14
-Minyak Goreng Curah,Naive,Split CP,Periode tenang,955,0.889,1.7778,3.1419,22
-Minyak Goreng Curah,Naive,Rolling CP,COVID-19 (Mar-Agu 2020),105,0.8571,2.4488,3.8846,8
-Minyak Goreng Curah,Naive,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.7,4.1847,15.2951,11
-Minyak Goreng Curah,Naive,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,1.0,5.8152,5.8152,0
-Minyak Goreng Curah,Naive,Rolling CP,El Nino (Jul 2023-Apr 2024),213,0.892,1.6352,2.4684,8
-Minyak Goreng Curah,Naive,Rolling CP,Ramadan-Lebaran (±2 minggu),256,0.8789,2.5483,8.8437,10
-Minyak Goreng Curah,Naive,Rolling CP,Periode tenang,955,0.912,2.1606,3.0836,13
-Minyak Goreng Curah,Naive,ACI,COVID-19 (Mar-Agu 2020),105,0.9333,3.044,4.3263,6
-Minyak Goreng Curah,Naive,ACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.9,10.7483,18.0294,6
-Minyak Goreng Curah,Naive,ACI,Kenaikan BBM (Sep-Des 2022),87,1.0,7.1876,7.1876,0
-Minyak Goreng Curah,Naive,ACI,El Nino (Jul 2023-Apr 2024),213,0.8638,1.2562,2.7493,14
-Minyak Goreng Curah,Naive,ACI,Ramadan-Lebaran (±2 minggu),256,0.8867,4.3134,9.8683,9
-Minyak Goreng Curah,Naive,ACI,Periode tenang,955,0.9162,2.2448,3.0758,14
-Minyak Goreng Curah,Naive,DtACI,COVID-19 (Mar-Agu 2020),105,0.9048,2.8002,4.1882,8
-Minyak Goreng Curah,Naive,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8588,9.4209,17.2364,7
-Minyak Goreng Curah,Naive,DtACI,Kenaikan BBM (Sep-Des 2022),87,0.9885,4.5129,4.5611,1
-Minyak Goreng Curah,Naive,DtACI,El Nino (Jul 2023-Apr 2024),213,0.8732,1.5795,2.2047,7
-Minyak Goreng Curah,Naive,DtACI,Ramadan-Lebaran (±2 minggu),256,0.8633,3.9555,9.7927,9
-Minyak Goreng Curah,Naive,DtACI,Periode tenang,955,0.8974,1.8576,2.8572,12
-Minyak Goreng Curah,Naive,SPCI,COVID-19 (Mar-Agu 2020),105,0.7714,1.6209,4.715,8
-Minyak Goreng Curah,Naive,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.6706,3.6248,15.8874,11
-Minyak Goreng Curah,Naive,SPCI,Kenaikan BBM (Sep-Des 2022),87,1.0,3.1865,3.1865,0
-Minyak Goreng Curah,Naive,SPCI,El Nino (Jul 2023-Apr 2024),213,0.9202,1.7127,2.2505,5
-Minyak Goreng Curah,Naive,SPCI,Ramadan-Lebaran (±2 minggu),256,0.8555,1.842,8.0329,10
-Minyak Goreng Curah,Naive,SPCI,Periode tenang,955,0.8911,1.4511,2.4793,9
-Minyak Goreng Curah,Naive,ACI-VS,COVID-19 (Mar-Agu 2020),105,0.8857,2.9793,4.8356,8
-Minyak Goreng Curah,Naive,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.9412,13.2726,19.2466,5
-Minyak Goreng Curah,Naive,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.977,3.0907,3.1694,1
-Minyak Goreng Curah,Naive,ACI-VS,El Nino (Jul 2023-Apr 2024),213,0.892,1.541,1.9521,6
-Minyak Goreng Curah,Naive,ACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8594,5.1579,9.9459,8
-Minyak Goreng Curah,Naive,ACI-VS,Periode tenang,955,0.9037,2.2206,2.896,7
-Minyak Goreng Curah,Naive,DtACI-VS,COVID-19 (Mar-Agu 2020),105,0.8857,2.9695,4.8365,8
-Minyak Goreng Curah,Naive,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.9412,11.872,18.1178,5
-Minyak Goreng Curah,Naive,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.977,3.0375,3.1426,1
-Minyak Goreng Curah,Naive,DtACI-VS,El Nino (Jul 2023-Apr 2024),213,0.8873,1.4202,1.8851,6
-Minyak Goreng Curah,Naive,DtACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8555,4.6109,9.5468,8
-Minyak Goreng Curah,Naive,DtACI-VS,Periode tenang,955,0.9058,2.1952,2.8851,7
-Minyak Goreng Curah,LightGBM,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),105,0.9143,2.803,4.4203,6
-Minyak Goreng Curah,LightGBM,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),170,0.7588,4.958,15.1654,11
-Minyak Goreng Curah,LightGBM,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,1.0,8.1522,8.1522,0
-Minyak Goreng Curah,LightGBM,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),213,0.9437,1.7439,2.3965,6
-Minyak Goreng Curah,LightGBM,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),256,0.918,2.6203,8.0823,7
-Minyak Goreng Curah,LightGBM,Gaussian (non-CP),Periode tenang,955,0.9204,2.3052,3.0958,12
-Minyak Goreng Curah,LightGBM,Split CP,COVID-19 (Mar-Agu 2020),105,0.8667,2.2505,4.4132,8
-Minyak Goreng Curah,LightGBM,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.5,2.2515,20.9553,27
-Minyak Goreng Curah,LightGBM,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.9195,2.2516,2.9048,3
-Minyak Goreng Curah,LightGBM,Split CP,El Nino (Jul 2023-Apr 2024),213,0.9624,2.2602,2.6059,6
-Minyak Goreng Curah,LightGBM,Split CP,Ramadan-Lebaran (±2 minggu),256,0.8867,2.2539,8.5084,11
-Minyak Goreng Curah,LightGBM,Split CP,Periode tenang,955,0.934,2.2537,2.9549,18
-Minyak Goreng Curah,LightGBM,Rolling CP,COVID-19 (Mar-Agu 2020),105,0.9143,2.6948,4.4709,6
-Minyak Goreng Curah,LightGBM,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.6882,3.9529,15.4917,11
-Minyak Goreng Curah,LightGBM,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,1.0,5.9271,5.9271,0
-Minyak Goreng Curah,LightGBM,Rolling CP,El Nino (Jul 2023-Apr 2024),213,0.9437,1.7905,2.3916,6
-Minyak Goreng Curah,LightGBM,Rolling CP,Ramadan-Lebaran (±2 minggu),256,0.8906,2.4625,8.2041,10
-Minyak Goreng Curah,LightGBM,Rolling CP,Periode tenang,955,0.912,2.1046,2.9558,12
-Minyak Goreng Curah,LightGBM,ACI,COVID-19 (Mar-Agu 2020),105,0.9429,3.7357,5.0486,6
-Minyak Goreng Curah,LightGBM,ACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.9,10.8826,18.2751,7
-Minyak Goreng Curah,LightGBM,ACI,Kenaikan BBM (Sep-Des 2022),87,1.0,6.8446,6.8446,0
-Minyak Goreng Curah,LightGBM,ACI,El Nino (Jul 2023-Apr 2024),213,0.8826,1.4377,2.3517,7
-Minyak Goreng Curah,LightGBM,ACI,Ramadan-Lebaran (±2 minggu),256,0.8984,4.4297,9.5081,7
-Minyak Goreng Curah,LightGBM,ACI,Periode tenang,955,0.9079,2.2534,2.9769,12
-Minyak Goreng Curah,LightGBM,DtACI,COVID-19 (Mar-Agu 2020),105,0.9238,3.4131,5.0992,8
-Minyak Goreng Curah,LightGBM,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8824,11.101,18.3579,6
-Minyak Goreng Curah,LightGBM,DtACI,Kenaikan BBM (Sep-Des 2022),87,1.0,5.5093,5.5093,0
-Minyak Goreng Curah,LightGBM,DtACI,El Nino (Jul 2023-Apr 2024),213,0.8967,1.9398,2.7062,6
-Minyak Goreng Curah,LightGBM,DtACI,Ramadan-Lebaran (±2 minggu),256,0.8867,4.2269,9.4623,7
-Minyak Goreng Curah,LightGBM,DtACI,Periode tenang,955,0.8984,2.0367,2.7929,6
-Minyak Goreng Curah,LightGBM,SPCI,COVID-19 (Mar-Agu 2020),105,0.7429,1.8685,4.8447,8
-Minyak Goreng Curah,LightGBM,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.7059,3.8278,14.9276,13
-Minyak Goreng Curah,LightGBM,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.977,3.1487,3.3068,2
-Minyak Goreng Curah,LightGBM,SPCI,El Nino (Jul 2023-Apr 2024),213,0.9437,2.6334,3.1981,6
-Minyak Goreng Curah,LightGBM,SPCI,Ramadan-Lebaran (±2 minggu),256,0.8516,1.9861,7.6346,9
-Minyak Goreng Curah,LightGBM,SPCI,Periode tenang,955,0.8901,1.8868,2.6664,10
-Minyak Goreng Curah,LightGBM,ACI-VS,COVID-19 (Mar-Agu 2020),105,0.9143,3.343,5.6676,8
-Minyak Goreng Curah,LightGBM,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.9294,10.712,17.1568,5
-Minyak Goreng Curah,LightGBM,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.977,3.0662,3.1578,2
-Minyak Goreng Curah,LightGBM,ACI-VS,El Nino (Jul 2023-Apr 2024),213,0.9061,2.0257,2.6943,6
-Minyak Goreng Curah,LightGBM,ACI-VS,Ramadan-Lebaran (±2 minggu),256,0.875,4.3898,9.3382,7
-Minyak Goreng Curah,LightGBM,ACI-VS,Periode tenang,955,0.8995,2.109,2.8014,6
-Minyak Goreng Curah,LightGBM,DtACI-VS,COVID-19 (Mar-Agu 2020),105,0.9143,3.3985,5.6607,8
-Minyak Goreng Curah,LightGBM,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.9294,10.6318,17.0727,5
-Minyak Goreng Curah,LightGBM,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.977,3.0893,3.2646,2
-Minyak Goreng Curah,LightGBM,DtACI-VS,El Nino (Jul 2023-Apr 2024),213,0.8967,1.9264,2.6253,6
-Minyak Goreng Curah,LightGBM,DtACI-VS,Ramadan-Lebaran (±2 minggu),256,0.875,4.337,9.2604,7
-Minyak Goreng Curah,LightGBM,DtACI-VS,Periode tenang,955,0.8974,2.0989,2.7741,6
-Minyak Goreng Curah,LightGBM-Bagging,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),105,0.9143,2.7629,4.302,6
-Minyak Goreng Curah,LightGBM-Bagging,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),170,0.7647,4.8535,14.7957,11
-Minyak Goreng Curah,LightGBM-Bagging,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,1.0,8.0161,8.0161,0
-Minyak Goreng Curah,LightGBM-Bagging,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),213,0.9202,1.6354,2.0791,6
-Minyak Goreng Curah,LightGBM-Bagging,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),256,0.9102,2.5592,7.9177,7
-Minyak Goreng Curah,LightGBM-Bagging,Gaussian (non-CP),Periode tenang,955,0.9194,2.2392,3.004,12
-Minyak Goreng Curah,LightGBM-Bagging,Split CP,COVID-19 (Mar-Agu 2020),105,0.8762,2.3669,4.3543,8
-Minyak Goreng Curah,LightGBM-Bagging,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.5294,2.3694,20.0821,28
-Minyak Goreng Curah,LightGBM-Bagging,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.931,2.3663,2.784,3
-Minyak Goreng Curah,LightGBM-Bagging,Split CP,El Nino (Jul 2023-Apr 2024),213,0.9859,2.3757,2.5168,2
-Minyak Goreng Curah,LightGBM-Bagging,Split CP,Ramadan-Lebaran (±2 minggu),256,0.9023,2.3713,8.2865,10
-Minyak Goreng Curah,LightGBM-Bagging,Split CP,Periode tenang,955,0.9497,2.3698,2.9738,9
-Minyak Goreng Curah,LightGBM-Bagging,Rolling CP,COVID-19 (Mar-Agu 2020),105,0.9048,2.693,4.3525,8
-Minyak Goreng Curah,LightGBM-Bagging,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.6882,3.8657,15.2789,11
-Minyak Goreng Curah,LightGBM-Bagging,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,1.0,5.747,5.747,0
-Minyak Goreng Curah,LightGBM-Bagging,Rolling CP,El Nino (Jul 2023-Apr 2024),213,0.9249,1.7029,2.1176,6
-Minyak Goreng Curah,LightGBM-Bagging,Rolling CP,Ramadan-Lebaran (±2 minggu),256,0.8906,2.4149,8.0638,9
-Minyak Goreng Curah,LightGBM-Bagging,Rolling CP,Periode tenang,955,0.9173,2.0528,2.8471,12
-Minyak Goreng Curah,LightGBM-Bagging,ACI,COVID-19 (Mar-Agu 2020),105,0.9429,3.8234,5.0584,6
-Minyak Goreng Curah,LightGBM-Bagging,ACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8941,10.6031,17.9067,7
-Minyak Goreng Curah,LightGBM-Bagging,ACI,Kenaikan BBM (Sep-Des 2022),87,1.0,6.7076,6.7076,0
-Minyak Goreng Curah,LightGBM-Bagging,ACI,El Nino (Jul 2023-Apr 2024),213,0.8732,1.356,2.1046,6
-Minyak Goreng Curah,LightGBM-Bagging,ACI,Ramadan-Lebaran (±2 minggu),256,0.8984,4.4231,9.3582,7
-Minyak Goreng Curah,LightGBM-Bagging,ACI,Periode tenang,955,0.9089,2.2648,2.9377,12
-Minyak Goreng Curah,LightGBM-Bagging,DtACI,COVID-19 (Mar-Agu 2020),105,0.9238,3.4638,4.9834,8
-Minyak Goreng Curah,LightGBM-Bagging,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8765,10.8515,18.1546,7
-Minyak Goreng Curah,LightGBM-Bagging,DtACI,Kenaikan BBM (Sep-Des 2022),87,1.0,4.6505,4.6505,0
-Minyak Goreng Curah,LightGBM-Bagging,DtACI,El Nino (Jul 2023-Apr 2024),213,0.8826,1.7055,2.2987,6
-Minyak Goreng Curah,LightGBM-Bagging,DtACI,Ramadan-Lebaran (±2 minggu),256,0.8945,4.2023,9.3507,7
-Minyak Goreng Curah,LightGBM-Bagging,DtACI,Periode tenang,955,0.8953,1.9443,2.755,12
-Minyak Goreng Curah,LightGBM-Bagging,SPCI,COVID-19 (Mar-Agu 2020),105,0.7048,1.8654,5.2895,8
-Minyak Goreng Curah,LightGBM-Bagging,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.7294,3.9207,15.2221,13
-Minyak Goreng Curah,LightGBM-Bagging,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.977,3.0813,3.1429,2
-Minyak Goreng Curah,LightGBM-Bagging,SPCI,El Nino (Jul 2023-Apr 2024),213,0.9484,2.3661,2.6769,6
-Minyak Goreng Curah,LightGBM-Bagging,SPCI,Ramadan-Lebaran (±2 minggu),256,0.8594,1.9562,7.7062,9
-Minyak Goreng Curah,LightGBM-Bagging,SPCI,Periode tenang,955,0.888,1.8134,2.5937,10
-Minyak Goreng Curah,LightGBM-Bagging,ACI-VS,COVID-19 (Mar-Agu 2020),105,0.9048,3.2413,5.5158,8
-Minyak Goreng Curah,LightGBM-Bagging,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.9235,10.3921,16.9343,6
-Minyak Goreng Curah,LightGBM-Bagging,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.977,3.0479,3.0576,2
-Minyak Goreng Curah,LightGBM-Bagging,ACI-VS,El Nino (Jul 2023-Apr 2024),213,0.892,1.7483,2.2975,5
-Minyak Goreng Curah,LightGBM-Bagging,ACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8945,4.2602,9.1691,7
-Minyak Goreng Curah,LightGBM-Bagging,ACI-VS,Periode tenang,955,0.8984,2.0289,2.7477,8
-Minyak Goreng Curah,LightGBM-Bagging,DtACI-VS,COVID-19 (Mar-Agu 2020),105,0.9048,3.2518,5.5132,8
-Minyak Goreng Curah,LightGBM-Bagging,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.9235,10.0621,16.5904,6
-Minyak Goreng Curah,LightGBM-Bagging,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.977,3.017,3.1087,2
-Minyak Goreng Curah,LightGBM-Bagging,DtACI-VS,El Nino (Jul 2023-Apr 2024),213,0.8873,1.659,2.2554,5
-Minyak Goreng Curah,LightGBM-Bagging,DtACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8945,4.0703,8.9627,7
-Minyak Goreng Curah,LightGBM-Bagging,DtACI-VS,Periode tenang,955,0.8984,2.0132,2.7327,8
-Minyak Goreng Curah,LightGBM-Bagging,EnbPI,COVID-19 (Mar-Agu 2020),105,0.7048,1.6851,5.1189,8
-Minyak Goreng Curah,LightGBM-Bagging,EnbPI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.5294,2.6148,18.9863,14
-Minyak Goreng Curah,LightGBM-Bagging,EnbPI,Kenaikan BBM (Sep-Des 2022),87,0.9885,2.836,2.8444,1
-Minyak Goreng Curah,LightGBM-Bagging,EnbPI,El Nino (Jul 2023-Apr 2024),213,0.8638,1.2517,1.991,6
-Minyak Goreng Curah,LightGBM-Bagging,EnbPI,Ramadan-Lebaran (±2 minggu),256,0.8008,1.521,8.2569,13
-Minyak Goreng Curah,LightGBM-Bagging,EnbPI,Periode tenang,955,0.8419,1.3689,2.724,13
-Minyak Goreng Curah,LightGBM-BlockBagging,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),105,0.9238,2.8472,4.0997,6
-Minyak Goreng Curah,LightGBM-BlockBagging,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),170,0.7471,4.8052,15.0202,12
-Minyak Goreng Curah,LightGBM-BlockBagging,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,1.0,8.0851,8.0851,0
-Minyak Goreng Curah,LightGBM-BlockBagging,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),213,0.8685,1.7756,2.6657,7
-Minyak Goreng Curah,LightGBM-BlockBagging,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),256,0.8984,2.6248,8.0124,7
-Minyak Goreng Curah,LightGBM-BlockBagging,Gaussian (non-CP),Periode tenang,955,0.9225,2.2826,3.0177,12
-Minyak Goreng Curah,LightGBM-BlockBagging,Split CP,COVID-19 (Mar-Agu 2020),105,0.8857,2.4374,4.0602,6
-Minyak Goreng Curah,LightGBM-BlockBagging,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.5118,2.4396,20.4494,28
-Minyak Goreng Curah,LightGBM-BlockBagging,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.908,2.429,2.9922,4
-Minyak Goreng Curah,LightGBM-BlockBagging,Split CP,El Nino (Jul 2023-Apr 2024),213,0.9577,2.4473,2.7491,6
-Minyak Goreng Curah,LightGBM-BlockBagging,Split CP,Ramadan-Lebaran (±2 minggu),256,0.8984,2.4395,8.3583,11
-Minyak Goreng Curah,LightGBM-BlockBagging,Split CP,Periode tenang,955,0.9487,2.4383,3.0461,10
-Minyak Goreng Curah,LightGBM-BlockBagging,Rolling CP,COVID-19 (Mar-Agu 2020),105,0.9238,2.8487,4.1468,6
-Minyak Goreng Curah,LightGBM-BlockBagging,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.6765,3.8764,15.4824,11
-Minyak Goreng Curah,LightGBM-BlockBagging,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,1.0,6.2463,6.2463,0
-Minyak Goreng Curah,LightGBM-BlockBagging,Rolling CP,El Nino (Jul 2023-Apr 2024),213,0.8779,1.8893,2.6685,7
-Minyak Goreng Curah,LightGBM-BlockBagging,Rolling CP,Ramadan-Lebaran (±2 minggu),256,0.8828,2.566,8.1585,10
-Minyak Goreng Curah,LightGBM-BlockBagging,Rolling CP,Periode tenang,955,0.9215,2.1952,2.9074,12
-Minyak Goreng Curah,LightGBM-BlockBagging,ACI,COVID-19 (Mar-Agu 2020),105,0.9524,3.8513,4.8341,5
-Minyak Goreng Curah,LightGBM-BlockBagging,ACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8824,10.3768,17.8368,7
-Minyak Goreng Curah,LightGBM-BlockBagging,ACI,Kenaikan BBM (Sep-Des 2022),87,1.0,7.0001,7.0001,0
-Minyak Goreng Curah,LightGBM-BlockBagging,ACI,El Nino (Jul 2023-Apr 2024),213,0.8498,1.6105,2.7014,7
-Minyak Goreng Curah,LightGBM-BlockBagging,ACI,Ramadan-Lebaran (±2 minggu),256,0.9023,4.4694,9.3259,9
-Minyak Goreng Curah,LightGBM-BlockBagging,ACI,Periode tenang,955,0.9162,2.3172,2.9265,12
-Minyak Goreng Curah,LightGBM-BlockBagging,DtACI,COVID-19 (Mar-Agu 2020),105,0.9429,3.5155,4.7255,6
-Minyak Goreng Curah,LightGBM-BlockBagging,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8588,11.2873,18.5307,7
-Minyak Goreng Curah,LightGBM-BlockBagging,DtACI,Kenaikan BBM (Sep-Des 2022),87,1.0,5.2318,5.2318,0
-Minyak Goreng Curah,LightGBM-BlockBagging,DtACI,El Nino (Jul 2023-Apr 2024),213,0.8779,1.8859,2.7092,6
-Minyak Goreng Curah,LightGBM-BlockBagging,DtACI,Ramadan-Lebaran (±2 minggu),256,0.8945,4.274,9.1595,7
-Minyak Goreng Curah,LightGBM-BlockBagging,DtACI,Periode tenang,955,0.9026,2.0304,2.7476,12
-Minyak Goreng Curah,LightGBM-BlockBagging,SPCI,COVID-19 (Mar-Agu 2020),105,0.6952,1.8676,5.301,8
-Minyak Goreng Curah,LightGBM-BlockBagging,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.7118,3.8893,15.4215,12
-Minyak Goreng Curah,LightGBM-BlockBagging,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.9425,2.9624,3.2326,4
-Minyak Goreng Curah,LightGBM-BlockBagging,SPCI,El Nino (Jul 2023-Apr 2024),213,0.9484,2.7699,3.332,6
-Minyak Goreng Curah,LightGBM-BlockBagging,SPCI,Ramadan-Lebaran (±2 minggu),256,0.8555,2.134,8.0679,9
-Minyak Goreng Curah,LightGBM-BlockBagging,SPCI,Periode tenang,955,0.889,1.8168,2.5484,11
-Minyak Goreng Curah,LightGBM-BlockBagging,ACI-VS,COVID-19 (Mar-Agu 2020),105,0.9048,3.3425,5.1594,8
-Minyak Goreng Curah,LightGBM-BlockBagging,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.9235,13.1938,18.7475,6
-Minyak Goreng Curah,LightGBM-BlockBagging,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,1.0,3.5814,3.5814,0
-Minyak Goreng Curah,LightGBM-BlockBagging,ACI-VS,El Nino (Jul 2023-Apr 2024),213,0.8967,2.2058,2.8866,6
-Minyak Goreng Curah,LightGBM-BlockBagging,ACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8867,5.2815,9.4764,7
-Minyak Goreng Curah,LightGBM-BlockBagging,ACI-VS,Periode tenang,955,0.8984,2.1034,2.7523,8
-Minyak Goreng Curah,LightGBM-BlockBagging,DtACI-VS,COVID-19 (Mar-Agu 2020),105,0.9048,3.3855,5.1761,8
-Minyak Goreng Curah,LightGBM-BlockBagging,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.9235,11.5718,17.4933,6
-Minyak Goreng Curah,LightGBM-BlockBagging,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.9885,3.4528,3.4598,1
-Minyak Goreng Curah,LightGBM-BlockBagging,DtACI-VS,El Nino (Jul 2023-Apr 2024),213,0.892,2.0903,2.7905,6
-Minyak Goreng Curah,LightGBM-BlockBagging,DtACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8906,4.6788,9.0792,7
-Minyak Goreng Curah,LightGBM-BlockBagging,DtACI-VS,Periode tenang,955,0.8963,2.0548,2.7091,8
-Minyak Goreng Curah,LightGBM-BlockBagging,EnbPI-Block,COVID-19 (Mar-Agu 2020),105,0.8952,2.5402,4.0565,6
-Minyak Goreng Curah,LightGBM-BlockBagging,EnbPI-Block,Krisis migor + HET (Nov 2021-Jul 2022),170,0.6824,3.8803,15.591,11
-Minyak Goreng Curah,LightGBM-BlockBagging,EnbPI-Block,Kenaikan BBM (Sep-Des 2022),87,1.0,5.5493,5.5493,0
-Minyak Goreng Curah,LightGBM-BlockBagging,EnbPI-Block,El Nino (Jul 2023-Apr 2024),213,0.8779,1.7131,2.5755,7
-Minyak Goreng Curah,LightGBM-BlockBagging,EnbPI-Block,Ramadan-Lebaran (±2 minggu),256,0.8828,2.3112,8.0892,10
-Minyak Goreng Curah,LightGBM-BlockBagging,EnbPI-Block,Periode tenang,955,0.9141,1.9624,2.7734,12
-Cabai Rawit Merah,Naive,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),108,0.9537,30.6846,32.9974,4
-Cabai Rawit Merah,Naive,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),170,0.8176,33.8984,62.1998,14
-Cabai Rawit Merah,Naive,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.9885,35.0463,35.2031,1
-Cabai Rawit Merah,Naive,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),213,0.8545,27.2231,45.718,9
-Cabai Rawit Merah,Naive,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),256,0.832,29.3212,45.285,8
-Cabai Rawit Merah,Naive,Gaussian (non-CP),Periode tenang,956,0.9195,28.89,36.7219,13
-Cabai Rawit Merah,Naive,Split CP,COVID-19 (Mar-Agu 2020),108,0.9074,25.7468,31.414,4
-Cabai Rawit Merah,Naive,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.7059,25.7468,67.8837,17
-Cabai Rawit Merah,Naive,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.977,25.7468,27.0016,2
-Cabai Rawit Merah,Naive,Split CP,El Nino (Jul 2023-Apr 2024),213,0.831,25.7468,46.2348,9
-Cabai Rawit Merah,Naive,Split CP,Ramadan-Lebaran (±2 minggu),256,0.7891,25.7468,45.7271,9
-Cabai Rawit Merah,Naive,Split CP,Periode tenang,956,0.8975,25.7468,35.8471,14
-Cabai Rawit Merah,Naive,Rolling CP,COVID-19 (Mar-Agu 2020),108,0.9537,31.0252,33.5691,4
-Cabai Rawit Merah,Naive,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8118,32.9138,62.0592,14
-Cabai Rawit Merah,Naive,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,1.0,35.6145,35.6145,0
-Cabai Rawit Merah,Naive,Rolling CP,El Nino (Jul 2023-Apr 2024),213,0.8498,26.198,46.2815,9
-Cabai Rawit Merah,Naive,Rolling CP,Ramadan-Lebaran (±2 minggu),256,0.8359,29.4749,44.8147,7
-Cabai Rawit Merah,Naive,Rolling CP,Periode tenang,956,0.9257,28.9259,36.5496,13
-Cabai Rawit Merah,Naive,ACI,COVID-19 (Mar-Agu 2020),108,0.9815,36.7427,38.0819,2
-Cabai Rawit Merah,Naive,ACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8588,39.4787,62.621,14
-Cabai Rawit Merah,Naive,ACI,Kenaikan BBM (Sep-Des 2022),87,1.0,37.1657,37.1657,0
-Cabai Rawit Merah,Naive,ACI,El Nino (Jul 2023-Apr 2024),213,0.8451,27.7275,47.5463,9
-Cabai Rawit Merah,Naive,ACI,Ramadan-Lebaran (±2 minggu),256,0.8477,32.2051,46.4938,9
-Cabai Rawit Merah,Naive,ACI,Periode tenang,956,0.9226,28.8031,37.1113,13
-Cabai Rawit Merah,Naive,DtACI,COVID-19 (Mar-Agu 2020),108,0.9815,35.9781,37.6082,2
-Cabai Rawit Merah,Naive,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8471,37.1286,61.2136,14
-Cabai Rawit Merah,Naive,DtACI,Kenaikan BBM (Sep-Des 2022),87,1.0,34.5637,34.5637,0
-Cabai Rawit Merah,Naive,DtACI,El Nino (Jul 2023-Apr 2024),213,0.8498,27.2617,46.9153,9
-Cabai Rawit Merah,Naive,DtACI,Ramadan-Lebaran (±2 minggu),256,0.8516,30.9688,45.8726,8
-Cabai Rawit Merah,Naive,DtACI,Periode tenang,956,0.9236,28.2987,37.1369,13
-Cabai Rawit Merah,Naive,SPCI,COVID-19 (Mar-Agu 2020),108,0.8796,23.9605,33.7857,6
-Cabai Rawit Merah,Naive,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.7882,24.7501,48.6697,14
-Cabai Rawit Merah,Naive,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.9195,23.1645,23.8982,4
-Cabai Rawit Merah,Naive,SPCI,El Nino (Jul 2023-Apr 2024),213,0.8498,25.2861,42.3082,7
-Cabai Rawit Merah,Naive,SPCI,Ramadan-Lebaran (±2 minggu),256,0.7422,24.7927,50.7308,6
-Cabai Rawit Merah,Naive,SPCI,Periode tenang,956,0.8797,23.8442,34.0253,14
-Cabai Rawit Merah,Naive,ACI-VS,COVID-19 (Mar-Agu 2020),108,0.9537,39.956,42.049,3
-Cabai Rawit Merah,Naive,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8765,56.489,75.0865,14
-Cabai Rawit Merah,Naive,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.908,24.5989,30.0506,4
-Cabai Rawit Merah,Naive,ACI-VS,El Nino (Jul 2023-Apr 2024),213,0.9061,43.9706,53.7823,7
-Cabai Rawit Merah,Naive,ACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8867,43.1041,56.0266,7
-Cabai Rawit Merah,Naive,ACI-VS,Periode tenang,956,0.9121,30.9626,38.8767,9
-Cabai Rawit Merah,Naive,DtACI-VS,COVID-19 (Mar-Agu 2020),108,0.9537,39.7446,42.0085,3
-Cabai Rawit Merah,Naive,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8706,53.2757,72.5075,14
-Cabai Rawit Merah,Naive,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.908,24.5995,29.9281,4
-Cabai Rawit Merah,Naive,DtACI-VS,El Nino (Jul 2023-Apr 2024),213,0.9061,42.4746,52.5977,8
-Cabai Rawit Merah,Naive,DtACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8828,42.5377,55.3799,7
-Cabai Rawit Merah,Naive,DtACI-VS,Periode tenang,956,0.9142,30.9615,38.7101,8
-Cabai Rawit Merah,LightGBM,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),108,0.9444,31.3065,33.5934,1
-Cabai Rawit Merah,LightGBM,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),170,0.8529,27.9982,42.7349,9
-Cabai Rawit Merah,LightGBM,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.9655,26.7377,30.4309,3
-Cabai Rawit Merah,LightGBM,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),213,0.8826,23.3278,38.2337,7
-Cabai Rawit Merah,LightGBM,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),256,0.8516,25.401,36.2091,7
-Cabai Rawit Merah,LightGBM,Gaussian (non-CP),Periode tenang,956,0.9142,25.4451,31.5411,6
-Cabai Rawit Merah,LightGBM,Split CP,COVID-19 (Mar-Agu 2020),108,0.9537,31.7372,33.9698,1
-Cabai Rawit Merah,LightGBM,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8824,30.8746,40.4808,8
-Cabai Rawit Merah,LightGBM,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.977,31.4448,32.4245,2
-Cabai Rawit Merah,LightGBM,Split CP,El Nino (Jul 2023-Apr 2024),213,0.9484,30.4254,39.0689,6
-Cabai Rawit Merah,LightGBM,Split CP,Ramadan-Lebaran (±2 minggu),256,0.9219,30.2224,34.9811,3
-Cabai Rawit Merah,LightGBM,Split CP,Periode tenang,956,0.9634,30.8009,33.6574,5
-Cabai Rawit Merah,LightGBM,Rolling CP,COVID-19 (Mar-Agu 2020),108,0.9722,33.5277,34.9555,1
-Cabai Rawit Merah,LightGBM,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8647,29.3346,41.9871,9
-Cabai Rawit Merah,LightGBM,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,0.9655,28.8816,30.6662,3
-Cabai Rawit Merah,LightGBM,Rolling CP,El Nino (Jul 2023-Apr 2024),213,0.9014,23.9372,38.6541,7
-Cabai Rawit Merah,LightGBM,Rolling CP,Ramadan-Lebaran (±2 minggu),256,0.8633,25.8315,36.1421,7
-Cabai Rawit Merah,LightGBM,Rolling CP,Periode tenang,956,0.9184,25.543,31.517,6
-Cabai Rawit Merah,LightGBM,ACI,COVID-19 (Mar-Agu 2020),108,0.963,34.685,35.7678,1
-Cabai Rawit Merah,LightGBM,ACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8647,30.2327,43.1159,9
-Cabai Rawit Merah,LightGBM,ACI,Kenaikan BBM (Sep-Des 2022),87,0.9655,27.4623,30.2951,3
-Cabai Rawit Merah,LightGBM,ACI,El Nino (Jul 2023-Apr 2024),213,0.892,23.5969,39.6927,7
-Cabai Rawit Merah,LightGBM,ACI,Ramadan-Lebaran (±2 minggu),256,0.8711,26.9237,36.5259,7
-Cabai Rawit Merah,LightGBM,ACI,Periode tenang,956,0.9132,25.8486,31.817,6
-Cabai Rawit Merah,LightGBM,DtACI,COVID-19 (Mar-Agu 2020),108,0.9444,32.4583,34.6499,1
-Cabai Rawit Merah,LightGBM,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8765,31.0098,42.6868,9
-Cabai Rawit Merah,LightGBM,DtACI,Kenaikan BBM (Sep-Des 2022),87,0.954,25.3416,29.0554,3
-Cabai Rawit Merah,LightGBM,DtACI,El Nino (Jul 2023-Apr 2024),213,0.892,23.9523,39.6193,7
-Cabai Rawit Merah,LightGBM,DtACI,Ramadan-Lebaran (±2 minggu),256,0.8633,26.1798,36.5044,7
-Cabai Rawit Merah,LightGBM,DtACI,Periode tenang,956,0.91,25.0197,32.1269,8
-Cabai Rawit Merah,LightGBM,SPCI,COVID-19 (Mar-Agu 2020),108,0.8148,25.2234,38.0585,4
-Cabai Rawit Merah,LightGBM,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8176,25.6916,40.5185,6
-Cabai Rawit Merah,LightGBM,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.931,21.989,27.4087,3
-Cabai Rawit Merah,LightGBM,SPCI,El Nino (Jul 2023-Apr 2024),213,0.8826,23.9746,39.9949,8
-Cabai Rawit Merah,LightGBM,SPCI,Ramadan-Lebaran (±2 minggu),256,0.793,23.7843,42.4127,6
-Cabai Rawit Merah,LightGBM,SPCI,Periode tenang,956,0.8849,23.8447,32.5558,7
-Cabai Rawit Merah,LightGBM,ACI-VS,COVID-19 (Mar-Agu 2020),108,0.9167,30.8255,34.3149,2
-Cabai Rawit Merah,LightGBM,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.9,40.6304,48.6881,6
-Cabai Rawit Merah,LightGBM,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.8506,20.7917,28.4592,4
-Cabai Rawit Merah,LightGBM,ACI-VS,El Nino (Jul 2023-Apr 2024),213,0.8873,31.2414,47.0572,7
-Cabai Rawit Merah,LightGBM,ACI-VS,Ramadan-Lebaran (±2 minggu),256,0.875,34.4266,42.8123,5
-Cabai Rawit Merah,LightGBM,ACI-VS,Periode tenang,956,0.9079,27.0046,34.7448,8
-Cabai Rawit Merah,LightGBM,DtACI-VS,COVID-19 (Mar-Agu 2020),108,0.9167,30.8093,34.4288,2
-Cabai Rawit Merah,LightGBM,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8941,38.932,48.0229,6
-Cabai Rawit Merah,LightGBM,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.8506,20.1308,28.6019,4
-Cabai Rawit Merah,LightGBM,DtACI-VS,El Nino (Jul 2023-Apr 2024),213,0.892,30.1532,46.035,7
-Cabai Rawit Merah,LightGBM,DtACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8711,33.0773,42.4745,5
-Cabai Rawit Merah,LightGBM,DtACI-VS,Periode tenang,956,0.9038,26.6872,34.4037,8
-Cabai Rawit Merah,LightGBM-Bagging,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),108,0.9352,29.8549,32.6766,2
-Cabai Rawit Merah,LightGBM-Bagging,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),170,0.8471,27.2099,43.8837,10
-Cabai Rawit Merah,LightGBM-Bagging,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.954,26.3118,30.3351,3
-Cabai Rawit Merah,LightGBM-Bagging,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),213,0.892,22.9901,37.888,6
-Cabai Rawit Merah,LightGBM-Bagging,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),256,0.8398,24.7043,37.5221,7
-Cabai Rawit Merah,LightGBM-Bagging,Gaussian (non-CP),Periode tenang,956,0.9205,24.7031,30.2522,5
-Cabai Rawit Merah,LightGBM-Bagging,Split CP,COVID-19 (Mar-Agu 2020),108,0.9444,31.2173,33.5356,2
-Cabai Rawit Merah,LightGBM-Bagging,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8882,30.6335,41.0543,9
-Cabai Rawit Merah,LightGBM-Bagging,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.977,31.0722,32.0161,2
-Cabai Rawit Merah,LightGBM-Bagging,Split CP,El Nino (Jul 2023-Apr 2024),213,0.9484,30.2565,39.251,5
-Cabai Rawit Merah,LightGBM-Bagging,Split CP,Ramadan-Lebaran (±2 minggu),256,0.9141,30.0176,35.3883,4
-Cabai Rawit Merah,LightGBM-Bagging,Split CP,Periode tenang,956,0.9697,30.5106,33.0556,5
-Cabai Rawit Merah,LightGBM-Bagging,Rolling CP,COVID-19 (Mar-Agu 2020),108,0.9537,32.2315,33.8799,1
-Cabai Rawit Merah,LightGBM-Bagging,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8529,26.9527,43.4579,10
-Cabai Rawit Merah,LightGBM-Bagging,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,0.9655,27.24,29.2796,3
-Cabai Rawit Merah,LightGBM-Bagging,Rolling CP,El Nino (Jul 2023-Apr 2024),213,0.892,22.8599,38.4544,7
-Cabai Rawit Merah,LightGBM-Bagging,Rolling CP,Ramadan-Lebaran (±2 minggu),256,0.8398,24.9832,37.2941,7
-Cabai Rawit Merah,LightGBM-Bagging,Rolling CP,Periode tenang,956,0.931,24.9657,30.2428,5
-Cabai Rawit Merah,LightGBM-Bagging,ACI,COVID-19 (Mar-Agu 2020),108,0.9352,31.3898,33.651,2
-Cabai Rawit Merah,LightGBM-Bagging,ACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8529,30.3894,45.2714,10
-Cabai Rawit Merah,LightGBM-Bagging,ACI,Kenaikan BBM (Sep-Des 2022),87,0.954,26.3632,28.8527,3
-Cabai Rawit Merah,LightGBM-Bagging,ACI,El Nino (Jul 2023-Apr 2024),213,0.8826,22.0916,39.169,7
-Cabai Rawit Merah,LightGBM-Bagging,ACI,Ramadan-Lebaran (±2 minggu),256,0.8438,25.4879,37.4678,7
-Cabai Rawit Merah,LightGBM-Bagging,ACI,Periode tenang,956,0.9257,24.4667,30.4993,5
-Cabai Rawit Merah,LightGBM-Bagging,DtACI,COVID-19 (Mar-Agu 2020),108,0.9352,31.6498,33.9638,2
-Cabai Rawit Merah,LightGBM-Bagging,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8529,29.2334,44.2948,10
-Cabai Rawit Merah,LightGBM-Bagging,DtACI,Kenaikan BBM (Sep-Des 2022),87,0.954,25.8122,28.7484,3
-Cabai Rawit Merah,LightGBM-Bagging,DtACI,El Nino (Jul 2023-Apr 2024),213,0.8826,22.6108,39.1845,7
-Cabai Rawit Merah,LightGBM-Bagging,DtACI,Ramadan-Lebaran (±2 minggu),256,0.8398,25.1978,37.9404,7
-Cabai Rawit Merah,LightGBM-Bagging,DtACI,Periode tenang,956,0.9174,24.0516,30.9685,8
-Cabai Rawit Merah,LightGBM-Bagging,SPCI,COVID-19 (Mar-Agu 2020),108,0.8704,23.9419,35.3002,3
-Cabai Rawit Merah,LightGBM-Bagging,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.7882,24.6245,41.0667,7
-Cabai Rawit Merah,LightGBM-Bagging,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.9195,21.3201,27.7831,3
-Cabai Rawit Merah,LightGBM-Bagging,SPCI,El Nino (Jul 2023-Apr 2024),213,0.8967,23.1423,38.6344,6
-Cabai Rawit Merah,LightGBM-Bagging,SPCI,Ramadan-Lebaran (±2 minggu),256,0.7852,23.1097,43.827,6
-Cabai Rawit Merah,LightGBM-Bagging,SPCI,Periode tenang,956,0.8891,23.2021,31.8653,7
-Cabai Rawit Merah,LightGBM-Bagging,ACI-VS,COVID-19 (Mar-Agu 2020),108,0.9537,31.6584,34.6573,1
-Cabai Rawit Merah,LightGBM-Bagging,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.9059,41.381,51.8699,6
-Cabai Rawit Merah,LightGBM-Bagging,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.8621,19.0257,27.8098,3
-Cabai Rawit Merah,LightGBM-Bagging,ACI-VS,El Nino (Jul 2023-Apr 2024),213,0.8967,30.5804,45.6761,8
-Cabai Rawit Merah,LightGBM-Bagging,ACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8828,33.7955,43.4264,5
-Cabai Rawit Merah,LightGBM-Bagging,ACI-VS,Periode tenang,956,0.9017,25.4044,33.1266,8
-Cabai Rawit Merah,LightGBM-Bagging,DtACI-VS,COVID-19 (Mar-Agu 2020),108,0.9352,31.0505,34.2844,3
-Cabai Rawit Merah,LightGBM-Bagging,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.9,38.58,49.9766,6
-Cabai Rawit Merah,LightGBM-Bagging,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.8621,19.0176,27.7786,3
-Cabai Rawit Merah,LightGBM-Bagging,DtACI-VS,El Nino (Jul 2023-Apr 2024),213,0.8967,29.3131,44.6211,8
-Cabai Rawit Merah,LightGBM-Bagging,DtACI-VS,Ramadan-Lebaran (±2 minggu),256,0.875,31.9479,42.3291,5
-Cabai Rawit Merah,LightGBM-Bagging,DtACI-VS,Periode tenang,956,0.9017,24.9708,32.7268,8
-Cabai Rawit Merah,LightGBM-Bagging,EnbPI,COVID-19 (Mar-Agu 2020),108,0.7593,18.9598,35.9833,5
-Cabai Rawit Merah,LightGBM-Bagging,EnbPI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.7294,21.549,51.0909,17
-Cabai Rawit Merah,LightGBM-Bagging,EnbPI,Kenaikan BBM (Sep-Des 2022),87,0.9195,20.6318,26.5681,3
-Cabai Rawit Merah,LightGBM-Bagging,EnbPI,El Nino (Jul 2023-Apr 2024),213,0.831,18.9013,39.5301,7
-Cabai Rawit Merah,LightGBM-Bagging,EnbPI,Ramadan-Lebaran (±2 minggu),256,0.7344,19.2117,42.7636,7
-Cabai Rawit Merah,LightGBM-Bagging,EnbPI,Periode tenang,956,0.8347,19.3099,32.2004,9
-Cabai Rawit Merah,LightGBM-BlockBagging,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),108,0.9722,30.7315,32.1275,1
-Cabai Rawit Merah,LightGBM-BlockBagging,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),170,0.8588,27.599,45.3879,10
-Cabai Rawit Merah,LightGBM-BlockBagging,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.954,26.6448,29.1968,3
-Cabai Rawit Merah,LightGBM-BlockBagging,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),213,0.8826,22.717,38.4042,7
-Cabai Rawit Merah,LightGBM-BlockBagging,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),256,0.8398,24.9024,37.7576,7
-Cabai Rawit Merah,LightGBM-BlockBagging,Gaussian (non-CP),Periode tenang,956,0.91,24.8992,30.3757,6
-Cabai Rawit Merah,LightGBM-BlockBagging,Split CP,COVID-19 (Mar-Agu 2020),108,0.963,31.1951,32.6918,2
-Cabai Rawit Merah,LightGBM-BlockBagging,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8706,30.5432,42.4686,9
-Cabai Rawit Merah,LightGBM-BlockBagging,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.977,31.0274,31.5755,2
-Cabai Rawit Merah,LightGBM-BlockBagging,Split CP,El Nino (Jul 2023-Apr 2024),213,0.939,30.1879,39.3369,5
-Cabai Rawit Merah,LightGBM-BlockBagging,Split CP,Ramadan-Lebaran (±2 minggu),256,0.9062,29.9887,35.9818,4
-Cabai Rawit Merah,LightGBM-BlockBagging,Split CP,Periode tenang,956,0.9655,30.4668,33.0086,5
-Cabai Rawit Merah,LightGBM-BlockBagging,Rolling CP,COVID-19 (Mar-Agu 2020),108,0.9815,33.1191,34.0522,1
-Cabai Rawit Merah,LightGBM-BlockBagging,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8588,27.2821,44.4765,10
-Cabai Rawit Merah,LightGBM-BlockBagging,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,0.977,27.0178,28.4859,2
-Cabai Rawit Merah,LightGBM-BlockBagging,Rolling CP,El Nino (Jul 2023-Apr 2024),213,0.8826,22.198,39.1189,7
-Cabai Rawit Merah,LightGBM-BlockBagging,Rolling CP,Ramadan-Lebaran (±2 minggu),256,0.8477,25.0895,37.5798,7
-Cabai Rawit Merah,LightGBM-BlockBagging,Rolling CP,Periode tenang,956,0.9257,25.1591,29.9671,5
-Cabai Rawit Merah,LightGBM-BlockBagging,ACI,COVID-19 (Mar-Agu 2020),108,0.9815,33.0626,33.9957,1
-Cabai Rawit Merah,LightGBM-BlockBagging,ACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8588,28.6661,46.0989,10
-Cabai Rawit Merah,LightGBM-BlockBagging,ACI,Kenaikan BBM (Sep-Des 2022),87,0.977,26.247,28.1713,2
-Cabai Rawit Merah,LightGBM-BlockBagging,ACI,El Nino (Jul 2023-Apr 2024),213,0.8873,23.191,39.9485,7
-Cabai Rawit Merah,LightGBM-BlockBagging,ACI,Ramadan-Lebaran (±2 minggu),256,0.8477,26.2926,37.9756,7
-Cabai Rawit Merah,LightGBM-BlockBagging,ACI,Periode tenang,956,0.9153,24.9359,30.4199,6
-Cabai Rawit Merah,LightGBM-BlockBagging,DtACI,COVID-19 (Mar-Agu 2020),108,0.9815,32.4864,33.4773,1
-Cabai Rawit Merah,LightGBM-BlockBagging,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8647,28.3662,45.3446,10
-Cabai Rawit Merah,LightGBM-BlockBagging,DtACI,Kenaikan BBM (Sep-Des 2022),87,0.954,25.4687,27.8686,3
-Cabai Rawit Merah,LightGBM-BlockBagging,DtACI,El Nino (Jul 2023-Apr 2024),213,0.8779,22.2621,39.8812,7
-Cabai Rawit Merah,LightGBM-BlockBagging,DtACI,Ramadan-Lebaran (±2 minggu),256,0.8438,25.5657,37.9772,7
-Cabai Rawit Merah,LightGBM-BlockBagging,DtACI,Periode tenang,956,0.9111,24.1699,30.7179,8
-Cabai Rawit Merah,LightGBM-BlockBagging,SPCI,COVID-19 (Mar-Agu 2020),108,0.8519,24.0893,33.8958,3
-Cabai Rawit Merah,LightGBM-BlockBagging,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8294,24.3048,39.5463,7
-Cabai Rawit Merah,LightGBM-BlockBagging,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.931,20.5869,26.7655,3
-Cabai Rawit Merah,LightGBM-BlockBagging,SPCI,El Nino (Jul 2023-Apr 2024),213,0.8592,23.1725,40.758,10
-Cabai Rawit Merah,LightGBM-BlockBagging,SPCI,Ramadan-Lebaran (±2 minggu),256,0.7656,23.232,44.1787,6
-Cabai Rawit Merah,LightGBM-BlockBagging,SPCI,Periode tenang,956,0.8954,23.1349,31.1225,7
-Cabai Rawit Merah,LightGBM-BlockBagging,ACI-VS,COVID-19 (Mar-Agu 2020),108,0.9537,31.4252,33.9876,1
-Cabai Rawit Merah,LightGBM-BlockBagging,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.9,42.3424,54.8191,13
-Cabai Rawit Merah,LightGBM-BlockBagging,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.8736,17.9503,25.4563,3
-Cabai Rawit Merah,LightGBM-BlockBagging,ACI-VS,El Nino (Jul 2023-Apr 2024),213,0.892,31.4412,46.4593,8
-Cabai Rawit Merah,LightGBM-BlockBagging,ACI-VS,Ramadan-Lebaran (±2 minggu),256,0.875,34.4371,44.9914,7
-Cabai Rawit Merah,LightGBM-BlockBagging,ACI-VS,Periode tenang,956,0.9059,25.7088,32.7853,8
-Cabai Rawit Merah,LightGBM-BlockBagging,DtACI-VS,COVID-19 (Mar-Agu 2020),108,0.9537,31.4796,34.049,1
-Cabai Rawit Merah,LightGBM-BlockBagging,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),170,0.9,40.8868,53.6706,13
-Cabai Rawit Merah,LightGBM-BlockBagging,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.8966,17.8897,25.1197,3
-Cabai Rawit Merah,LightGBM-BlockBagging,DtACI-VS,El Nino (Jul 2023-Apr 2024),213,0.8873,29.8245,44.9583,8
-Cabai Rawit Merah,LightGBM-BlockBagging,DtACI-VS,Ramadan-Lebaran (±2 minggu),256,0.8789,33.0456,43.8212,7
-Cabai Rawit Merah,LightGBM-BlockBagging,DtACI-VS,Periode tenang,956,0.9048,25.446,32.5549,8
-Cabai Rawit Merah,LightGBM-BlockBagging,EnbPI-Block,COVID-19 (Mar-Agu 2020),108,0.9352,28.8017,31.0732,2
-Cabai Rawit Merah,LightGBM-BlockBagging,EnbPI-Block,Krisis migor + HET (Nov 2021-Jul 2022),170,0.8471,27.5344,46.4533,15
-Cabai Rawit Merah,LightGBM-BlockBagging,EnbPI-Block,Kenaikan BBM (Sep-Des 2022),87,0.977,28.2547,29.0067,2
-Cabai Rawit Merah,LightGBM-BlockBagging,EnbPI-Block,El Nino (Jul 2023-Apr 2024),213,0.8826,22.3263,38.6929,7
-Cabai Rawit Merah,LightGBM-BlockBagging,EnbPI-Block,Ramadan-Lebaran (±2 minggu),256,0.8242,24.9873,37.7826,7
-Cabai Rawit Merah,LightGBM-BlockBagging,EnbPI-Block,Periode tenang,956,0.9132,24.8749,30.5999,7
+Minyak Goreng Curah,Naive,Split CP,El Nino (Jul 2023-Apr 2024),211,0.8957,1.7778,2.158,8
+Minyak Goreng Curah,Naive,Split CP,Ramadan-Lebaran (±2 minggu),241,0.8216,1.7778,9.2033,12
+Minyak Goreng Curah,Naive,Split CP,Periode tenang,946,0.8953,1.7778,3.0313,20
+Minyak Goreng Curah,Naive,Rolling CP,COVID-19 (Mar-Agu 2020),87,0.8391,2.3468,4.1895,8
+Minyak Goreng Curah,Naive,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.6815,4.0511,15.9312,11
+Minyak Goreng Curah,Naive,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,1.0,5.7317,5.7317,0
+Minyak Goreng Curah,Naive,Rolling CP,El Nino (Jul 2023-Apr 2024),211,0.8957,1.6764,2.5171,8
+Minyak Goreng Curah,Naive,Rolling CP,Ramadan-Lebaran (±2 minggu),241,0.8714,2.5642,9.1136,11
+Minyak Goreng Curah,Naive,Rolling CP,Periode tenang,946,0.9165,2.1304,2.9685,13
+Minyak Goreng Curah,Naive,ACI,COVID-19 (Mar-Agu 2020),87,0.9195,3.0195,4.5494,6
+Minyak Goreng Curah,Naive,ACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8726,12.3003,20.3167,7
+Minyak Goreng Curah,Naive,ACI,Kenaikan BBM (Sep-Des 2022),87,1.0,7.4337,7.4337,0
+Minyak Goreng Curah,Naive,ACI,El Nino (Jul 2023-Apr 2024),211,0.8626,1.3685,2.8123,14
+Minyak Goreng Curah,Naive,ACI,Ramadan-Lebaran (±2 minggu),241,0.8797,4.4273,10.2853,9
+Minyak Goreng Curah,Naive,ACI,Periode tenang,946,0.9249,2.2672,2.9899,13
+Minyak Goreng Curah,Naive,DtACI,COVID-19 (Mar-Agu 2020),87,0.8851,2.7083,4.3643,8
+Minyak Goreng Curah,Naive,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8599,10.7412,18.985,7
+Minyak Goreng Curah,Naive,DtACI,Kenaikan BBM (Sep-Des 2022),87,1.0,4.9042,4.9042,0
+Minyak Goreng Curah,Naive,DtACI,El Nino (Jul 2023-Apr 2024),211,0.872,1.5032,2.0449,7
+Minyak Goreng Curah,Naive,DtACI,Ramadan-Lebaran (±2 minggu),241,0.8631,3.8333,9.8436,9
+Minyak Goreng Curah,Naive,DtACI,Periode tenang,946,0.9123,1.8948,2.7074,8
+Minyak Goreng Curah,Naive,SPCI,COVID-19 (Mar-Agu 2020),87,0.7356,1.511,5.0682,8
+Minyak Goreng Curah,Naive,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.6369,3.8337,17.1942,11
+Minyak Goreng Curah,Naive,SPCI,Kenaikan BBM (Sep-Des 2022),87,1.0,2.9897,2.9897,0
+Minyak Goreng Curah,Naive,SPCI,El Nino (Jul 2023-Apr 2024),211,0.9242,1.6767,2.1901,5
+Minyak Goreng Curah,Naive,SPCI,Ramadan-Lebaran (±2 minggu),241,0.8174,1.6655,8.5286,10
+Minyak Goreng Curah,Naive,SPCI,Periode tenang,946,0.8922,1.5134,2.4961,8
+Minyak Goreng Curah,Naive,ACI-VS,COVID-19 (Mar-Agu 2020),87,0.8621,2.9538,4.9501,8
+Minyak Goreng Curah,Naive,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.9363,14.6046,20.4562,5
+Minyak Goreng Curah,Naive,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.977,3.6252,3.6785,1
+Minyak Goreng Curah,Naive,ACI-VS,El Nino (Jul 2023-Apr 2024),211,0.91,1.4593,1.9036,6
+Minyak Goreng Curah,Naive,ACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8589,5.1188,9.896,8
+Minyak Goreng Curah,Naive,ACI-VS,Periode tenang,946,0.9027,2.214,2.8387,7
+Minyak Goreng Curah,Naive,DtACI-VS,COVID-19 (Mar-Agu 2020),87,0.8621,2.8516,5.0152,8
+Minyak Goreng Curah,Naive,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.9299,12.8095,19.0507,5
+Minyak Goreng Curah,Naive,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.9655,3.3244,3.4622,2
+Minyak Goreng Curah,Naive,DtACI-VS,El Nino (Jul 2023-Apr 2024),211,0.8957,1.429,1.8892,6
+Minyak Goreng Curah,Naive,DtACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8506,4.6517,9.6353,8
+Minyak Goreng Curah,Naive,DtACI-VS,Periode tenang,946,0.9059,2.1527,2.7966,7
+Minyak Goreng Curah,LightGBM,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),87,0.8966,2.5421,4.6214,7
+Minyak Goreng Curah,LightGBM,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),157,0.7516,4.7806,15.4943,9
+Minyak Goreng Curah,LightGBM,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,1.0,8.4925,8.4925,0
+Minyak Goreng Curah,LightGBM,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),211,0.9052,1.7158,2.2712,5
+Minyak Goreng Curah,LightGBM,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),241,0.8921,2.5991,8.4663,9
+Minyak Goreng Curah,LightGBM,Gaussian (non-CP),Periode tenang,946,0.9123,2.2751,3.0696,11
+Minyak Goreng Curah,LightGBM,Split CP,COVID-19 (Mar-Agu 2020),87,0.8276,2.0507,4.8316,8
+Minyak Goreng Curah,LightGBM,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.5032,2.0561,23.0185,28
+Minyak Goreng Curah,LightGBM,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.9425,2.0535,2.7774,3
+Minyak Goreng Curah,LightGBM,Split CP,El Nino (Jul 2023-Apr 2024),211,0.9573,2.0605,2.2919,5
+Minyak Goreng Curah,LightGBM,Split CP,Ramadan-Lebaran (±2 minggu),241,0.8631,2.0552,8.6199,11
+Minyak Goreng Curah,LightGBM,Split CP,Periode tenang,946,0.9207,2.0544,2.8965,19
+Minyak Goreng Curah,LightGBM,Rolling CP,COVID-19 (Mar-Agu 2020),87,0.8851,2.4676,4.5973,7
+Minyak Goreng Curah,LightGBM,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.6178,3.5424,16.7089,20
+Minyak Goreng Curah,LightGBM,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,1.0,5.9724,5.9724,0
+Minyak Goreng Curah,LightGBM,Rolling CP,El Nino (Jul 2023-Apr 2024),211,0.91,1.8457,2.3626,6
+Minyak Goreng Curah,LightGBM,Rolling CP,Ramadan-Lebaran (±2 minggu),241,0.8797,2.5679,8.5915,10
+Minyak Goreng Curah,LightGBM,Rolling CP,Periode tenang,946,0.9091,2.1614,2.9427,10
+Minyak Goreng Curah,LightGBM,ACI,COVID-19 (Mar-Agu 2020),87,0.931,3.1273,4.9569,6
+Minyak Goreng Curah,LightGBM,ACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8599,11.0059,19.4105,7
+Minyak Goreng Curah,LightGBM,ACI,Kenaikan BBM (Sep-Des 2022),87,1.0,7.679,7.679,0
+Minyak Goreng Curah,LightGBM,ACI,El Nino (Jul 2023-Apr 2024),211,0.8768,1.6515,2.3015,7
+Minyak Goreng Curah,LightGBM,ACI,Ramadan-Lebaran (±2 minggu),241,0.8921,4.6019,10.1238,10
+Minyak Goreng Curah,LightGBM,ACI,Periode tenang,946,0.9133,2.4013,3.0578,9
+Minyak Goreng Curah,LightGBM,DtACI,COVID-19 (Mar-Agu 2020),87,0.908,2.961,5.0235,7
+Minyak Goreng Curah,LightGBM,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8535,12.1718,20.4541,7
+Minyak Goreng Curah,LightGBM,DtACI,Kenaikan BBM (Sep-Des 2022),87,0.9885,4.3701,4.4234,1
+Minyak Goreng Curah,LightGBM,DtACI,El Nino (Jul 2023-Apr 2024),211,0.9052,1.9738,2.5062,7
+Minyak Goreng Curah,LightGBM,DtACI,Ramadan-Lebaran (±2 minggu),241,0.8963,4.2767,9.823,8
+Minyak Goreng Curah,LightGBM,DtACI,Periode tenang,946,0.8985,2.0345,2.7867,6
+Minyak Goreng Curah,LightGBM,SPCI,COVID-19 (Mar-Agu 2020),87,0.6552,1.7765,5.7108,8
+Minyak Goreng Curah,LightGBM,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.6815,3.7284,16.3403,11
+Minyak Goreng Curah,LightGBM,SPCI,Kenaikan BBM (Sep-Des 2022),87,1.0,3.3742,3.3742,0
+Minyak Goreng Curah,LightGBM,SPCI,El Nino (Jul 2023-Apr 2024),211,0.9573,2.4749,2.8094,3
+Minyak Goreng Curah,LightGBM,SPCI,Ramadan-Lebaran (±2 minggu),241,0.8382,1.8138,8.0415,10
+Minyak Goreng Curah,LightGBM,SPCI,Periode tenang,946,0.9006,1.8379,2.6554,9
+Minyak Goreng Curah,LightGBM,ACI-VS,COVID-19 (Mar-Agu 2020),87,0.8851,3.2428,5.7391,8
+Minyak Goreng Curah,LightGBM,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.9172,14.0923,20.4778,6
+Minyak Goreng Curah,LightGBM,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.9885,4.1441,4.1443,1
+Minyak Goreng Curah,LightGBM,ACI-VS,El Nino (Jul 2023-Apr 2024),211,0.9147,2.1491,2.6012,6
+Minyak Goreng Curah,LightGBM,ACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8797,5.4163,10.2276,7
+Minyak Goreng Curah,LightGBM,ACI-VS,Periode tenang,946,0.9017,2.1191,2.8045,7
+Minyak Goreng Curah,LightGBM,DtACI-VS,COVID-19 (Mar-Agu 2020),87,0.8851,2.9552,5.7681,8
+Minyak Goreng Curah,LightGBM,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.9172,13.3879,19.8612,6
+Minyak Goreng Curah,LightGBM,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.977,3.6331,3.6923,1
+Minyak Goreng Curah,LightGBM,DtACI-VS,El Nino (Jul 2023-Apr 2024),211,0.9194,2.0931,2.5757,6
+Minyak Goreng Curah,LightGBM,DtACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8797,5.3325,10.1663,7
+Minyak Goreng Curah,LightGBM,DtACI-VS,Periode tenang,946,0.9027,2.0926,2.7714,7
+Minyak Goreng Curah,LightGBM-Bagging,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),87,0.8966,2.529,4.6659,7
+Minyak Goreng Curah,LightGBM-Bagging,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),157,0.7516,4.7081,15.4141,11
+Minyak Goreng Curah,LightGBM-Bagging,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,1.0,8.4562,8.4562,0
+Minyak Goreng Curah,LightGBM-Bagging,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),211,0.9289,1.6924,2.2342,5
+Minyak Goreng Curah,LightGBM-Bagging,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),241,0.9087,2.58,8.2484,9
+Minyak Goreng Curah,LightGBM-Bagging,Gaussian (non-CP),Periode tenang,946,0.9133,2.2299,2.9702,11
+Minyak Goreng Curah,LightGBM-Bagging,Split CP,COVID-19 (Mar-Agu 2020),87,0.8276,2.043,4.8985,8
+Minyak Goreng Curah,LightGBM-Bagging,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.5032,2.0489,22.9716,28
+Minyak Goreng Curah,LightGBM-Bagging,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.8736,2.0425,2.9365,5
+Minyak Goreng Curah,LightGBM-Bagging,Split CP,El Nino (Jul 2023-Apr 2024),211,0.9621,2.0521,2.3355,5
+Minyak Goreng Curah,LightGBM-Bagging,Split CP,Ramadan-Lebaran (±2 minggu),241,0.8672,2.0483,8.4916,11
+Minyak Goreng Curah,LightGBM-Bagging,Split CP,Periode tenang,946,0.9313,2.0469,2.8261,19
+Minyak Goreng Curah,LightGBM-Bagging,Rolling CP,COVID-19 (Mar-Agu 2020),87,0.8736,2.4261,4.6253,7
+Minyak Goreng Curah,LightGBM-Bagging,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.6242,3.547,16.8454,21
+Minyak Goreng Curah,LightGBM-Bagging,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,1.0,5.813,5.813,0
+Minyak Goreng Curah,LightGBM-Bagging,Rolling CP,El Nino (Jul 2023-Apr 2024),211,0.9289,1.7818,2.3225,5
+Minyak Goreng Curah,LightGBM-Bagging,Rolling CP,Ramadan-Lebaran (±2 minggu),241,0.8921,2.4754,8.3386,10
+Minyak Goreng Curah,LightGBM-Bagging,Rolling CP,Periode tenang,946,0.9144,2.0535,2.8057,10
+Minyak Goreng Curah,LightGBM-Bagging,ACI,COVID-19 (Mar-Agu 2020),87,0.9195,3.25,5.0856,7
+Minyak Goreng Curah,LightGBM-Bagging,ACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8599,12.3833,20.5727,6
+Minyak Goreng Curah,LightGBM-Bagging,ACI,Kenaikan BBM (Sep-Des 2022),87,1.0,7.8209,7.8209,0
+Minyak Goreng Curah,LightGBM-Bagging,ACI,El Nino (Jul 2023-Apr 2024),211,0.9005,1.5048,2.2251,5
+Minyak Goreng Curah,LightGBM-Bagging,ACI,Ramadan-Lebaran (±2 minggu),241,0.8921,4.5883,9.8705,10
+Minyak Goreng Curah,LightGBM-Bagging,ACI,Periode tenang,946,0.9112,2.2849,2.945,6
+Minyak Goreng Curah,LightGBM-Bagging,DtACI,COVID-19 (Mar-Agu 2020),87,0.908,2.9334,5.0483,7
+Minyak Goreng Curah,LightGBM-Bagging,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8535,11.7478,19.8916,7
+Minyak Goreng Curah,LightGBM-Bagging,DtACI,Kenaikan BBM (Sep-Des 2022),87,1.0,5.4884,5.4884,0
+Minyak Goreng Curah,LightGBM-Bagging,DtACI,El Nino (Jul 2023-Apr 2024),211,0.891,1.9123,2.5333,5
+Minyak Goreng Curah,LightGBM-Bagging,DtACI,Ramadan-Lebaran (±2 minggu),241,0.888,4.0522,9.5259,9
+Minyak Goreng Curah,LightGBM-Bagging,DtACI,Periode tenang,946,0.8943,1.8775,2.6274,6
+Minyak Goreng Curah,LightGBM-Bagging,SPCI,COVID-19 (Mar-Agu 2020),87,0.6667,1.7253,5.8463,8
+Minyak Goreng Curah,LightGBM-Bagging,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.6497,3.8862,16.6715,10
+Minyak Goreng Curah,LightGBM-Bagging,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.977,3.0378,3.1891,2
+Minyak Goreng Curah,LightGBM-Bagging,SPCI,El Nino (Jul 2023-Apr 2024),211,0.9479,2.4729,2.8142,5
+Minyak Goreng Curah,LightGBM-Bagging,SPCI,Ramadan-Lebaran (±2 minggu),241,0.8506,1.7822,8.0133,7
+Minyak Goreng Curah,LightGBM-Bagging,SPCI,Periode tenang,946,0.8975,1.8169,2.5334,9
+Minyak Goreng Curah,LightGBM-Bagging,ACI-VS,COVID-19 (Mar-Agu 2020),87,0.8851,3.1068,5.7242,8
+Minyak Goreng Curah,LightGBM-Bagging,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.9172,15.6317,21.5111,6
+Minyak Goreng Curah,LightGBM-Bagging,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,1.0,4.4594,4.4594,0
+Minyak Goreng Curah,LightGBM-Bagging,ACI-VS,El Nino (Jul 2023-Apr 2024),211,0.9147,2.0122,2.4931,6
+Minyak Goreng Curah,LightGBM-Bagging,ACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8755,5.6252,10.1574,7
+Minyak Goreng Curah,LightGBM-Bagging,ACI-VS,Periode tenang,946,0.9006,2.0791,2.7374,7
+Minyak Goreng Curah,LightGBM-Bagging,DtACI-VS,COVID-19 (Mar-Agu 2020),87,0.8851,3.0569,5.7014,8
+Minyak Goreng Curah,LightGBM-Bagging,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.9172,13.0659,19.3283,6
+Minyak Goreng Curah,LightGBM-Bagging,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.9655,3.7196,3.9493,3
+Minyak Goreng Curah,LightGBM-Bagging,DtACI-VS,El Nino (Jul 2023-Apr 2024),211,0.91,1.9187,2.4335,6
+Minyak Goreng Curah,LightGBM-Bagging,DtACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8797,5.0864,9.7749,7
+Minyak Goreng Curah,LightGBM-Bagging,DtACI-VS,Periode tenang,946,0.8996,2.0455,2.7018,7
+Minyak Goreng Curah,LightGBM-BlockBagging,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),87,0.8966,2.5742,4.3653,7
+Minyak Goreng Curah,LightGBM-BlockBagging,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),157,0.7197,4.6847,15.4138,11
+Minyak Goreng Curah,LightGBM-BlockBagging,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,1.0,8.4031,8.4031,0
+Minyak Goreng Curah,LightGBM-BlockBagging,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),211,0.8294,1.7227,2.5616,8
+Minyak Goreng Curah,LightGBM-BlockBagging,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),241,0.8672,2.5842,8.3526,8
+Minyak Goreng Curah,LightGBM-BlockBagging,Gaussian (non-CP),Periode tenang,946,0.9197,2.2601,2.9935,11
+Minyak Goreng Curah,LightGBM-BlockBagging,Split CP,COVID-19 (Mar-Agu 2020),87,0.8276,2.1067,4.5804,8
+Minyak Goreng Curah,LightGBM-BlockBagging,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.4777,2.1142,23.1563,28
+Minyak Goreng Curah,LightGBM-BlockBagging,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.9425,2.1085,2.5093,3
+Minyak Goreng Curah,LightGBM-BlockBagging,Split CP,El Nino (Jul 2023-Apr 2024),211,0.9431,2.1184,2.4082,5
+Minyak Goreng Curah,LightGBM-BlockBagging,Split CP,Ramadan-Lebaran (±2 minggu),241,0.8589,2.1117,8.4712,11
+Minyak Goreng Curah,LightGBM-BlockBagging,Split CP,Periode tenang,946,0.926,2.1098,2.9414,20
+Minyak Goreng Curah,LightGBM-BlockBagging,Rolling CP,COVID-19 (Mar-Agu 2020),87,0.8851,2.4519,4.4321,7
+Minyak Goreng Curah,LightGBM-BlockBagging,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.6115,3.5599,16.7589,23
+Minyak Goreng Curah,LightGBM-BlockBagging,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,1.0,6.0996,6.0996,0
+Minyak Goreng Curah,LightGBM-BlockBagging,Rolling CP,El Nino (Jul 2023-Apr 2024),211,0.8483,1.8575,2.5729,6
+Minyak Goreng Curah,LightGBM-BlockBagging,Rolling CP,Ramadan-Lebaran (±2 minggu),241,0.8631,2.598,8.4704,10
+Minyak Goreng Curah,LightGBM-BlockBagging,Rolling CP,Periode tenang,946,0.9218,2.1906,2.8771,11
+Minyak Goreng Curah,LightGBM-BlockBagging,ACI,COVID-19 (Mar-Agu 2020),87,0.9195,3.1602,4.7714,6
+Minyak Goreng Curah,LightGBM-BlockBagging,ACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8408,12.1085,20.2554,7
+Minyak Goreng Curah,LightGBM-BlockBagging,ACI,Kenaikan BBM (Sep-Des 2022),87,1.0,8.2291,8.2291,0
+Minyak Goreng Curah,LightGBM-BlockBagging,ACI,El Nino (Jul 2023-Apr 2024),211,0.8483,1.7614,2.5041,5
+Minyak Goreng Curah,LightGBM-BlockBagging,ACI,Ramadan-Lebaran (±2 minggu),241,0.8963,4.6697,9.9371,9
+Minyak Goreng Curah,LightGBM-BlockBagging,ACI,Periode tenang,946,0.9249,2.5123,3.1341,11
+Minyak Goreng Curah,LightGBM-BlockBagging,DtACI,COVID-19 (Mar-Agu 2020),87,0.908,2.919,4.7957,7
+Minyak Goreng Curah,LightGBM-BlockBagging,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8408,11.8041,19.8498,7
+Minyak Goreng Curah,LightGBM-BlockBagging,DtACI,Kenaikan BBM (Sep-Des 2022),87,1.0,5.083,5.083,0
+Minyak Goreng Curah,LightGBM-BlockBagging,DtACI,El Nino (Jul 2023-Apr 2024),211,0.8768,2.2302,2.8078,5
+Minyak Goreng Curah,LightGBM-BlockBagging,DtACI,Ramadan-Lebaran (±2 minggu),241,0.8672,4.0775,9.5547,8
+Minyak Goreng Curah,LightGBM-BlockBagging,DtACI,Periode tenang,946,0.9059,1.945,2.6962,6
+Minyak Goreng Curah,LightGBM-BlockBagging,SPCI,COVID-19 (Mar-Agu 2020),87,0.6897,1.7146,5.7075,8
+Minyak Goreng Curah,LightGBM-BlockBagging,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.6561,3.7953,16.3073,11
+Minyak Goreng Curah,LightGBM-BlockBagging,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.977,2.9831,3.0289,2
+Minyak Goreng Curah,LightGBM-BlockBagging,SPCI,El Nino (Jul 2023-Apr 2024),211,0.9479,2.3462,2.7441,5
+Minyak Goreng Curah,LightGBM-BlockBagging,SPCI,Ramadan-Lebaran (±2 minggu),241,0.8548,1.8196,8.1442,7
+Minyak Goreng Curah,LightGBM-BlockBagging,SPCI,Periode tenang,946,0.9006,1.8068,2.5508,10
+Minyak Goreng Curah,LightGBM-BlockBagging,ACI-VS,COVID-19 (Mar-Agu 2020),87,0.8851,3.0454,5.3888,8
+Minyak Goreng Curah,LightGBM-BlockBagging,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.9172,15.7966,21.1302,6
+Minyak Goreng Curah,LightGBM-BlockBagging,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.9885,4.5464,4.5468,1
+Minyak Goreng Curah,LightGBM-BlockBagging,ACI-VS,El Nino (Jul 2023-Apr 2024),211,0.9147,2.2737,2.7155,4
+Minyak Goreng Curah,LightGBM-BlockBagging,ACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8797,5.6384,9.9266,7
+Minyak Goreng Curah,LightGBM-BlockBagging,ACI-VS,Periode tenang,946,0.8996,2.1749,2.8081,7
+Minyak Goreng Curah,LightGBM-BlockBagging,DtACI-VS,COVID-19 (Mar-Agu 2020),87,0.8851,2.8974,5.3874,8
+Minyak Goreng Curah,LightGBM-BlockBagging,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.9172,13.5758,19.2481,6
+Minyak Goreng Curah,LightGBM-BlockBagging,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.977,3.6115,3.7066,1
+Minyak Goreng Curah,LightGBM-BlockBagging,DtACI-VS,El Nino (Jul 2023-Apr 2024),211,0.91,2.1518,2.6407,4
+Minyak Goreng Curah,LightGBM-BlockBagging,DtACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8838,5.1854,9.6067,7
+Minyak Goreng Curah,LightGBM-BlockBagging,DtACI-VS,Periode tenang,946,0.8996,2.1032,2.7639,7
+Cabai Rawit Merah,Naive,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),93,0.9677,30.4062,31.1365,2
+Cabai Rawit Merah,Naive,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),157,0.8089,33.7935,64.1238,14
+Cabai Rawit Merah,Naive,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.977,34.7568,35.1615,2
+Cabai Rawit Merah,Naive,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),211,0.8531,27.2731,45.887,9
+Cabai Rawit Merah,Naive,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),241,0.8299,29.1223,45.1801,8
+Cabai Rawit Merah,Naive,Gaussian (non-CP),Periode tenang,948,0.9188,28.7197,36.3893,13
+Cabai Rawit Merah,Naive,Split CP,COVID-19 (Mar-Agu 2020),93,0.914,25.5504,29.0486,3
+Cabai Rawit Merah,Naive,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.7197,25.5504,68.9876,17
+Cabai Rawit Merah,Naive,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.977,25.5504,26.8561,2
+Cabai Rawit Merah,Naive,Split CP,El Nino (Jul 2023-Apr 2024),211,0.8199,25.5504,46.5716,9
+Cabai Rawit Merah,Naive,Split CP,Ramadan-Lebaran (±2 minggu),241,0.7925,25.5504,45.1442,9
+Cabai Rawit Merah,Naive,Split CP,Periode tenang,948,0.8956,25.5504,35.524,14
+Cabai Rawit Merah,Naive,Rolling CP,COVID-19 (Mar-Agu 2020),93,0.9677,30.7825,31.8123,2
+Cabai Rawit Merah,Naive,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8089,32.3504,64.4614,14
+Cabai Rawit Merah,Naive,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,1.0,35.4858,35.4858,0
+Cabai Rawit Merah,Naive,Rolling CP,El Nino (Jul 2023-Apr 2024),211,0.8483,26.3098,46.5701,9
+Cabai Rawit Merah,Naive,Rolling CP,Ramadan-Lebaran (±2 minggu),241,0.8506,29.6729,43.895,8
+Cabai Rawit Merah,Naive,Rolling CP,Periode tenang,948,0.9283,28.8044,36.4318,13
+Cabai Rawit Merah,Naive,ACI,COVID-19 (Mar-Agu 2020),93,0.9892,35.8017,35.9547,1
+Cabai Rawit Merah,Naive,ACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8471,39.1315,65.5353,14
+Cabai Rawit Merah,Naive,ACI,Kenaikan BBM (Sep-Des 2022),87,1.0,36.996,36.996,0
+Cabai Rawit Merah,Naive,ACI,El Nino (Jul 2023-Apr 2024),211,0.8436,27.7878,47.7682,9
+Cabai Rawit Merah,Naive,ACI,Ramadan-Lebaran (±2 minggu),241,0.8548,32.2564,45.6678,10
+Cabai Rawit Merah,Naive,ACI,Periode tenang,948,0.9241,28.4569,36.6864,13
+Cabai Rawit Merah,Naive,DtACI,COVID-19 (Mar-Agu 2020),93,0.9892,36.3506,36.5915,1
+Cabai Rawit Merah,Naive,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.828,36.4121,63.5445,15
+Cabai Rawit Merah,Naive,DtACI,Kenaikan BBM (Sep-Des 2022),87,0.9885,35.0422,35.048,1
+Cabai Rawit Merah,Naive,DtACI,El Nino (Jul 2023-Apr 2024),211,0.8483,27.3489,47.3157,9
+Cabai Rawit Merah,Naive,DtACI,Ramadan-Lebaran (±2 minggu),241,0.8589,31.2445,45.8311,9
+Cabai Rawit Merah,Naive,DtACI,Periode tenang,948,0.923,28.1203,36.6366,13
+Cabai Rawit Merah,Naive,SPCI,COVID-19 (Mar-Agu 2020),93,0.8817,23.0573,30.7399,4
+Cabai Rawit Merah,Naive,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.758,23.8557,51.628,16
+Cabai Rawit Merah,Naive,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.9425,22.4381,25.2046,2
+Cabai Rawit Merah,Naive,SPCI,El Nino (Jul 2023-Apr 2024),211,0.8057,25.0742,43.5681,9
+Cabai Rawit Merah,Naive,SPCI,Ramadan-Lebaran (±2 minggu),241,0.7552,25.0565,50.4955,5
+Cabai Rawit Merah,Naive,SPCI,Periode tenang,948,0.8892,23.5405,33.2915,11
+Cabai Rawit Merah,Naive,ACI-VS,COVID-19 (Mar-Agu 2020),93,0.9677,40.1218,40.8365,2
+Cabai Rawit Merah,Naive,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8599,56.0903,78.8311,14
+Cabai Rawit Merah,Naive,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.908,25.3612,30.9134,4
+Cabai Rawit Merah,Naive,ACI-VS,El Nino (Jul 2023-Apr 2024),211,0.9005,45.0004,54.9009,7
+Cabai Rawit Merah,Naive,ACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8963,43.922,57.2076,7
+Cabai Rawit Merah,Naive,ACI-VS,Periode tenang,948,0.9114,30.4256,38.0325,9
+Cabai Rawit Merah,Naive,DtACI-VS,COVID-19 (Mar-Agu 2020),93,0.9677,39.9484,40.9269,2
+Cabai Rawit Merah,Naive,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8599,52.7648,75.6959,14
+Cabai Rawit Merah,Naive,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.908,24.8728,30.1417,4
+Cabai Rawit Merah,Naive,DtACI-VS,El Nino (Jul 2023-Apr 2024),211,0.891,42.4723,54.4244,8
+Cabai Rawit Merah,Naive,DtACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8963,42.9697,56.0156,7
+Cabai Rawit Merah,Naive,DtACI-VS,Periode tenang,948,0.9124,30.3974,37.9551,8
+Cabai Rawit Merah,LightGBM,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),93,0.957,32.5062,33.7062,2
+Cabai Rawit Merah,LightGBM,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),157,0.8217,29.4213,49.7377,11
+Cabai Rawit Merah,LightGBM,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.9425,28.8063,34.0947,4
+Cabai Rawit Merah,LightGBM,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),211,0.8957,24.4578,39.1795,7
+Cabai Rawit Merah,LightGBM,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),241,0.8506,26.2685,37.0441,7
+Cabai Rawit Merah,LightGBM,Gaussian (non-CP),Periode tenang,948,0.9198,26.348,32.1306,7
+Cabai Rawit Merah,LightGBM,Split CP,COVID-19 (Mar-Agu 2020),93,0.957,33.489,34.6622,2
+Cabai Rawit Merah,LightGBM,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8662,32.266,45.1367,7
+Cabai Rawit Merah,LightGBM,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.977,33.0087,34.4763,2
+Cabai Rawit Merah,LightGBM,Split CP,El Nino (Jul 2023-Apr 2024),211,0.9431,31.8927,39.8953,5
+Cabai Rawit Merah,LightGBM,Split CP,Ramadan-Lebaran (±2 minggu),241,0.9253,31.5624,35.7083,3
+Cabai Rawit Merah,LightGBM,Split CP,Periode tenang,948,0.9736,32.2866,34.7184,5
+Cabai Rawit Merah,LightGBM,Rolling CP,COVID-19 (Mar-Agu 2020),93,0.9785,35.3519,35.9765,1
+Cabai Rawit Merah,LightGBM,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.828,30.127,48.7819,11
+Cabai Rawit Merah,LightGBM,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,0.9655,31.4656,33.3189,3
+Cabai Rawit Merah,LightGBM,Rolling CP,El Nino (Jul 2023-Apr 2024),211,0.9052,25.4047,39.3516,7
+Cabai Rawit Merah,LightGBM,Rolling CP,Ramadan-Lebaran (±2 minggu),241,0.8631,26.8371,36.4639,7
+Cabai Rawit Merah,LightGBM,Rolling CP,Periode tenang,948,0.9241,26.9425,32.1018,7
+Cabai Rawit Merah,LightGBM,ACI,COVID-19 (Mar-Agu 2020),93,0.9892,36.4038,36.9265,1
+Cabai Rawit Merah,LightGBM,ACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8471,33.1494,50.2891,11
+Cabai Rawit Merah,LightGBM,ACI,Kenaikan BBM (Sep-Des 2022),87,0.9655,30.8625,33.5203,3
+Cabai Rawit Merah,LightGBM,ACI,El Nino (Jul 2023-Apr 2024),211,0.8863,24.9798,40.3601,8
+Cabai Rawit Merah,LightGBM,ACI,Ramadan-Lebaran (±2 minggu),241,0.8755,28.2615,37.0372,7
+Cabai Rawit Merah,LightGBM,ACI,Periode tenang,948,0.923,27.3583,32.4354,7
+Cabai Rawit Merah,LightGBM,DtACI,COVID-19 (Mar-Agu 2020),93,0.9785,34.7411,35.4822,1
+Cabai Rawit Merah,LightGBM,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8471,32.2259,49.6582,11
+Cabai Rawit Merah,LightGBM,DtACI,Kenaikan BBM (Sep-Des 2022),87,0.9425,27.4787,32.9456,4
+Cabai Rawit Merah,LightGBM,DtACI,El Nino (Jul 2023-Apr 2024),211,0.9005,25.3073,40.2069,7
+Cabai Rawit Merah,LightGBM,DtACI,Ramadan-Lebaran (±2 minggu),241,0.8755,27.8572,36.7429,7
+Cabai Rawit Merah,LightGBM,DtACI,Periode tenang,948,0.9135,26.6456,32.4482,8
+Cabai Rawit Merah,LightGBM,SPCI,COVID-19 (Mar-Agu 2020),93,0.8172,25.471,36.4579,3
+Cabai Rawit Merah,LightGBM,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.7643,25.1357,47.6943,7
+Cabai Rawit Merah,LightGBM,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.931,22.5689,29.7754,4
+Cabai Rawit Merah,LightGBM,SPCI,El Nino (Jul 2023-Apr 2024),211,0.8483,25.3828,44.3374,8
+Cabai Rawit Merah,LightGBM,SPCI,Ramadan-Lebaran (±2 minggu),241,0.7925,24.9137,43.2936,5
+Cabai Rawit Merah,LightGBM,SPCI,Periode tenang,948,0.8724,24.847,32.9706,9
+Cabai Rawit Merah,LightGBM,ACI-VS,COVID-19 (Mar-Agu 2020),93,0.9462,33.9415,35.381,2
+Cabai Rawit Merah,LightGBM,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.879,44.3765,57.9413,12
+Cabai Rawit Merah,LightGBM,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.8851,20.7512,30.1666,4
+Cabai Rawit Merah,LightGBM,ACI-VS,El Nino (Jul 2023-Apr 2024),211,0.8768,35.1691,48.6131,8
+Cabai Rawit Merah,LightGBM,ACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8838,36.6207,44.1086,5
+Cabai Rawit Merah,LightGBM,ACI-VS,Periode tenang,948,0.9051,28.6821,35.467,8
+Cabai Rawit Merah,LightGBM,DtACI-VS,COVID-19 (Mar-Agu 2020),93,0.9355,34.0197,35.4196,2
+Cabai Rawit Merah,LightGBM,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.879,44.1664,57.3399,12
+Cabai Rawit Merah,LightGBM,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.8736,20.7245,30.2088,4
+Cabai Rawit Merah,LightGBM,DtACI-VS,El Nino (Jul 2023-Apr 2024),211,0.872,33.3091,47.7611,8
+Cabai Rawit Merah,LightGBM,DtACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8921,35.7414,43.498,5
+Cabai Rawit Merah,LightGBM,DtACI-VS,Periode tenang,948,0.9072,28.5426,35.1532,8
+Cabai Rawit Merah,LightGBM-Bagging,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),93,0.957,31.6318,33.5129,2
+Cabai Rawit Merah,LightGBM-Bagging,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),157,0.828,29.0634,49.2512,11
+Cabai Rawit Merah,LightGBM-Bagging,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.9425,28.3307,33.9238,4
+Cabai Rawit Merah,LightGBM-Bagging,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),211,0.8957,24.0808,38.4246,7
+Cabai Rawit Merah,LightGBM-Bagging,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),241,0.834,25.8669,37.9,8
+Cabai Rawit Merah,LightGBM-Bagging,Gaussian (non-CP),Periode tenang,948,0.9198,25.8797,31.323,5
+Cabai Rawit Merah,LightGBM-Bagging,Split CP,COVID-19 (Mar-Agu 2020),93,0.957,32.4194,34.3092,2
+Cabai Rawit Merah,LightGBM-Bagging,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.879,31.444,45.0884,7
+Cabai Rawit Merah,LightGBM-Bagging,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.9655,32.1492,34.0142,3
+Cabai Rawit Merah,LightGBM-Bagging,Split CP,El Nino (Jul 2023-Apr 2024),211,0.9384,31.1416,39.0746,5
+Cabai Rawit Merah,LightGBM-Bagging,Split CP,Ramadan-Lebaran (±2 minggu),241,0.9129,30.9259,36.1195,3
+Cabai Rawit Merah,LightGBM-Bagging,Split CP,Periode tenang,948,0.9726,31.4772,33.9055,5
+Cabai Rawit Merah,LightGBM-Bagging,Rolling CP,COVID-19 (Mar-Agu 2020),93,0.957,34.1747,35.4621,2
+Cabai Rawit Merah,LightGBM-Bagging,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8344,28.9022,48.8485,11
+Cabai Rawit Merah,LightGBM-Bagging,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,0.9655,30.3882,32.8666,3
+Cabai Rawit Merah,LightGBM-Bagging,Rolling CP,El Nino (Jul 2023-Apr 2024),211,0.8957,24.1658,38.9654,7
+Cabai Rawit Merah,LightGBM-Bagging,Rolling CP,Ramadan-Lebaran (±2 minggu),241,0.8423,26.2236,37.5609,7
+Cabai Rawit Merah,LightGBM-Bagging,Rolling CP,Periode tenang,948,0.9272,26.3096,31.2318,6
+Cabai Rawit Merah,LightGBM-Bagging,ACI,COVID-19 (Mar-Agu 2020),93,0.957,34.576,35.8034,2
+Cabai Rawit Merah,LightGBM-Bagging,ACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8471,32.0868,50.6944,11
+Cabai Rawit Merah,LightGBM-Bagging,ACI,Kenaikan BBM (Sep-Des 2022),87,0.954,29.926,33.357,3
+Cabai Rawit Merah,LightGBM-Bagging,ACI,El Nino (Jul 2023-Apr 2024),211,0.8863,23.7864,39.8131,8
+Cabai Rawit Merah,LightGBM-Bagging,ACI,Ramadan-Lebaran (±2 minggu),241,0.8423,27.105,37.7534,5
+Cabai Rawit Merah,LightGBM-Bagging,ACI,Periode tenang,948,0.9262,26.4635,31.4444,6
+Cabai Rawit Merah,LightGBM-Bagging,DtACI,COVID-19 (Mar-Agu 2020),93,0.957,33.0009,34.7768,2
+Cabai Rawit Merah,LightGBM-Bagging,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8408,31.2391,50.0734,14
+Cabai Rawit Merah,LightGBM-Bagging,DtACI,Kenaikan BBM (Sep-Des 2022),87,0.931,26.7212,32.6083,4
+Cabai Rawit Merah,LightGBM-Bagging,DtACI,El Nino (Jul 2023-Apr 2024),211,0.8863,24.0737,39.8458,7
+Cabai Rawit Merah,LightGBM-Bagging,DtACI,Ramadan-Lebaran (±2 minggu),241,0.8506,26.7605,37.7695,7
+Cabai Rawit Merah,LightGBM-Bagging,DtACI,Periode tenang,948,0.9135,25.5512,31.5431,7
+Cabai Rawit Merah,LightGBM-Bagging,SPCI,COVID-19 (Mar-Agu 2020),93,0.8495,23.9216,34.6807,3
+Cabai Rawit Merah,LightGBM-Bagging,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.7834,25.0464,47.4741,7
+Cabai Rawit Merah,LightGBM-Bagging,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.9195,22.0797,28.4393,3
+Cabai Rawit Merah,LightGBM-Bagging,SPCI,El Nino (Jul 2023-Apr 2024),211,0.8578,25.0342,43.54,8
+Cabai Rawit Merah,LightGBM-Bagging,SPCI,Ramadan-Lebaran (±2 minggu),241,0.805,24.6874,45.4364,7
+Cabai Rawit Merah,LightGBM-Bagging,SPCI,Periode tenang,948,0.8892,24.4189,32.7755,6
+Cabai Rawit Merah,LightGBM-Bagging,ACI-VS,COVID-19 (Mar-Agu 2020),93,0.9462,33.4268,35.6265,2
+Cabai Rawit Merah,LightGBM-Bagging,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8854,44.0454,58.9244,13
+Cabai Rawit Merah,LightGBM-Bagging,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.8736,20.8073,30.7824,4
+Cabai Rawit Merah,LightGBM-Bagging,ACI-VS,El Nino (Jul 2023-Apr 2024),211,0.8957,33.4877,47.0614,8
+Cabai Rawit Merah,LightGBM-Bagging,ACI-VS,Ramadan-Lebaran (±2 minggu),241,0.888,35.4315,44.4165,5
+Cabai Rawit Merah,LightGBM-Bagging,ACI-VS,Periode tenang,948,0.904,27.0406,34.1017,7
+Cabai Rawit Merah,LightGBM-Bagging,DtACI-VS,COVID-19 (Mar-Agu 2020),93,0.9355,33.5796,35.6985,2
+Cabai Rawit Merah,LightGBM-Bagging,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.879,42.4727,57.3626,13
+Cabai Rawit Merah,LightGBM-Bagging,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.8736,20.6653,30.4827,4
+Cabai Rawit Merah,LightGBM-Bagging,DtACI-VS,El Nino (Jul 2023-Apr 2024),211,0.891,31.6442,45.6183,8
+Cabai Rawit Merah,LightGBM-Bagging,DtACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8755,34.4291,43.968,5
+Cabai Rawit Merah,LightGBM-Bagging,DtACI-VS,Periode tenang,948,0.9051,27.0836,33.9337,7
+Cabai Rawit Merah,LightGBM-BlockBagging,Gaussian (non-CP),COVID-19 (Mar-Agu 2020),93,0.9785,32.66,33.6214,1
+Cabai Rawit Merah,LightGBM-BlockBagging,Gaussian (non-CP),Krisis migor + HET (Nov 2021-Jul 2022),157,0.828,30.1521,51.3893,11
+Cabai Rawit Merah,LightGBM-BlockBagging,Gaussian (non-CP),Kenaikan BBM (Sep-Des 2022),87,0.9655,29.69,32.4713,3
+Cabai Rawit Merah,LightGBM-BlockBagging,Gaussian (non-CP),El Nino (Jul 2023-Apr 2024),211,0.8815,23.7124,38.9815,7
+Cabai Rawit Merah,LightGBM-BlockBagging,Gaussian (non-CP),Ramadan-Lebaran (±2 minggu),241,0.8465,26.1509,38.6281,8
+Cabai Rawit Merah,LightGBM-BlockBagging,Gaussian (non-CP),Periode tenang,948,0.9135,26.1071,31.4235,6
+Cabai Rawit Merah,LightGBM-BlockBagging,Split CP,COVID-19 (Mar-Agu 2020),93,0.957,32.125,33.6066,2
+Cabai Rawit Merah,LightGBM-BlockBagging,Split CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8535,30.9896,47.7731,7
+Cabai Rawit Merah,LightGBM-BlockBagging,Split CP,Kenaikan BBM (Sep-Des 2022),87,0.977,31.9758,32.7804,2
+Cabai Rawit Merah,LightGBM-BlockBagging,Split CP,El Nino (Jul 2023-Apr 2024),211,0.9242,30.6756,39.1293,6
+Cabai Rawit Merah,LightGBM-BlockBagging,Split CP,Ramadan-Lebaran (±2 minggu),241,0.9004,30.4788,36.7051,7
+Cabai Rawit Merah,LightGBM-BlockBagging,Split CP,Periode tenang,948,0.9652,31.0922,33.5244,5
+Cabai Rawit Merah,LightGBM-BlockBagging,Rolling CP,COVID-19 (Mar-Agu 2020),93,0.9785,34.5502,35.347,1
+Cabai Rawit Merah,LightGBM-BlockBagging,Rolling CP,Krisis migor + HET (Nov 2021-Jul 2022),157,0.828,30.067,50.0186,11
+Cabai Rawit Merah,LightGBM-BlockBagging,Rolling CP,Kenaikan BBM (Sep-Des 2022),87,0.977,31.8485,32.6956,2
+Cabai Rawit Merah,LightGBM-BlockBagging,Rolling CP,El Nino (Jul 2023-Apr 2024),211,0.891,24.2064,39.203,7
+Cabai Rawit Merah,LightGBM-BlockBagging,Rolling CP,Ramadan-Lebaran (±2 minggu),241,0.8631,26.5992,37.9381,7
+Cabai Rawit Merah,LightGBM-BlockBagging,Rolling CP,Periode tenang,948,0.923,26.3548,31.1221,6
+Cabai Rawit Merah,LightGBM-BlockBagging,ACI,COVID-19 (Mar-Agu 2020),93,0.9785,34.8424,35.5758,1
+Cabai Rawit Merah,LightGBM-BlockBagging,ACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8471,31.0011,52.0357,11
+Cabai Rawit Merah,LightGBM-BlockBagging,ACI,Kenaikan BBM (Sep-Des 2022),87,0.977,29.4607,31.1612,2
+Cabai Rawit Merah,LightGBM-BlockBagging,ACI,El Nino (Jul 2023-Apr 2024),211,0.8768,24.6302,40.1575,7
+Cabai Rawit Merah,LightGBM-BlockBagging,ACI,Ramadan-Lebaran (±2 minggu),241,0.8465,27.8934,39.3194,7
+Cabai Rawit Merah,LightGBM-BlockBagging,ACI,Periode tenang,948,0.9219,26.5792,31.5103,7
+Cabai Rawit Merah,LightGBM-BlockBagging,DtACI,COVID-19 (Mar-Agu 2020),93,0.9785,33.9358,34.9595,1
+Cabai Rawit Merah,LightGBM-BlockBagging,DtACI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8599,32.1792,51.5973,11
+Cabai Rawit Merah,LightGBM-BlockBagging,DtACI,Kenaikan BBM (Sep-Des 2022),87,0.9655,28.6071,30.7778,3
+Cabai Rawit Merah,LightGBM-BlockBagging,DtACI,El Nino (Jul 2023-Apr 2024),211,0.8815,24.3434,39.9469,7
+Cabai Rawit Merah,LightGBM-BlockBagging,DtACI,Ramadan-Lebaran (±2 minggu),241,0.8589,27.5238,38.7666,7
+Cabai Rawit Merah,LightGBM-BlockBagging,DtACI,Periode tenang,948,0.9156,25.757,31.6942,9
+Cabai Rawit Merah,LightGBM-BlockBagging,SPCI,COVID-19 (Mar-Agu 2020),93,0.828,23.8253,34.3245,3
+Cabai Rawit Merah,LightGBM-BlockBagging,SPCI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.7707,25.1809,48.0367,7
+Cabai Rawit Merah,LightGBM-BlockBagging,SPCI,Kenaikan BBM (Sep-Des 2022),87,0.9195,22.2016,26.7734,3
+Cabai Rawit Merah,LightGBM-BlockBagging,SPCI,El Nino (Jul 2023-Apr 2024),211,0.872,25.0546,43.9412,7
+Cabai Rawit Merah,LightGBM-BlockBagging,SPCI,Ramadan-Lebaran (±2 minggu),241,0.7801,24.9094,49.0118,7
+Cabai Rawit Merah,LightGBM-BlockBagging,SPCI,Periode tenang,948,0.8819,24.2302,33.4696,12
+Cabai Rawit Merah,LightGBM-BlockBagging,ACI-VS,COVID-19 (Mar-Agu 2020),93,0.9677,33.9649,35.4248,2
+Cabai Rawit Merah,LightGBM-BlockBagging,ACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8917,48.382,62.848,13
+Cabai Rawit Merah,LightGBM-BlockBagging,ACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.8736,21.7796,28.0274,4
+Cabai Rawit Merah,LightGBM-BlockBagging,ACI-VS,El Nino (Jul 2023-Apr 2024),211,0.9005,32.074,46.8436,8
+Cabai Rawit Merah,LightGBM-BlockBagging,ACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8797,36.6923,45.4743,7
+Cabai Rawit Merah,LightGBM-BlockBagging,ACI-VS,Periode tenang,948,0.903,27.2759,34.2995,9
+Cabai Rawit Merah,LightGBM-BlockBagging,DtACI-VS,COVID-19 (Mar-Agu 2020),93,0.957,34.3165,35.5132,2
+Cabai Rawit Merah,LightGBM-BlockBagging,DtACI-VS,Krisis migor + HET (Nov 2021-Jul 2022),157,0.879,46.1446,60.9423,13
+Cabai Rawit Merah,LightGBM-BlockBagging,DtACI-VS,Kenaikan BBM (Sep-Des 2022),87,0.8736,21.2601,27.1855,4
+Cabai Rawit Merah,LightGBM-BlockBagging,DtACI-VS,El Nino (Jul 2023-Apr 2024),211,0.8957,31.0131,45.8599,8
+Cabai Rawit Merah,LightGBM-BlockBagging,DtACI-VS,Ramadan-Lebaran (±2 minggu),241,0.8755,35.8075,44.8135,7
+Cabai Rawit Merah,LightGBM-BlockBagging,DtACI-VS,Periode tenang,948,0.9008,26.9988,33.8266,9
+Beras Medium I,LightGBM-Bagging,EnbPI,COVID-19 (Mar-Agu 2020),93,0.9032,0.9367,1.149,3
+Beras Medium I,LightGBM-Bagging,EnbPI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.828,0.8433,1.7924,8
+Beras Medium I,LightGBM-Bagging,EnbPI,Kenaikan BBM (Sep-Des 2022),87,0.8621,0.9182,1.5511,8
+Beras Medium I,LightGBM-Bagging,EnbPI,El Nino (Jul 2023-Apr 2024),211,0.6398,1.2275,4.0517,19
+Beras Medium I,LightGBM-Bagging,EnbPI,Ramadan-Lebaran (±2 minggu),241,0.805,1.0104,1.9445,5
+Beras Medium I,LightGBM-Bagging,EnbPI,Periode tenang,948,0.8924,0.9233,1.2563,9
+Beras Medium I,LightGBM-BlockBagging,EnbPI-Block,COVID-19 (Mar-Agu 2020),93,0.914,0.9789,1.1295,3
+Beras Medium I,LightGBM-BlockBagging,EnbPI-Block,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8025,0.8109,1.8312,10
+Beras Medium I,LightGBM-BlockBagging,EnbPI-Block,Kenaikan BBM (Sep-Des 2022),87,0.7931,0.9603,1.5542,8
+Beras Medium I,LightGBM-BlockBagging,EnbPI-Block,El Nino (Jul 2023-Apr 2024),211,0.7773,1.5993,3.3431,17
+Beras Medium I,LightGBM-BlockBagging,EnbPI-Block,Ramadan-Lebaran (±2 minggu),241,0.9046,1.1776,1.6508,4
+Beras Medium I,LightGBM-BlockBagging,EnbPI-Block,Periode tenang,948,0.9335,1.1207,1.2944,5
+Bawang Merah,LightGBM-Bagging,EnbPI,COVID-19 (Mar-Agu 2020),93,0.6344,7.4282,19.5207,10
+Bawang Merah,LightGBM-Bagging,EnbPI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.5669,5.196,27.9968,26
+Bawang Merah,LightGBM-Bagging,EnbPI,Kenaikan BBM (Sep-Des 2022),87,0.8391,6.5811,9.9965,5
+Bawang Merah,LightGBM-Bagging,EnbPI,El Nino (Jul 2023-Apr 2024),211,0.763,5.5326,25.3683,9
+Bawang Merah,LightGBM-Bagging,EnbPI,Ramadan-Lebaran (±2 minggu),241,0.8423,6.8759,22.4192,7
+Bawang Merah,LightGBM-Bagging,EnbPI,Periode tenang,948,0.8492,7.3203,11.8721,9
+Bawang Merah,LightGBM-BlockBagging,EnbPI-Block,COVID-19 (Mar-Agu 2020),93,0.7957,10.4037,14.9152,9
+Bawang Merah,LightGBM-BlockBagging,EnbPI-Block,Krisis migor + HET (Nov 2021-Jul 2022),157,0.7389,7.3791,20.6718,15
+Bawang Merah,LightGBM-BlockBagging,EnbPI-Block,Kenaikan BBM (Sep-Des 2022),87,0.9885,12.3731,12.4558,1
+Bawang Merah,LightGBM-BlockBagging,EnbPI-Block,El Nino (Jul 2023-Apr 2024),211,0.891,7.744,23.4491,7
+Bawang Merah,LightGBM-BlockBagging,EnbPI-Block,Ramadan-Lebaran (±2 minggu),241,0.9129,9.5345,22.2749,6
+Bawang Merah,LightGBM-BlockBagging,EnbPI-Block,Periode tenang,948,0.9304,9.8114,11.7305,6
+Cabai Merah Keriting,LightGBM-Bagging,EnbPI,COVID-19 (Mar-Agu 2020),93,0.7527,14.9452,34.3461,5
+Cabai Merah Keriting,LightGBM-Bagging,EnbPI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.7771,18.0344,35.6914,13
+Cabai Merah Keriting,LightGBM-Bagging,EnbPI,Kenaikan BBM (Sep-Des 2022),87,0.8161,17.8157,29.1936,5
+Cabai Merah Keriting,LightGBM-Bagging,EnbPI,El Nino (Jul 2023-Apr 2024),211,0.8152,18.3966,32.9144,6
+Cabai Merah Keriting,LightGBM-Bagging,EnbPI,Ramadan-Lebaran (±2 minggu),241,0.7095,17.7538,43.5952,9
+Cabai Merah Keriting,LightGBM-Bagging,EnbPI,Periode tenang,940,0.8628,17.8758,31.8941,10
+Cabai Merah Keriting,LightGBM-BlockBagging,EnbPI-Block,COVID-19 (Mar-Agu 2020),93,0.9355,24.5581,29.4892,3
+Cabai Merah Keriting,LightGBM-BlockBagging,EnbPI-Block,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8535,23.119,33.953,12
+Cabai Merah Keriting,LightGBM-BlockBagging,EnbPI-Block,Kenaikan BBM (Sep-Des 2022),87,0.908,24.7054,28.5883,4
+Cabai Merah Keriting,LightGBM-BlockBagging,EnbPI-Block,El Nino (Jul 2023-Apr 2024),211,0.872,21.494,32.335,5
+Cabai Merah Keriting,LightGBM-BlockBagging,EnbPI-Block,Ramadan-Lebaran (±2 minggu),241,0.834,23.17,36.0253,6
+Cabai Merah Keriting,LightGBM-BlockBagging,EnbPI-Block,Periode tenang,940,0.917,23.2505,30.9886,10
+Minyak Goreng Curah,LightGBM-Bagging,EnbPI,COVID-19 (Mar-Agu 2020),87,0.7241,1.5185,5.6622,9
+Minyak Goreng Curah,LightGBM-Bagging,EnbPI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.5223,2.4129,20.6517,26
+Minyak Goreng Curah,LightGBM-Bagging,EnbPI,Kenaikan BBM (Sep-Des 2022),87,0.9885,3.0161,3.0866,1
+Minyak Goreng Curah,LightGBM-Bagging,EnbPI,El Nino (Jul 2023-Apr 2024),211,0.8578,1.2813,2.1188,5
+Minyak Goreng Curah,LightGBM-Bagging,EnbPI,Ramadan-Lebaran (±2 minggu),241,0.8133,1.5315,8.4489,11
+Minyak Goreng Curah,LightGBM-Bagging,EnbPI,Periode tenang,946,0.8636,1.39,2.5831,11
+Minyak Goreng Curah,LightGBM-BlockBagging,EnbPI-Block,COVID-19 (Mar-Agu 2020),87,0.8851,2.5162,4.5296,7
+Minyak Goreng Curah,LightGBM-BlockBagging,EnbPI-Block,Krisis migor + HET (Nov 2021-Jul 2022),157,0.6115,3.548,16.8724,22
+Minyak Goreng Curah,LightGBM-BlockBagging,EnbPI-Block,Kenaikan BBM (Sep-Des 2022),87,1.0,5.6302,5.6302,0
+Minyak Goreng Curah,LightGBM-BlockBagging,EnbPI-Block,El Nino (Jul 2023-Apr 2024),211,0.8294,1.628,2.5652,6
+Minyak Goreng Curah,LightGBM-BlockBagging,EnbPI-Block,Ramadan-Lebaran (±2 minggu),241,0.8548,2.3705,8.2792,10
+Minyak Goreng Curah,LightGBM-BlockBagging,EnbPI-Block,Periode tenang,946,0.9165,1.9839,2.758,11
+Cabai Rawit Merah,LightGBM-Bagging,EnbPI,COVID-19 (Mar-Agu 2020),93,0.7527,20.0517,36.5281,5
+Cabai Rawit Merah,LightGBM-Bagging,EnbPI,Krisis migor + HET (Nov 2021-Jul 2022),157,0.6943,21.5342,60.2423,20
+Cabai Rawit Merah,LightGBM-Bagging,EnbPI,Kenaikan BBM (Sep-Des 2022),87,0.908,20.8892,29.0151,4
+Cabai Rawit Merah,LightGBM-Bagging,EnbPI,El Nino (Jul 2023-Apr 2024),211,0.782,19.3768,41.5818,9
+Cabai Rawit Merah,LightGBM-Bagging,EnbPI,Ramadan-Lebaran (±2 minggu),241,0.7178,20.1188,43.8063,8
+Cabai Rawit Merah,LightGBM-Bagging,EnbPI,Periode tenang,948,0.8228,19.9915,33.7961,10
+Cabai Rawit Merah,LightGBM-BlockBagging,EnbPI-Block,COVID-19 (Mar-Agu 2020),93,0.9462,30.2284,32.6859,2
+Cabai Rawit Merah,LightGBM-BlockBagging,EnbPI-Block,Krisis migor + HET (Nov 2021-Jul 2022),157,0.8025,29.4056,52.54,11
+Cabai Rawit Merah,LightGBM-BlockBagging,EnbPI-Block,Kenaikan BBM (Sep-Des 2022),87,0.977,31.1374,32.3824,2
+Cabai Rawit Merah,LightGBM-BlockBagging,EnbPI-Block,El Nino (Jul 2023-Apr 2024),211,0.891,23.8257,39.0365,7
+Cabai Rawit Merah,LightGBM-BlockBagging,EnbPI-Block,Ramadan-Lebaran (±2 minggu),241,0.8589,26.1209,38.5122,7
+Cabai Rawit Merah,LightGBM-BlockBagging,EnbPI-Block,Periode tenang,948,0.9188,26.18,31.2217,6
