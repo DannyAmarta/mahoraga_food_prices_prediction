@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "created_at_utc": "2026-12-02T10:27:37.530153+00:00",
-  "last_data_date": "2026-12-02",
+  "created_at_utc": "2026-12-03T05:10:42.356982+00:00",
+  "last_data_date": "2026-12-03",
   "calendar": "Monday-Friday business days; public holidays not excluded",
   "max_horizon": 5,
   "alpha": 0.1,

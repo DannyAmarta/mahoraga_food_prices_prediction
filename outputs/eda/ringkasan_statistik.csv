@@ -1,6 +1,6 @@
-komoditas,n_hari,missing_%,missing_beruntun_maks,mean,std,min,max,max/min,CV_%,volatilitas_harian_%,kurtosis_return,ADF_p_log_level,KPSS_p_log_level,ADF_p_return
-Beras Medium I,2327,3.39,6,13359,1824,11600.0,16800.0,1.45,13.7,0.23,13.7,0.989,0.01,0.0
-Bawang Merah,2327,3.39,6,37368,7893,21450.0,64800.0,3.02,21.1,1.1,44.6,0.0,0.01,0.0
-Cabai Merah Keriting,2327,3.48,6,46547,12594,25500.0,90350.0,3.54,27.1,2.36,19.8,0.016,0.01,0.0
-Minyak Goreng Curah,2327,3.61,6,15338,3011,11050.0,20750.0,1.88,19.6,0.35,66.2,0.823,0.01,0.0
-Cabai Rawit Merah,2327,3.39,6,57925,17426,30500.0,105450.0,3.46,30.1,2.58,8.0,0.007,0.01,0.0
+komoditas,n_hari,n_observasi,missing_%,missing_beruntun_maks,mean,std,min,max,max/min,CV_%,volatilitas_harian_%,kurtosis_return,ADF_p_log_level,KPSS_p_log_level,ADF_p_return
+Beras Medium I,2328,2249,3.39,6,13409,1834,11600.0,16800.0,1.45,13.7,0.23,13.6,0.99,0.01,0.0
+Bawang Merah,2328,2249,3.39,6,37391,7940,21450.0,64800.0,3.02,21.2,1.09,48.5,0.0,0.01,0.0
+Cabai Merah Keriting,2328,2247,3.48,6,46738,12627,25500.0,90350.0,3.54,27.0,2.3,20.1,0.01,0.01,0.0
+Minyak Goreng Curah,2328,2244,3.61,6,15402,3004,11050.0,20750.0,1.88,19.5,0.35,65.3,0.802,0.01,0.0
+Cabai Rawit Merah,2328,2249,3.39,6,58204,17446,30500.0,105450.0,3.46,30.0,2.51,6.3,0.01,0.01,0.0

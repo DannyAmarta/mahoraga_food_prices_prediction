@@ -71230,6 +71230,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Aceh,15750.0
 2026-11-30,com_3,Beras Kualitas Medium I,Aceh,15750.0
 2026-12-01,com_3,Beras Kualitas Medium I,Aceh,15750.0
+2026-12-02,com_3,Beras Kualitas Medium I,Aceh,15750.0
+2026-12-03,com_3,Beras Kualitas Medium I,Aceh,
 2026-01-01,com_3,Beras Kualitas Medium I,Sumatera Utara,15150.0
 2026-01-02,com_3,Beras Kualitas Medium I,Sumatera Utara,15150.0
 2026-01-05,com_3,Beras Kualitas Medium I,Sumatera Utara,15200.0
@@ -71469,6 +71471,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Sumatera Utara,15600.0
 2026-11-30,com_3,Beras Kualitas Medium I,Sumatera Utara,15600.0
 2026-12-01,com_3,Beras Kualitas Medium I,Sumatera Utara,15600.0
+2026-12-02,com_3,Beras Kualitas Medium I,Sumatera Utara,15600.0
+2026-12-03,com_3,Beras Kualitas Medium I,Sumatera Utara,
 2026-01-01,com_3,Beras Kualitas Medium I,Sumatera Barat,18650.0
 2026-01-02,com_3,Beras Kualitas Medium I,Sumatera Barat,18650.0
 2026-01-05,com_3,Beras Kualitas Medium I,Sumatera Barat,18650.0
@@ -71708,6 +71712,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Sumatera Barat,18600.0
 2026-11-30,com_3,Beras Kualitas Medium I,Sumatera Barat,18600.0
 2026-12-01,com_3,Beras Kualitas Medium I,Sumatera Barat,18600.0
+2026-12-02,com_3,Beras Kualitas Medium I,Sumatera Barat,18600.0
+2026-12-03,com_3,Beras Kualitas Medium I,Sumatera Barat,
 2026-01-01,com_3,Beras Kualitas Medium I,Riau,16600.0
 2026-01-02,com_3,Beras Kualitas Medium I,Riau,16600.0
 2026-01-05,com_3,Beras Kualitas Medium I,Riau,16600.0
@@ -71947,6 +71953,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Riau,17750.0
 2026-11-30,com_3,Beras Kualitas Medium I,Riau,17750.0
 2026-12-01,com_3,Beras Kualitas Medium I,Riau,17750.0
+2026-12-02,com_3,Beras Kualitas Medium I,Riau,17750.0
+2026-12-03,com_3,Beras Kualitas Medium I,Riau,
 2026-01-01,com_3,Beras Kualitas Medium I,Kepulauan Riau,15850.0
 2026-01-02,com_3,Beras Kualitas Medium I,Kepulauan Riau,15700.0
 2026-01-05,com_3,Beras Kualitas Medium I,Kepulauan Riau,15550.0
@@ -72186,6 +72194,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Kepulauan Riau,
 2026-11-30,com_3,Beras Kualitas Medium I,Kepulauan Riau,
 2026-12-01,com_3,Beras Kualitas Medium I,Kepulauan Riau,15200.0
+2026-12-02,com_3,Beras Kualitas Medium I,Kepulauan Riau,
+2026-12-03,com_3,Beras Kualitas Medium I,Kepulauan Riau,
 2026-01-01,com_3,Beras Kualitas Medium I,Jambi,16400.0
 2026-01-02,com_3,Beras Kualitas Medium I,Jambi,16400.0
 2026-01-05,com_3,Beras Kualitas Medium I,Jambi,16400.0
@@ -72425,6 +72435,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Jambi,17750.0
 2026-11-30,com_3,Beras Kualitas Medium I,Jambi,17750.0
 2026-12-01,com_3,Beras Kualitas Medium I,Jambi,17500.0
+2026-12-02,com_3,Beras Kualitas Medium I,Jambi,17750.0
+2026-12-03,com_3,Beras Kualitas Medium I,Jambi,
 2026-01-01,com_3,Beras Kualitas Medium I,Bengkulu,15350.0
 2026-01-02,com_3,Beras Kualitas Medium I,Bengkulu,15350.0
 2026-01-05,com_3,Beras Kualitas Medium I,Bengkulu,15350.0
@@ -72664,6 +72676,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Bengkulu,16750.0
 2026-11-30,com_3,Beras Kualitas Medium I,Bengkulu,16750.0
 2026-12-01,com_3,Beras Kualitas Medium I,Bengkulu,16900.0
+2026-12-02,com_3,Beras Kualitas Medium I,Bengkulu,16900.0
+2026-12-03,com_3,Beras Kualitas Medium I,Bengkulu,
 2026-01-01,com_3,Beras Kualitas Medium I,Sumatera Selatan,15650.0
 2026-01-02,com_3,Beras Kualitas Medium I,Sumatera Selatan,15650.0
 2026-01-05,com_3,Beras Kualitas Medium I,Sumatera Selatan,15650.0
@@ -72903,6 +72917,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Sumatera Selatan,16650.0
 2026-11-30,com_3,Beras Kualitas Medium I,Sumatera Selatan,16650.0
 2026-12-01,com_3,Beras Kualitas Medium I,Sumatera Selatan,16650.0
+2026-12-02,com_3,Beras Kualitas Medium I,Sumatera Selatan,16650.0
+2026-12-03,com_3,Beras Kualitas Medium I,Sumatera Selatan,
 2026-01-01,com_3,Beras Kualitas Medium I,Kepulauan Bangka Belitung,15750.0
 2026-01-02,com_3,Beras Kualitas Medium I,Kepulauan Bangka Belitung,15750.0
 2026-01-05,com_3,Beras Kualitas Medium I,Kepulauan Bangka Belitung,15750.0
@@ -73142,6 +73158,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Kepulauan Bangka Belitung,16300.0
 2026-11-30,com_3,Beras Kualitas Medium I,Kepulauan Bangka Belitung,
 2026-12-01,com_3,Beras Kualitas Medium I,Kepulauan Bangka Belitung,16700.0
+2026-12-02,com_3,Beras Kualitas Medium I,Kepulauan Bangka Belitung,16700.0
+2026-12-03,com_3,Beras Kualitas Medium I,Kepulauan Bangka Belitung,
 2026-01-01,com_3,Beras Kualitas Medium I,Lampung,15100.0
 2026-01-02,com_3,Beras Kualitas Medium I,Lampung,15100.0
 2026-01-05,com_3,Beras Kualitas Medium I,Lampung,15000.0
@@ -73381,6 +73399,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Lampung,16350.0
 2026-11-30,com_3,Beras Kualitas Medium I,Lampung,16350.0
 2026-12-01,com_3,Beras Kualitas Medium I,Lampung,16350.0
+2026-12-02,com_3,Beras Kualitas Medium I,Lampung,16350.0
+2026-12-03,com_3,Beras Kualitas Medium I,Lampung,
 2026-01-01,com_3,Beras Kualitas Medium I,Banten,14850.0
 2026-01-02,com_3,Beras Kualitas Medium I,Banten,14850.0
 2026-01-05,com_3,Beras Kualitas Medium I,Banten,14850.0
@@ -73620,6 +73640,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Banten,16400.0
 2026-11-30,com_3,Beras Kualitas Medium I,Banten,16400.0
 2026-12-01,com_3,Beras Kualitas Medium I,Banten,16400.0
+2026-12-02,com_3,Beras Kualitas Medium I,Banten,16400.0
+2026-12-03,com_3,Beras Kualitas Medium I,Banten,
 2026-01-01,com_3,Beras Kualitas Medium I,Jawa Barat,15100.0
 2026-01-02,com_3,Beras Kualitas Medium I,Jawa Barat,15100.0
 2026-01-05,com_3,Beras Kualitas Medium I,Jawa Barat,15100.0
@@ -73859,6 +73881,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Jawa Barat,15850.0
 2026-11-30,com_3,Beras Kualitas Medium I,Jawa Barat,15850.0
 2026-12-01,com_3,Beras Kualitas Medium I,Jawa Barat,15850.0
+2026-12-02,com_3,Beras Kualitas Medium I,Jawa Barat,15800.0
+2026-12-03,com_3,Beras Kualitas Medium I,Jawa Barat,
 2026-01-01,com_3,Beras Kualitas Medium I,DKI Jakarta,16600.0
 2026-01-02,com_3,Beras Kualitas Medium I,DKI Jakarta,16600.0
 2026-01-05,com_3,Beras Kualitas Medium I,DKI Jakarta,16600.0
@@ -74098,6 +74122,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,DKI Jakarta,17050.0
 2026-11-30,com_3,Beras Kualitas Medium I,DKI Jakarta,17050.0
 2026-12-01,com_3,Beras Kualitas Medium I,DKI Jakarta,17050.0
+2026-12-02,com_3,Beras Kualitas Medium I,DKI Jakarta,17050.0
+2026-12-03,com_3,Beras Kualitas Medium I,DKI Jakarta,
 2026-01-01,com_3,Beras Kualitas Medium I,Jawa Tengah,15550.0
 2026-01-02,com_3,Beras Kualitas Medium I,Jawa Tengah,15450.0
 2026-01-05,com_3,Beras Kualitas Medium I,Jawa Tengah,15450.0
@@ -74336,7 +74362,9 @@ date,commodity_id,commodity,region,price
 2026-11-26,com_3,Beras Kualitas Medium I,Jawa Tengah,16100.0
 2026-11-27,com_3,Beras Kualitas Medium I,Jawa Tengah,16100.0
 2026-11-30,com_3,Beras Kualitas Medium I,Jawa Tengah,16150.0
-2026-12-01,com_3,Beras Kualitas Medium I,Jawa Tengah,16150.0
+2026-12-01,com_3,Beras Kualitas Medium I,Jawa Tengah,16100.0
+2026-12-02,com_3,Beras Kualitas Medium I,Jawa Tengah,16100.0
+2026-12-03,com_3,Beras Kualitas Medium I,Jawa Tengah,
 2026-01-01,com_3,Beras Kualitas Medium I,DI Yogyakarta,14900.0
 2026-01-02,com_3,Beras Kualitas Medium I,DI Yogyakarta,14900.0
 2026-01-05,com_3,Beras Kualitas Medium I,DI Yogyakarta,14900.0
@@ -74576,6 +74604,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,DI Yogyakarta,15400.0
 2026-11-30,com_3,Beras Kualitas Medium I,DI Yogyakarta,15400.0
 2026-12-01,com_3,Beras Kualitas Medium I,DI Yogyakarta,15400.0
+2026-12-02,com_3,Beras Kualitas Medium I,DI Yogyakarta,15400.0
+2026-12-03,com_3,Beras Kualitas Medium I,DI Yogyakarta,
 2026-01-01,com_3,Beras Kualitas Medium I,Jawa Timur,14450.0
 2026-01-02,com_3,Beras Kualitas Medium I,Jawa Timur,14450.0
 2026-01-05,com_3,Beras Kualitas Medium I,Jawa Timur,14450.0
@@ -74815,6 +74845,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Jawa Timur,15250.0
 2026-11-30,com_3,Beras Kualitas Medium I,Jawa Timur,15250.0
 2026-12-01,com_3,Beras Kualitas Medium I,Jawa Timur,15250.0
+2026-12-02,com_3,Beras Kualitas Medium I,Jawa Timur,15250.0
+2026-12-03,com_3,Beras Kualitas Medium I,Jawa Timur,
 2026-01-01,com_3,Beras Kualitas Medium I,Bali,15150.0
 2026-01-02,com_3,Beras Kualitas Medium I,Bali,15150.0
 2026-01-05,com_3,Beras Kualitas Medium I,Bali,15150.0
@@ -75054,6 +75086,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Bali,15750.0
 2026-11-30,com_3,Beras Kualitas Medium I,Bali,15750.0
 2026-12-01,com_3,Beras Kualitas Medium I,Bali,15750.0
+2026-12-02,com_3,Beras Kualitas Medium I,Bali,15750.0
+2026-12-03,com_3,Beras Kualitas Medium I,Bali,
 2026-01-01,com_3,Beras Kualitas Medium I,Nusa Tenggara Barat,13650.0
 2026-01-02,com_3,Beras Kualitas Medium I,Nusa Tenggara Barat,13650.0
 2026-01-05,com_3,Beras Kualitas Medium I,Nusa Tenggara Barat,13650.0
@@ -75293,6 +75327,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Nusa Tenggara Barat,14150.0
 2026-11-30,com_3,Beras Kualitas Medium I,Nusa Tenggara Barat,14150.0
 2026-12-01,com_3,Beras Kualitas Medium I,Nusa Tenggara Barat,14150.0
+2026-12-02,com_3,Beras Kualitas Medium I,Nusa Tenggara Barat,14150.0
+2026-12-03,com_3,Beras Kualitas Medium I,Nusa Tenggara Barat,
 2026-01-01,com_3,Beras Kualitas Medium I,Nusa Tenggara Timur,14750.0
 2026-01-02,com_3,Beras Kualitas Medium I,Nusa Tenggara Timur,14750.0
 2026-01-05,com_3,Beras Kualitas Medium I,Nusa Tenggara Timur,14750.0
@@ -75532,6 +75568,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Nusa Tenggara Timur,15150.0
 2026-11-30,com_3,Beras Kualitas Medium I,Nusa Tenggara Timur,14900.0
 2026-12-01,com_3,Beras Kualitas Medium I,Nusa Tenggara Timur,14900.0
+2026-12-02,com_3,Beras Kualitas Medium I,Nusa Tenggara Timur,14900.0
+2026-12-03,com_3,Beras Kualitas Medium I,Nusa Tenggara Timur,
 2026-01-01,com_3,Beras Kualitas Medium I,Kalimantan Barat,16950.0
 2026-01-02,com_3,Beras Kualitas Medium I,Kalimantan Barat,16950.0
 2026-01-05,com_3,Beras Kualitas Medium I,Kalimantan Barat,16350.0
@@ -75771,6 +75809,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Kalimantan Barat,17400.0
 2026-11-30,com_3,Beras Kualitas Medium I,Kalimantan Barat,17600.0
 2026-12-01,com_3,Beras Kualitas Medium I,Kalimantan Barat,
+2026-12-02,com_3,Beras Kualitas Medium I,Kalimantan Barat,17400.0
+2026-12-03,com_3,Beras Kualitas Medium I,Kalimantan Barat,
 2026-01-01,com_3,Beras Kualitas Medium I,Kalimantan Selatan,16200.0
 2026-01-02,com_3,Beras Kualitas Medium I,Kalimantan Selatan,16200.0
 2026-01-05,com_3,Beras Kualitas Medium I,Kalimantan Selatan,16650.0
@@ -76010,6 +76050,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Kalimantan Selatan,20450.0
 2026-11-30,com_3,Beras Kualitas Medium I,Kalimantan Selatan,20650.0
 2026-12-01,com_3,Beras Kualitas Medium I,Kalimantan Selatan,20650.0
+2026-12-02,com_3,Beras Kualitas Medium I,Kalimantan Selatan,20650.0
+2026-12-03,com_3,Beras Kualitas Medium I,Kalimantan Selatan,
 2026-01-01,com_3,Beras Kualitas Medium I,Kalimantan Tengah,18650.0
 2026-01-02,com_3,Beras Kualitas Medium I,Kalimantan Tengah,18650.0
 2026-01-05,com_3,Beras Kualitas Medium I,Kalimantan Tengah,18650.0
@@ -76249,6 +76291,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Kalimantan Tengah,20200.0
 2026-11-30,com_3,Beras Kualitas Medium I,Kalimantan Tengah,20200.0
 2026-12-01,com_3,Beras Kualitas Medium I,Kalimantan Tengah,20200.0
+2026-12-02,com_3,Beras Kualitas Medium I,Kalimantan Tengah,20200.0
+2026-12-03,com_3,Beras Kualitas Medium I,Kalimantan Tengah,
 2026-01-01,com_3,Beras Kualitas Medium I,Kalimantan Timur,16900.0
 2026-01-02,com_3,Beras Kualitas Medium I,Kalimantan Timur,16900.0
 2026-01-05,com_3,Beras Kualitas Medium I,Kalimantan Timur,16900.0
@@ -76487,7 +76531,9 @@ date,commodity_id,commodity,region,price
 2026-11-26,com_3,Beras Kualitas Medium I,Kalimantan Timur,17400.0
 2026-11-27,com_3,Beras Kualitas Medium I,Kalimantan Timur,17400.0
 2026-11-30,com_3,Beras Kualitas Medium I,Kalimantan Timur,17400.0
-2026-12-01,com_3,Beras Kualitas Medium I,Kalimantan Timur,17000.0
+2026-12-01,com_3,Beras Kualitas Medium I,Kalimantan Timur,17400.0
+2026-12-02,com_3,Beras Kualitas Medium I,Kalimantan Timur,17000.0
+2026-12-03,com_3,Beras Kualitas Medium I,Kalimantan Timur,
 2026-01-01,com_3,Beras Kualitas Medium I,Kalimantan Utara,16750.0
 2026-01-02,com_3,Beras Kualitas Medium I,Kalimantan Utara,16750.0
 2026-01-05,com_3,Beras Kualitas Medium I,Kalimantan Utara,16750.0
@@ -76727,6 +76773,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Kalimantan Utara,17300.0
 2026-11-30,com_3,Beras Kualitas Medium I,Kalimantan Utara,17300.0
 2026-12-01,com_3,Beras Kualitas Medium I,Kalimantan Utara,17300.0
+2026-12-02,com_3,Beras Kualitas Medium I,Kalimantan Utara,17300.0
+2026-12-03,com_3,Beras Kualitas Medium I,Kalimantan Utara,
 2026-01-01,com_3,Beras Kualitas Medium I,Gorontalo,15000.0
 2026-01-02,com_3,Beras Kualitas Medium I,Gorontalo,15000.0
 2026-01-05,com_3,Beras Kualitas Medium I,Gorontalo,15000.0
@@ -76966,6 +77014,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Gorontalo,16250.0
 2026-11-30,com_3,Beras Kualitas Medium I,Gorontalo,16250.0
 2026-12-01,com_3,Beras Kualitas Medium I,Gorontalo,16250.0
+2026-12-02,com_3,Beras Kualitas Medium I,Gorontalo,16250.0
+2026-12-03,com_3,Beras Kualitas Medium I,Gorontalo,
 2026-01-01,com_3,Beras Kualitas Medium I,Sulawesi Selatan,14850.0
 2026-01-02,com_3,Beras Kualitas Medium I,Sulawesi Selatan,14600.0
 2026-01-05,com_3,Beras Kualitas Medium I,Sulawesi Selatan,14600.0
@@ -77205,6 +77255,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Sulawesi Selatan,14950.0
 2026-11-30,com_3,Beras Kualitas Medium I,Sulawesi Selatan,14950.0
 2026-12-01,com_3,Beras Kualitas Medium I,Sulawesi Selatan,14950.0
+2026-12-02,com_3,Beras Kualitas Medium I,Sulawesi Selatan,14950.0
+2026-12-03,com_3,Beras Kualitas Medium I,Sulawesi Selatan,
 2026-01-01,com_3,Beras Kualitas Medium I,Sulawesi Tenggara,15800.0
 2026-01-02,com_3,Beras Kualitas Medium I,Sulawesi Tenggara,15800.0
 2026-01-05,com_3,Beras Kualitas Medium I,Sulawesi Tenggara,15800.0
@@ -77444,6 +77496,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Sulawesi Tenggara,16050.0
 2026-11-30,com_3,Beras Kualitas Medium I,Sulawesi Tenggara,16050.0
 2026-12-01,com_3,Beras Kualitas Medium I,Sulawesi Tenggara,16050.0
+2026-12-02,com_3,Beras Kualitas Medium I,Sulawesi Tenggara,16050.0
+2026-12-03,com_3,Beras Kualitas Medium I,Sulawesi Tenggara,
 2026-01-01,com_3,Beras Kualitas Medium I,Sulawesi Tengah,15150.0
 2026-01-02,com_3,Beras Kualitas Medium I,Sulawesi Tengah,15150.0
 2026-01-05,com_3,Beras Kualitas Medium I,Sulawesi Tengah,15150.0
@@ -77683,6 +77737,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Sulawesi Tengah,16000.0
 2026-11-30,com_3,Beras Kualitas Medium I,Sulawesi Tengah,16000.0
 2026-12-01,com_3,Beras Kualitas Medium I,Sulawesi Tengah,16000.0
+2026-12-02,com_3,Beras Kualitas Medium I,Sulawesi Tengah,16000.0
+2026-12-03,com_3,Beras Kualitas Medium I,Sulawesi Tengah,
 2026-01-01,com_3,Beras Kualitas Medium I,Sulawesi Utara,15000.0
 2026-01-02,com_3,Beras Kualitas Medium I,Sulawesi Utara,15000.0
 2026-01-05,com_3,Beras Kualitas Medium I,Sulawesi Utara,15000.0
@@ -77922,6 +77978,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Sulawesi Utara,16850.0
 2026-11-30,com_3,Beras Kualitas Medium I,Sulawesi Utara,16850.0
 2026-12-01,com_3,Beras Kualitas Medium I,Sulawesi Utara,16850.0
+2026-12-02,com_3,Beras Kualitas Medium I,Sulawesi Utara,16700.0
+2026-12-03,com_3,Beras Kualitas Medium I,Sulawesi Utara,
 2026-01-01,com_3,Beras Kualitas Medium I,Sulawesi Barat,14150.0
 2026-01-02,com_3,Beras Kualitas Medium I,Sulawesi Barat,14150.0
 2026-01-05,com_3,Beras Kualitas Medium I,Sulawesi Barat,14150.0
@@ -78161,6 +78219,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Sulawesi Barat,14650.0
 2026-11-30,com_3,Beras Kualitas Medium I,Sulawesi Barat,14650.0
 2026-12-01,com_3,Beras Kualitas Medium I,Sulawesi Barat,14650.0
+2026-12-02,com_3,Beras Kualitas Medium I,Sulawesi Barat,14500.0
+2026-12-03,com_3,Beras Kualitas Medium I,Sulawesi Barat,
 2026-01-01,com_3,Beras Kualitas Medium I,Maluku,17150.0
 2026-01-02,com_3,Beras Kualitas Medium I,Maluku,17150.0
 2026-01-05,com_3,Beras Kualitas Medium I,Maluku,17150.0
@@ -78400,6 +78460,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Maluku,17500.0
 2026-11-30,com_3,Beras Kualitas Medium I,Maluku,17500.0
 2026-12-01,com_3,Beras Kualitas Medium I,Maluku,17500.0
+2026-12-02,com_3,Beras Kualitas Medium I,Maluku,17500.0
+2026-12-03,com_3,Beras Kualitas Medium I,Maluku,
 2026-01-01,com_3,Beras Kualitas Medium I,Maluku Utara,17750.0
 2026-01-02,com_3,Beras Kualitas Medium I,Maluku Utara,17750.0
 2026-01-05,com_3,Beras Kualitas Medium I,Maluku Utara,17750.0
@@ -78639,6 +78701,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Maluku Utara,18000.0
 2026-11-30,com_3,Beras Kualitas Medium I,Maluku Utara,18000.0
 2026-12-01,com_3,Beras Kualitas Medium I,Maluku Utara,18000.0
+2026-12-02,com_3,Beras Kualitas Medium I,Maluku Utara,18000.0
+2026-12-03,com_3,Beras Kualitas Medium I,Maluku Utara,
 2026-01-01,com_3,Beras Kualitas Medium I,Papua,19250.0
 2026-01-02,com_3,Beras Kualitas Medium I,Papua,19250.0
 2026-01-05,com_3,Beras Kualitas Medium I,Papua,19250.0
@@ -78878,6 +78942,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Papua,19750.0
 2026-11-30,com_3,Beras Kualitas Medium I,Papua,19750.0
 2026-12-01,com_3,Beras Kualitas Medium I,Papua,19750.0
+2026-12-02,com_3,Beras Kualitas Medium I,Papua,19750.0
+2026-12-03,com_3,Beras Kualitas Medium I,Papua,18500.0
 2026-01-01,com_3,Beras Kualitas Medium I,Papua Barat,17700.0
 2026-01-02,com_3,Beras Kualitas Medium I,Papua Barat,17700.0
 2026-01-05,com_3,Beras Kualitas Medium I,Papua Barat,17700.0
@@ -79117,6 +79183,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_3,Beras Kualitas Medium I,Papua Barat,17850.0
 2026-11-30,com_3,Beras Kualitas Medium I,Papua Barat,17850.0
 2026-12-01,com_3,Beras Kualitas Medium I,Papua Barat,17850.0
+2026-12-02,com_3,Beras Kualitas Medium I,Papua Barat,17850.0
+2026-12-03,com_3,Beras Kualitas Medium I,Papua Barat,
 2018-01-01,com_11,Bawang Merah Ukuran Sedang,Aceh,
 2018-01-02,com_11,Bawang Merah Ukuran Sedang,Aceh,29000.0
 2018-01-03,com_11,Bawang Merah Ukuran Sedang,Aceh,28650.0
@@ -150348,6 +150416,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Aceh,33500.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Aceh,34150.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Aceh,34400.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Aceh,34650.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Aceh,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Sumatera Utara,50400.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Sumatera Utara,50050.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Sumatera Utara,51450.0
@@ -150587,6 +150657,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Sumatera Utara,36100.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Sumatera Utara,36000.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Sumatera Utara,36250.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Sumatera Utara,36350.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Sumatera Utara,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Sumatera Barat,42900.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Sumatera Barat,43900.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Sumatera Barat,43000.0
@@ -150826,6 +150898,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Sumatera Barat,35000.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Sumatera Barat,34750.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Sumatera Barat,34750.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Sumatera Barat,34500.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Sumatera Barat,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Riau,46200.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Riau,46150.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Riau,46400.0
@@ -151065,6 +151139,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Riau,34750.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Riau,34750.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Riau,34750.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Riau,35500.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Riau,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Kepulauan Riau,47500.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Kepulauan Riau,47600.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Kepulauan Riau,48350.0
@@ -151304,6 +151380,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Kepulauan Riau,
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Kepulauan Riau,
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Kepulauan Riau,46950.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Kepulauan Riau,
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Kepulauan Riau,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Jambi,37900.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Jambi,38150.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Jambi,39150.0
@@ -151543,6 +151621,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Jambi,35750.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Jambi,35900.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Jambi,35150.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Jambi,36000.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Jambi,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Bengkulu,44750.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Bengkulu,43400.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Bengkulu,43150.0
@@ -151782,6 +151862,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Bengkulu,43750.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Bengkulu,43750.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Bengkulu,43750.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Bengkulu,43750.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Bengkulu,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Sumatera Selatan,45750.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Sumatera Selatan,45750.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Sumatera Selatan,45500.0
@@ -152021,6 +152103,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Sumatera Selatan,36500.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Sumatera Selatan,37750.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Sumatera Selatan,37750.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Sumatera Selatan,37750.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Sumatera Selatan,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Kepulauan Bangka Belitung,47250.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Kepulauan Bangka Belitung,45400.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Kepulauan Bangka Belitung,45250.0
@@ -152260,6 +152344,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Kepulauan Bangka Belitung,39400.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Kepulauan Bangka Belitung,
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Kepulauan Bangka Belitung,40250.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Kepulauan Bangka Belitung,40500.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Kepulauan Bangka Belitung,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Lampung,36750.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Lampung,37900.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Lampung,36400.0
@@ -152499,6 +152585,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Lampung,32400.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Lampung,32400.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Lampung,32400.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Lampung,32500.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Lampung,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Banten,37650.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Banten,37500.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Banten,37500.0
@@ -152738,6 +152826,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Banten,39000.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Banten,38500.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Banten,38500.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Banten,38600.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Banten,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Jawa Barat,40150.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Jawa Barat,40100.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Jawa Barat,39250.0
@@ -152977,6 +153067,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Jawa Barat,37900.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Jawa Barat,37950.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Jawa Barat,38050.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Jawa Barat,38950.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Jawa Barat,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,DKI Jakarta,45750.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,DKI Jakarta,46550.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,DKI Jakarta,45750.0
@@ -153216,6 +153308,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,DKI Jakarta,43450.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,DKI Jakarta,41850.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,DKI Jakarta,41000.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,DKI Jakarta,41000.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,DKI Jakarta,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Jawa Tengah,40000.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Jawa Tengah,40200.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Jawa Tengah,38650.0
@@ -153455,6 +153549,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Jawa Tengah,34850.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Jawa Tengah,34550.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Jawa Tengah,34800.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Jawa Tengah,35250.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Jawa Tengah,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,DI Yogyakarta,43500.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,DI Yogyakarta,43500.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,DI Yogyakarta,43500.0
@@ -153694,6 +153790,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,DI Yogyakarta,40000.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,DI Yogyakarta,40000.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,DI Yogyakarta,40000.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,DI Yogyakarta,40000.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,DI Yogyakarta,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Jawa Timur,40300.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Jawa Timur,39250.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Jawa Timur,38300.0
@@ -153933,6 +154031,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Jawa Timur,32350.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Jawa Timur,32350.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Jawa Timur,32350.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Jawa Timur,32550.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Jawa Timur,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Bali,46550.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Bali,45500.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Bali,39800.0
@@ -154172,6 +154272,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Bali,32200.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Bali,32200.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Bali,32200.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Bali,32200.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Bali,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Nusa Tenggara Barat,48650.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Nusa Tenggara Barat,48300.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Nusa Tenggara Barat,46150.0
@@ -154411,6 +154513,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Nusa Tenggara Barat,27150.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Nusa Tenggara Barat,27750.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Nusa Tenggara Barat,28400.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Nusa Tenggara Barat,28400.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Nusa Tenggara Barat,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Nusa Tenggara Timur,48350.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Nusa Tenggara Timur,48350.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Nusa Tenggara Timur,47900.0
@@ -154650,6 +154754,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Nusa Tenggara Timur,30000.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Nusa Tenggara Timur,30000.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Nusa Tenggara Timur,30000.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Nusa Tenggara Timur,30000.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Nusa Tenggara Timur,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Kalimantan Barat,57000.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Kalimantan Barat,55150.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Kalimantan Barat,50550.0
@@ -154889,6 +154995,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Kalimantan Barat,43250.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Kalimantan Barat,43650.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Kalimantan Barat,
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Kalimantan Barat,43000.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Kalimantan Barat,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Kalimantan Selatan,51100.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Kalimantan Selatan,49900.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Kalimantan Selatan,48250.0
@@ -155128,6 +155236,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Kalimantan Selatan,33750.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Kalimantan Selatan,33600.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Kalimantan Selatan,33600.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Kalimantan Selatan,33600.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Kalimantan Selatan,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Kalimantan Tengah,55250.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Kalimantan Tengah,54400.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Kalimantan Tengah,52900.0
@@ -155367,6 +155477,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Kalimantan Tengah,40150.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Kalimantan Tengah,40150.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Kalimantan Tengah,38050.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Kalimantan Tengah,38900.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Kalimantan Tengah,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Kalimantan Timur,52650.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Kalimantan Timur,51850.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Kalimantan Timur,51250.0
@@ -155606,6 +155718,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Kalimantan Timur,39100.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Kalimantan Timur,37750.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Kalimantan Timur,37750.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Kalimantan Timur,40000.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Kalimantan Timur,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Kalimantan Utara,56650.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Kalimantan Utara,54150.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Kalimantan Utara,52500.0
@@ -155845,6 +155959,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Kalimantan Utara,44250.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Kalimantan Utara,44000.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Kalimantan Utara,44000.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Kalimantan Utara,44650.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Kalimantan Utara,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Gorontalo,62500.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Gorontalo,66250.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Gorontalo,59400.0
@@ -156084,6 +156200,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Gorontalo,43000.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Gorontalo,42500.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Gorontalo,44250.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Gorontalo,44250.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Gorontalo,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Sulawesi Selatan,47050.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Sulawesi Selatan,46900.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Sulawesi Selatan,45650.0
@@ -156323,6 +156441,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Sulawesi Selatan,34250.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Sulawesi Selatan,34750.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Sulawesi Selatan,34750.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Sulawesi Selatan,34750.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Sulawesi Selatan,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Sulawesi Tenggara,58000.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Sulawesi Tenggara,58000.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Sulawesi Tenggara,56750.0
@@ -156562,6 +156682,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Sulawesi Tenggara,39400.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Sulawesi Tenggara,39400.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Sulawesi Tenggara,39400.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Sulawesi Tenggara,39400.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Sulawesi Tenggara,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Sulawesi Tengah,58150.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Sulawesi Tengah,58150.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Sulawesi Tengah,55400.0
@@ -156801,6 +156923,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Sulawesi Tengah,40400.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Sulawesi Tengah,40400.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Sulawesi Tengah,40400.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Sulawesi Tengah,40400.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Sulawesi Tengah,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Sulawesi Utara,61900.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Sulawesi Utara,61900.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Sulawesi Utara,62900.0
@@ -157040,6 +157164,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Sulawesi Utara,40000.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Sulawesi Utara,40000.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Sulawesi Utara,40000.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Sulawesi Utara,40000.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Sulawesi Utara,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Sulawesi Barat,50000.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Sulawesi Barat,50000.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Sulawesi Barat,48350.0
@@ -157279,6 +157405,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Sulawesi Barat,37500.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Sulawesi Barat,37500.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Sulawesi Barat,37500.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Sulawesi Barat,37500.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Sulawesi Barat,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Maluku,61250.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Maluku,61250.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Maluku,60650.0
@@ -157518,6 +157646,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Maluku,40650.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Maluku,40650.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Maluku,40650.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Maluku,40650.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Maluku,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Maluku Utara,68750.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Maluku Utara,68750.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Maluku Utara,68750.0
@@ -157757,6 +157887,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Maluku Utara,57500.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Maluku Utara,57500.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Maluku Utara,57500.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Maluku Utara,57500.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Maluku Utara,
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Papua,75900.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Papua,74500.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Papua,73250.0
@@ -157996,6 +158128,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Papua,61650.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Papua,61150.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Papua,61150.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Papua,61150.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Papua,60000.0
 2026-01-01,com_11,Bawang Merah Ukuran Sedang,Papua Barat,67500.0
 2026-01-02,com_11,Bawang Merah Ukuran Sedang,Papua Barat,67500.0
 2026-01-05,com_11,Bawang Merah Ukuran Sedang,Papua Barat,67500.0
@@ -158235,6 +158369,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_11,Bawang Merah Ukuran Sedang,Papua Barat,52500.0
 2026-11-30,com_11,Bawang Merah Ukuran Sedang,Papua Barat,52500.0
 2026-12-01,com_11,Bawang Merah Ukuran Sedang,Papua Barat,52500.0
+2026-12-02,com_11,Bawang Merah Ukuran Sedang,Papua Barat,52500.0
+2026-12-03,com_11,Bawang Merah Ukuran Sedang,Papua Barat,
 2018-01-01,com_14,Cabai Merah Keriting,Aceh,
 2018-01-02,com_14,Cabai Merah Keriting,Aceh,41100.0
 2018-01-03,com_14,Cabai Merah Keriting,Aceh,41650.0
@@ -229466,6 +229602,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Aceh,72150.0
 2026-11-30,com_14,Cabai Merah Keriting,Aceh,69000.0
 2026-12-01,com_14,Cabai Merah Keriting,Aceh,69600.0
+2026-12-02,com_14,Cabai Merah Keriting,Aceh,69400.0
+2026-12-03,com_14,Cabai Merah Keriting,Aceh,
 2026-01-01,com_14,Cabai Merah Keriting,Sumatera Utara,38400.0
 2026-01-02,com_14,Cabai Merah Keriting,Sumatera Utara,46150.0
 2026-01-05,com_14,Cabai Merah Keriting,Sumatera Utara,42050.0
@@ -229705,6 +229843,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Sumatera Utara,69850.0
 2026-11-30,com_14,Cabai Merah Keriting,Sumatera Utara,69550.0
 2026-12-01,com_14,Cabai Merah Keriting,Sumatera Utara,68450.0
+2026-12-02,com_14,Cabai Merah Keriting,Sumatera Utara,68850.0
+2026-12-03,com_14,Cabai Merah Keriting,Sumatera Utara,
 2026-01-01,com_14,Cabai Merah Keriting,Sumatera Barat,51000.0
 2026-01-02,com_14,Cabai Merah Keriting,Sumatera Barat,49250.0
 2026-01-05,com_14,Cabai Merah Keriting,Sumatera Barat,55250.0
@@ -229944,6 +230084,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Sumatera Barat,79900.0
 2026-11-30,com_14,Cabai Merah Keriting,Sumatera Barat,78650.0
 2026-12-01,com_14,Cabai Merah Keriting,Sumatera Barat,81250.0
+2026-12-02,com_14,Cabai Merah Keriting,Sumatera Barat,82750.0
+2026-12-03,com_14,Cabai Merah Keriting,Sumatera Barat,
 2026-01-01,com_14,Cabai Merah Keriting,Riau,63750.0
 2026-01-02,com_14,Cabai Merah Keriting,Riau,67300.0
 2026-01-05,com_14,Cabai Merah Keriting,Riau,68900.0
@@ -230183,6 +230325,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Riau,92900.0
 2026-11-30,com_14,Cabai Merah Keriting,Riau,93100.0
 2026-12-01,com_14,Cabai Merah Keriting,Riau,93100.0
+2026-12-02,com_14,Cabai Merah Keriting,Riau,98100.0
+2026-12-03,com_14,Cabai Merah Keriting,Riau,
 2026-01-01,com_14,Cabai Merah Keriting,Kepulauan Riau,72100.0
 2026-01-02,com_14,Cabai Merah Keriting,Kepulauan Riau,71150.0
 2026-01-05,com_14,Cabai Merah Keriting,Kepulauan Riau,68500.0
@@ -230422,6 +230566,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Kepulauan Riau,
 2026-11-30,com_14,Cabai Merah Keriting,Kepulauan Riau,
 2026-12-01,com_14,Cabai Merah Keriting,Kepulauan Riau,91950.0
+2026-12-02,com_14,Cabai Merah Keriting,Kepulauan Riau,
+2026-12-03,com_14,Cabai Merah Keriting,Kepulauan Riau,
 2026-01-01,com_14,Cabai Merah Keriting,Jambi,40900.0
 2026-01-02,com_14,Cabai Merah Keriting,Jambi,40650.0
 2026-01-05,com_14,Cabai Merah Keriting,Jambi,36900.0
@@ -230661,6 +230807,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Jambi,58650.0
 2026-11-30,com_14,Cabai Merah Keriting,Jambi,61400.0
 2026-12-01,com_14,Cabai Merah Keriting,Jambi,76250.0
+2026-12-02,com_14,Cabai Merah Keriting,Jambi,73400.0
+2026-12-03,com_14,Cabai Merah Keriting,Jambi,
 2026-01-01,com_14,Cabai Merah Keriting,Bengkulu,49900.0
 2026-01-02,com_14,Cabai Merah Keriting,Bengkulu,51150.0
 2026-01-05,com_14,Cabai Merah Keriting,Bengkulu,46500.0
@@ -230900,6 +231048,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Bengkulu,76250.0
 2026-11-30,com_14,Cabai Merah Keriting,Bengkulu,78750.0
 2026-12-01,com_14,Cabai Merah Keriting,Bengkulu,80000.0
+2026-12-02,com_14,Cabai Merah Keriting,Bengkulu,78750.0
+2026-12-03,com_14,Cabai Merah Keriting,Bengkulu,
 2026-01-01,com_14,Cabai Merah Keriting,Sumatera Selatan,56250.0
 2026-01-02,com_14,Cabai Merah Keriting,Sumatera Selatan,57750.0
 2026-01-05,com_14,Cabai Merah Keriting,Sumatera Selatan,49750.0
@@ -231139,6 +231289,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Sumatera Selatan,75250.0
 2026-11-30,com_14,Cabai Merah Keriting,Sumatera Selatan,80650.0
 2026-12-01,com_14,Cabai Merah Keriting,Sumatera Selatan,82150.0
+2026-12-02,com_14,Cabai Merah Keriting,Sumatera Selatan,76650.0
+2026-12-03,com_14,Cabai Merah Keriting,Sumatera Selatan,
 2026-01-01,com_14,Cabai Merah Keriting,Kepulauan Bangka Belitung,63900.0
 2026-01-02,com_14,Cabai Merah Keriting,Kepulauan Bangka Belitung,66250.0
 2026-01-05,com_14,Cabai Merah Keriting,Kepulauan Bangka Belitung,68650.0
@@ -231378,6 +231530,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Kepulauan Bangka Belitung,80650.0
 2026-11-30,com_14,Cabai Merah Keriting,Kepulauan Bangka Belitung,
 2026-12-01,com_14,Cabai Merah Keriting,Kepulauan Bangka Belitung,83150.0
+2026-12-02,com_14,Cabai Merah Keriting,Kepulauan Bangka Belitung,88500.0
+2026-12-03,com_14,Cabai Merah Keriting,Kepulauan Bangka Belitung,
 2026-01-01,com_14,Cabai Merah Keriting,Lampung,43750.0
 2026-01-02,com_14,Cabai Merah Keriting,Lampung,46650.0
 2026-01-05,com_14,Cabai Merah Keriting,Lampung,41250.0
@@ -231617,6 +231771,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Lampung,63500.0
 2026-11-30,com_14,Cabai Merah Keriting,Lampung,65750.0
 2026-12-01,com_14,Cabai Merah Keriting,Lampung,68250.0
+2026-12-02,com_14,Cabai Merah Keriting,Lampung,71650.0
+2026-12-03,com_14,Cabai Merah Keriting,Lampung,
 2026-01-01,com_14,Cabai Merah Keriting,Banten,39650.0
 2026-01-02,com_14,Cabai Merah Keriting,Banten,40850.0
 2026-01-05,com_14,Cabai Merah Keriting,Banten,39850.0
@@ -231856,6 +232012,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Banten,63250.0
 2026-11-30,com_14,Cabai Merah Keriting,Banten,63250.0
 2026-12-01,com_14,Cabai Merah Keriting,Banten,64500.0
+2026-12-02,com_14,Cabai Merah Keriting,Banten,64500.0
+2026-12-03,com_14,Cabai Merah Keriting,Banten,
 2026-01-01,com_14,Cabai Merah Keriting,Jawa Barat,44800.0
 2026-01-02,com_14,Cabai Merah Keriting,Jawa Barat,44400.0
 2026-01-05,com_14,Cabai Merah Keriting,Jawa Barat,41650.0
@@ -232095,6 +232253,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Jawa Barat,68050.0
 2026-11-30,com_14,Cabai Merah Keriting,Jawa Barat,68200.0
 2026-12-01,com_14,Cabai Merah Keriting,Jawa Barat,68050.0
+2026-12-02,com_14,Cabai Merah Keriting,Jawa Barat,70300.0
+2026-12-03,com_14,Cabai Merah Keriting,Jawa Barat,
 2026-01-01,com_14,Cabai Merah Keriting,DKI Jakarta,47700.0
 2026-01-02,com_14,Cabai Merah Keriting,DKI Jakarta,48600.0
 2026-01-05,com_14,Cabai Merah Keriting,DKI Jakarta,46100.0
@@ -232334,6 +232494,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,DKI Jakarta,65950.0
 2026-11-30,com_14,Cabai Merah Keriting,DKI Jakarta,68450.0
 2026-12-01,com_14,Cabai Merah Keriting,DKI Jakarta,68450.0
+2026-12-02,com_14,Cabai Merah Keriting,DKI Jakarta,67600.0
+2026-12-03,com_14,Cabai Merah Keriting,DKI Jakarta,
 2026-01-01,com_14,Cabai Merah Keriting,Jawa Tengah,38400.0
 2026-01-02,com_14,Cabai Merah Keriting,Jawa Tengah,38250.0
 2026-01-05,com_14,Cabai Merah Keriting,Jawa Tengah,35800.0
@@ -232573,6 +232735,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Jawa Tengah,55100.0
 2026-11-30,com_14,Cabai Merah Keriting,Jawa Tengah,53050.0
 2026-12-01,com_14,Cabai Merah Keriting,Jawa Tengah,55150.0
+2026-12-02,com_14,Cabai Merah Keriting,Jawa Tengah,56650.0
+2026-12-03,com_14,Cabai Merah Keriting,Jawa Tengah,54150.0
 2026-01-01,com_14,Cabai Merah Keriting,DI Yogyakarta,45000.0
 2026-01-02,com_14,Cabai Merah Keriting,DI Yogyakarta,42500.0
 2026-01-05,com_14,Cabai Merah Keriting,DI Yogyakarta,39250.0
@@ -232812,6 +232976,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,DI Yogyakarta,51750.0
 2026-11-30,com_14,Cabai Merah Keriting,DI Yogyakarta,53000.0
 2026-12-01,com_14,Cabai Merah Keriting,DI Yogyakarta,53000.0
+2026-12-02,com_14,Cabai Merah Keriting,DI Yogyakarta,57500.0
+2026-12-03,com_14,Cabai Merah Keriting,DI Yogyakarta,
 2026-01-01,com_14,Cabai Merah Keriting,Jawa Timur,36900.0
 2026-01-02,com_14,Cabai Merah Keriting,Jawa Timur,37000.0
 2026-01-05,com_14,Cabai Merah Keriting,Jawa Timur,35150.0
@@ -233051,6 +233217,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Jawa Timur,50150.0
 2026-11-30,com_14,Cabai Merah Keriting,Jawa Timur,51200.0
 2026-12-01,com_14,Cabai Merah Keriting,Jawa Timur,51900.0
+2026-12-02,com_14,Cabai Merah Keriting,Jawa Timur,52050.0
+2026-12-03,com_14,Cabai Merah Keriting,Jawa Timur,
 2026-01-01,com_14,Cabai Merah Keriting,Bali,39550.0
 2026-01-02,com_14,Cabai Merah Keriting,Bali,39750.0
 2026-01-05,com_14,Cabai Merah Keriting,Bali,36050.0
@@ -233290,6 +233458,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Bali,49200.0
 2026-11-30,com_14,Cabai Merah Keriting,Bali,50200.0
 2026-12-01,com_14,Cabai Merah Keriting,Bali,49750.0
+2026-12-02,com_14,Cabai Merah Keriting,Bali,49900.0
+2026-12-03,com_14,Cabai Merah Keriting,Bali,
 2026-01-01,com_14,Cabai Merah Keriting,Nusa Tenggara Barat,37200.0
 2026-01-02,com_14,Cabai Merah Keriting,Nusa Tenggara Barat,36900.0
 2026-01-05,com_14,Cabai Merah Keriting,Nusa Tenggara Barat,36250.0
@@ -233529,6 +233699,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Nusa Tenggara Barat,50650.0
 2026-11-30,com_14,Cabai Merah Keriting,Nusa Tenggara Barat,51550.0
 2026-12-01,com_14,Cabai Merah Keriting,Nusa Tenggara Barat,52800.0
+2026-12-02,com_14,Cabai Merah Keriting,Nusa Tenggara Barat,53450.0
+2026-12-03,com_14,Cabai Merah Keriting,Nusa Tenggara Barat,
 2026-01-01,com_14,Cabai Merah Keriting,Nusa Tenggara Timur,57100.0
 2026-01-02,com_14,Cabai Merah Keriting,Nusa Tenggara Timur,55850.0
 2026-01-05,com_14,Cabai Merah Keriting,Nusa Tenggara Timur,55000.0
@@ -233768,6 +233940,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Nusa Tenggara Timur,57500.0
 2026-11-30,com_14,Cabai Merah Keriting,Nusa Tenggara Timur,55850.0
 2026-12-01,com_14,Cabai Merah Keriting,Nusa Tenggara Timur,55850.0
+2026-12-02,com_14,Cabai Merah Keriting,Nusa Tenggara Timur,55850.0
+2026-12-03,com_14,Cabai Merah Keriting,Nusa Tenggara Timur,
 2026-01-01,com_14,Cabai Merah Keriting,Kalimantan Barat,84150.0
 2026-01-02,com_14,Cabai Merah Keriting,Kalimantan Barat,84450.0
 2026-01-05,com_14,Cabai Merah Keriting,Kalimantan Barat,102900.0
@@ -234007,6 +234181,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Kalimantan Barat,94400.0
 2026-11-30,com_14,Cabai Merah Keriting,Kalimantan Barat,86600.0
 2026-12-01,com_14,Cabai Merah Keriting,Kalimantan Barat,
+2026-12-02,com_14,Cabai Merah Keriting,Kalimantan Barat,82500.0
+2026-12-03,com_14,Cabai Merah Keriting,Kalimantan Barat,
 2026-01-01,com_14,Cabai Merah Keriting,Kalimantan Selatan,45400.0
 2026-01-02,com_14,Cabai Merah Keriting,Kalimantan Selatan,42900.0
 2026-01-05,com_14,Cabai Merah Keriting,Kalimantan Selatan,40850.0
@@ -234246,6 +234422,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Kalimantan Selatan,87500.0
 2026-11-30,com_14,Cabai Merah Keriting,Kalimantan Selatan,88350.0
 2026-12-01,com_14,Cabai Merah Keriting,Kalimantan Selatan,88350.0
+2026-12-02,com_14,Cabai Merah Keriting,Kalimantan Selatan,86250.0
+2026-12-03,com_14,Cabai Merah Keriting,Kalimantan Selatan,
 2026-01-01,com_14,Cabai Merah Keriting,Kalimantan Tengah,88750.0
 2026-01-02,com_14,Cabai Merah Keriting,Kalimantan Tengah,88750.0
 2026-01-05,com_14,Cabai Merah Keriting,Kalimantan Tengah,72500.0
@@ -234485,6 +234663,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Kalimantan Tengah,95000.0
 2026-11-30,com_14,Cabai Merah Keriting,Kalimantan Tengah,93750.0
 2026-12-01,com_14,Cabai Merah Keriting,Kalimantan Tengah,92500.0
+2026-12-02,com_14,Cabai Merah Keriting,Kalimantan Tengah,93150.0
+2026-12-03,com_14,Cabai Merah Keriting,Kalimantan Tengah,
 2026-01-01,com_14,Cabai Merah Keriting,Kalimantan Timur,43750.0
 2026-01-02,com_14,Cabai Merah Keriting,Kalimantan Timur,42500.0
 2026-01-05,com_14,Cabai Merah Keriting,Kalimantan Timur,42500.0
@@ -234724,6 +234904,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Kalimantan Timur,86650.0
 2026-11-30,com_14,Cabai Merah Keriting,Kalimantan Timur,78750.0
 2026-12-01,com_14,Cabai Merah Keriting,Kalimantan Timur,79150.0
+2026-12-02,com_14,Cabai Merah Keriting,Kalimantan Timur,68750.0
+2026-12-03,com_14,Cabai Merah Keriting,Kalimantan Timur,
 2026-01-01,com_14,Cabai Merah Keriting,Kalimantan Utara,60000.0
 2026-01-02,com_14,Cabai Merah Keriting,Kalimantan Utara,62500.0
 2026-01-05,com_14,Cabai Merah Keriting,Kalimantan Utara,63750.0
@@ -234963,6 +235145,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Kalimantan Utara,92100.0
 2026-11-30,com_14,Cabai Merah Keriting,Kalimantan Utara,89600.0
 2026-12-01,com_14,Cabai Merah Keriting,Kalimantan Utara,89600.0
+2026-12-02,com_14,Cabai Merah Keriting,Kalimantan Utara,87900.0
+2026-12-03,com_14,Cabai Merah Keriting,Kalimantan Utara,
 2026-01-01,com_14,Cabai Merah Keriting,Gorontalo,29400.0
 2026-01-02,com_14,Cabai Merah Keriting,Gorontalo,36900.0
 2026-01-05,com_14,Cabai Merah Keriting,Gorontalo,35650.0
@@ -235202,6 +235386,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Gorontalo,100000.0
 2026-11-30,com_14,Cabai Merah Keriting,Gorontalo,100000.0
 2026-12-01,com_14,Cabai Merah Keriting,Gorontalo,100000.0
+2026-12-02,com_14,Cabai Merah Keriting,Gorontalo,93750.0
+2026-12-03,com_14,Cabai Merah Keriting,Gorontalo,
 2026-01-01,com_14,Cabai Merah Keriting,Sulawesi Selatan,24550.0
 2026-01-02,com_14,Cabai Merah Keriting,Sulawesi Selatan,24050.0
 2026-01-05,com_14,Cabai Merah Keriting,Sulawesi Selatan,23900.0
@@ -235441,6 +235627,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Sulawesi Selatan,67250.0
 2026-11-30,com_14,Cabai Merah Keriting,Sulawesi Selatan,62000.0
 2026-12-01,com_14,Cabai Merah Keriting,Sulawesi Selatan,62000.0
+2026-12-02,com_14,Cabai Merah Keriting,Sulawesi Selatan,59750.0
+2026-12-03,com_14,Cabai Merah Keriting,Sulawesi Selatan,
 2026-01-01,com_14,Cabai Merah Keriting,Sulawesi Tenggara,40500.0
 2026-01-02,com_14,Cabai Merah Keriting,Sulawesi Tenggara,39900.0
 2026-01-05,com_14,Cabai Merah Keriting,Sulawesi Tenggara,34250.0
@@ -235680,6 +235868,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Sulawesi Tenggara,74400.0
 2026-11-30,com_14,Cabai Merah Keriting,Sulawesi Tenggara,74400.0
 2026-12-01,com_14,Cabai Merah Keriting,Sulawesi Tenggara,71900.0
+2026-12-02,com_14,Cabai Merah Keriting,Sulawesi Tenggara,72500.0
+2026-12-03,com_14,Cabai Merah Keriting,Sulawesi Tenggara,
 2026-01-01,com_14,Cabai Merah Keriting,Sulawesi Tengah,22500.0
 2026-01-02,com_14,Cabai Merah Keriting,Sulawesi Tengah,22150.0
 2026-01-05,com_14,Cabai Merah Keriting,Sulawesi Tengah,26900.0
@@ -235919,6 +236109,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Sulawesi Tengah,71900.0
 2026-11-30,com_14,Cabai Merah Keriting,Sulawesi Tengah,67500.0
 2026-12-01,com_14,Cabai Merah Keriting,Sulawesi Tengah,65000.0
+2026-12-02,com_14,Cabai Merah Keriting,Sulawesi Tengah,63750.0
+2026-12-03,com_14,Cabai Merah Keriting,Sulawesi Tengah,
 2026-01-01,com_14,Cabai Merah Keriting,Sulawesi Utara,23400.0
 2026-01-02,com_14,Cabai Merah Keriting,Sulawesi Utara,20650.0
 2026-01-05,com_14,Cabai Merah Keriting,Sulawesi Utara,20650.0
@@ -236158,6 +236350,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Sulawesi Utara,104400.0
 2026-11-30,com_14,Cabai Merah Keriting,Sulawesi Utara,101250.0
 2026-12-01,com_14,Cabai Merah Keriting,Sulawesi Utara,100000.0
+2026-12-02,com_14,Cabai Merah Keriting,Sulawesi Utara,98750.0
+2026-12-03,com_14,Cabai Merah Keriting,Sulawesi Utara,
 2026-01-01,com_14,Cabai Merah Keriting,Sulawesi Barat,28150.0
 2026-01-02,com_14,Cabai Merah Keriting,Sulawesi Barat,28150.0
 2026-01-05,com_14,Cabai Merah Keriting,Sulawesi Barat,29600.0
@@ -236397,6 +236591,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Sulawesi Barat,73750.0
 2026-11-30,com_14,Cabai Merah Keriting,Sulawesi Barat,69150.0
 2026-12-01,com_14,Cabai Merah Keriting,Sulawesi Barat,69150.0
+2026-12-02,com_14,Cabai Merah Keriting,Sulawesi Barat,67500.0
+2026-12-03,com_14,Cabai Merah Keriting,Sulawesi Barat,
 2026-01-01,com_14,Cabai Merah Keriting,Maluku,77500.0
 2026-01-02,com_14,Cabai Merah Keriting,Maluku,76250.0
 2026-01-05,com_14,Cabai Merah Keriting,Maluku,74400.0
@@ -236636,6 +236832,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Maluku,110000.0
 2026-11-30,com_14,Cabai Merah Keriting,Maluku,113750.0
 2026-12-01,com_14,Cabai Merah Keriting,Maluku,115000.0
+2026-12-02,com_14,Cabai Merah Keriting,Maluku,113750.0
+2026-12-03,com_14,Cabai Merah Keriting,Maluku,
 2026-01-01,com_14,Cabai Merah Keriting,Maluku Utara,70000.0
 2026-01-02,com_14,Cabai Merah Keriting,Maluku Utara,70000.0
 2026-01-05,com_14,Cabai Merah Keriting,Maluku Utara,70000.0
@@ -236875,6 +237073,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Maluku Utara,170000.0
 2026-11-30,com_14,Cabai Merah Keriting,Maluku Utara,170000.0
 2026-12-01,com_14,Cabai Merah Keriting,Maluku Utara,165000.0
+2026-12-02,com_14,Cabai Merah Keriting,Maluku Utara,165000.0
+2026-12-03,com_14,Cabai Merah Keriting,Maluku Utara,
 2026-01-01,com_14,Cabai Merah Keriting,Papua,92500.0
 2026-01-02,com_14,Cabai Merah Keriting,Papua,78000.0
 2026-01-05,com_14,Cabai Merah Keriting,Papua,73650.0
@@ -237114,6 +237314,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Papua,124000.0
 2026-11-30,com_14,Cabai Merah Keriting,Papua,113400.0
 2026-12-01,com_14,Cabai Merah Keriting,Papua,113400.0
+2026-12-02,com_14,Cabai Merah Keriting,Papua,111400.0
+2026-12-03,com_14,Cabai Merah Keriting,Papua,109150.0
 2026-01-01,com_14,Cabai Merah Keriting,Papua Barat,77500.0
 2026-01-02,com_14,Cabai Merah Keriting,Papua Barat,75000.0
 2026-01-05,com_14,Cabai Merah Keriting,Papua Barat,73750.0
@@ -237353,6 +237555,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_14,Cabai Merah Keriting,Papua Barat,72500.0
 2026-11-30,com_14,Cabai Merah Keriting,Papua Barat,72500.0
 2026-12-01,com_14,Cabai Merah Keriting,Papua Barat,77500.0
+2026-12-02,com_14,Cabai Merah Keriting,Papua Barat,77500.0
+2026-12-03,com_14,Cabai Merah Keriting,Papua Barat,
 2018-01-01,com_16,Cabai Rawit Merah,Aceh,
 2018-01-02,com_16,Cabai Rawit Merah,Aceh,52000.0
 2018-01-03,com_16,Cabai Rawit Merah,Aceh,51750.0
@@ -303625,7 +303829,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,Sumatera Utara,48000.0
 2026-11-30,com_16,Cabai Rawit Merah,Sumatera Utara,48000.0
 2026-12-01,com_16,Cabai Rawit Merah,Sumatera Utara,48900.0
-2026-12-02,com_16,Cabai Rawit Merah,Sumatera Utara,
+2026-12-02,com_16,Cabai Rawit Merah,Sumatera Utara,48900.0
+2026-12-03,com_16,Cabai Rawit Merah,Sumatera Utara,
 2026-01-01,com_16,Cabai Rawit Merah,Riau,59150.0
 2026-01-02,com_16,Cabai Rawit Merah,Riau,67100.0
 2026-01-05,com_16,Cabai Rawit Merah,Riau,66650.0
@@ -303865,7 +304070,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,Riau,67050.0
 2026-11-30,com_16,Cabai Rawit Merah,Riau,66000.0
 2026-12-01,com_16,Cabai Rawit Merah,Riau,66000.0
-2026-12-02,com_16,Cabai Rawit Merah,Riau,
+2026-12-02,com_16,Cabai Rawit Merah,Riau,65400.0
+2026-12-03,com_16,Cabai Rawit Merah,Riau,
 2026-01-01,com_16,Cabai Rawit Merah,Kepulauan Riau,
 2026-01-02,com_16,Cabai Rawit Merah,Kepulauan Riau,
 2026-01-05,com_16,Cabai Rawit Merah,Kepulauan Riau,
@@ -304106,6 +304312,7 @@ date,commodity_id,commodity,region,price
 2026-11-30,com_16,Cabai Rawit Merah,Kepulauan Riau,
 2026-12-01,com_16,Cabai Rawit Merah,Kepulauan Riau,73350.0
 2026-12-02,com_16,Cabai Rawit Merah,Kepulauan Riau,
+2026-12-03,com_16,Cabai Rawit Merah,Kepulauan Riau,
 2026-01-01,com_16,Cabai Rawit Merah,Jambi,69500.0
 2026-01-02,com_16,Cabai Rawit Merah,Jambi,77250.0
 2026-01-05,com_16,Cabai Rawit Merah,Jambi,74750.0
@@ -304345,7 +304552,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,Jambi,64400.0
 2026-11-30,com_16,Cabai Rawit Merah,Jambi,61500.0
 2026-12-01,com_16,Cabai Rawit Merah,Jambi,63150.0
-2026-12-02,com_16,Cabai Rawit Merah,Jambi,
+2026-12-02,com_16,Cabai Rawit Merah,Jambi,67000.0
+2026-12-03,com_16,Cabai Rawit Merah,Jambi,
 2026-01-01,com_16,Cabai Rawit Merah,Bengkulu,50800.0
 2026-01-02,com_16,Cabai Rawit Merah,Bengkulu,48300.0
 2026-01-05,com_16,Cabai Rawit Merah,Bengkulu,47850.0
@@ -304585,7 +304793,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,Bengkulu,71250.0
 2026-11-30,com_16,Cabai Rawit Merah,Bengkulu,73750.0
 2026-12-01,com_16,Cabai Rawit Merah,Bengkulu,72500.0
-2026-12-02,com_16,Cabai Rawit Merah,Bengkulu,
+2026-12-02,com_16,Cabai Rawit Merah,Bengkulu,73750.0
+2026-12-03,com_16,Cabai Rawit Merah,Bengkulu,
 2026-01-01,com_16,Cabai Rawit Merah,Sumatera Selatan,74250.0
 2026-01-02,com_16,Cabai Rawit Merah,Sumatera Selatan,75650.0
 2026-01-05,com_16,Cabai Rawit Merah,Sumatera Selatan,65250.0
@@ -304825,7 +305034,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,Sumatera Selatan,68400.0
 2026-11-30,com_16,Cabai Rawit Merah,Sumatera Selatan,72650.0
 2026-12-01,com_16,Cabai Rawit Merah,Sumatera Selatan,75150.0
-2026-12-02,com_16,Cabai Rawit Merah,Sumatera Selatan,
+2026-12-02,com_16,Cabai Rawit Merah,Sumatera Selatan,75150.0
+2026-12-03,com_16,Cabai Rawit Merah,Sumatera Selatan,
 2026-01-01,com_16,Cabai Rawit Merah,Kepulauan Bangka Belitung,88150.0
 2026-01-02,com_16,Cabai Rawit Merah,Kepulauan Bangka Belitung,81900.0
 2026-01-05,com_16,Cabai Rawit Merah,Kepulauan Bangka Belitung,82500.0
@@ -305065,7 +305275,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,Kepulauan Bangka Belitung,86900.0
 2026-11-30,com_16,Cabai Rawit Merah,Kepulauan Bangka Belitung,
 2026-12-01,com_16,Cabai Rawit Merah,Kepulauan Bangka Belitung,88150.0
-2026-12-02,com_16,Cabai Rawit Merah,Kepulauan Bangka Belitung,
+2026-12-02,com_16,Cabai Rawit Merah,Kepulauan Bangka Belitung,89750.0
+2026-12-03,com_16,Cabai Rawit Merah,Kepulauan Bangka Belitung,
 2026-01-01,com_16,Cabai Rawit Merah,Lampung,61900.0
 2026-01-02,com_16,Cabai Rawit Merah,Lampung,66250.0
 2026-01-05,com_16,Cabai Rawit Merah,Lampung,58750.0
@@ -305305,7 +305516,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,Lampung,63750.0
 2026-11-30,com_16,Cabai Rawit Merah,Lampung,66250.0
 2026-12-01,com_16,Cabai Rawit Merah,Lampung,65000.0
-2026-12-02,com_16,Cabai Rawit Merah,Lampung,
+2026-12-02,com_16,Cabai Rawit Merah,Lampung,66250.0
+2026-12-03,com_16,Cabai Rawit Merah,Lampung,
 2026-01-01,com_16,Cabai Rawit Merah,Banten,65650.0
 2026-01-02,com_16,Cabai Rawit Merah,Banten,71600.0
 2026-01-05,com_16,Cabai Rawit Merah,Banten,62600.0
@@ -305545,7 +305757,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,Banten,72150.0
 2026-11-30,com_16,Cabai Rawit Merah,Banten,74000.0
 2026-12-01,com_16,Cabai Rawit Merah,Banten,72400.0
-2026-12-02,com_16,Cabai Rawit Merah,Banten,
+2026-12-02,com_16,Cabai Rawit Merah,Banten,72400.0
+2026-12-03,com_16,Cabai Rawit Merah,Banten,
 2026-01-01,com_16,Cabai Rawit Merah,Jawa Barat,73200.0
 2026-01-02,com_16,Cabai Rawit Merah,Jawa Barat,71250.0
 2026-01-05,com_16,Cabai Rawit Merah,Jawa Barat,64450.0
@@ -305785,7 +305998,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,Jawa Barat,73350.0
 2026-11-30,com_16,Cabai Rawit Merah,Jawa Barat,73750.0
 2026-12-01,com_16,Cabai Rawit Merah,Jawa Barat,73100.0
-2026-12-02,com_16,Cabai Rawit Merah,Jawa Barat,
+2026-12-02,com_16,Cabai Rawit Merah,Jawa Barat,71850.0
+2026-12-03,com_16,Cabai Rawit Merah,Jawa Barat,
 2026-01-01,com_16,Cabai Rawit Merah,DKI Jakarta,62900.0
 2026-01-02,com_16,Cabai Rawit Merah,DKI Jakarta,69600.0
 2026-01-05,com_16,Cabai Rawit Merah,DKI Jakarta,62900.0
@@ -306025,7 +306239,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,DKI Jakarta,72400.0
 2026-11-30,com_16,Cabai Rawit Merah,DKI Jakarta,73250.0
 2026-12-01,com_16,Cabai Rawit Merah,DKI Jakarta,74050.0
-2026-12-02,com_16,Cabai Rawit Merah,DKI Jakarta,
+2026-12-02,com_16,Cabai Rawit Merah,DKI Jakarta,74900.0
+2026-12-03,com_16,Cabai Rawit Merah,DKI Jakarta,
 2026-01-01,com_16,Cabai Rawit Merah,Jawa Tengah,47850.0
 2026-01-02,com_16,Cabai Rawit Merah,Jawa Tengah,48750.0
 2026-01-05,com_16,Cabai Rawit Merah,Jawa Tengah,44900.0
@@ -306265,7 +306480,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,Jawa Tengah,61850.0
 2026-11-30,com_16,Cabai Rawit Merah,Jawa Tengah,60550.0
 2026-12-01,com_16,Cabai Rawit Merah,Jawa Tengah,63150.0
-2026-12-02,com_16,Cabai Rawit Merah,Jawa Tengah,
+2026-12-02,com_16,Cabai Rawit Merah,Jawa Tengah,66150.0
+2026-12-03,com_16,Cabai Rawit Merah,Jawa Tengah,63400.0
 2026-01-01,com_16,Cabai Rawit Merah,DI Yogyakarta,54250.0
 2026-01-02,com_16,Cabai Rawit Merah,DI Yogyakarta,56250.0
 2026-01-05,com_16,Cabai Rawit Merah,DI Yogyakarta,50000.0
@@ -306505,7 +306721,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,DI Yogyakarta,64500.0
 2026-11-30,com_16,Cabai Rawit Merah,DI Yogyakarta,64500.0
 2026-12-01,com_16,Cabai Rawit Merah,DI Yogyakarta,64500.0
-2026-12-02,com_16,Cabai Rawit Merah,DI Yogyakarta,
+2026-12-02,com_16,Cabai Rawit Merah,DI Yogyakarta,66250.0
+2026-12-03,com_16,Cabai Rawit Merah,DI Yogyakarta,
 2026-01-01,com_16,Cabai Rawit Merah,Jawa Timur,48750.0
 2026-01-02,com_16,Cabai Rawit Merah,Jawa Timur,47050.0
 2026-01-05,com_16,Cabai Rawit Merah,Jawa Timur,43000.0
@@ -306745,7 +306962,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,Jawa Timur,55650.0
 2026-11-30,com_16,Cabai Rawit Merah,Jawa Timur,57250.0
 2026-12-01,com_16,Cabai Rawit Merah,Jawa Timur,58250.0
-2026-12-02,com_16,Cabai Rawit Merah,Jawa Timur,
+2026-12-02,com_16,Cabai Rawit Merah,Jawa Timur,61950.0
+2026-12-03,com_16,Cabai Rawit Merah,Jawa Timur,65000.0
 2026-01-01,com_16,Cabai Rawit Merah,Bali,58250.0
 2026-01-02,com_16,Cabai Rawit Merah,Bali,57750.0
 2026-01-05,com_16,Cabai Rawit Merah,Bali,46550.0
@@ -306985,7 +307203,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,Bali,60450.0
 2026-11-30,com_16,Cabai Rawit Merah,Bali,59950.0
 2026-12-01,com_16,Cabai Rawit Merah,Bali,58400.0
-2026-12-02,com_16,Cabai Rawit Merah,Bali,
+2026-12-02,com_16,Cabai Rawit Merah,Bali,60200.0
+2026-12-03,com_16,Cabai Rawit Merah,Bali,
 2026-01-01,com_16,Cabai Rawit Merah,Nusa Tenggara Barat,61500.0
 2026-01-02,com_16,Cabai Rawit Merah,Nusa Tenggara Barat,59400.0
 2026-01-05,com_16,Cabai Rawit Merah,Nusa Tenggara Barat,51550.0
@@ -307225,7 +307444,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,Nusa Tenggara Barat,50750.0
 2026-11-30,com_16,Cabai Rawit Merah,Nusa Tenggara Barat,51150.0
 2026-12-01,com_16,Cabai Rawit Merah,Nusa Tenggara Barat,50500.0
-2026-12-02,com_16,Cabai Rawit Merah,Nusa Tenggara Barat,
+2026-12-02,com_16,Cabai Rawit Merah,Nusa Tenggara Barat,52900.0
+2026-12-03,com_16,Cabai Rawit Merah,Nusa Tenggara Barat,
 2026-01-01,com_16,Cabai Rawit Merah,Nusa Tenggara Timur,60400.0
 2026-01-02,com_16,Cabai Rawit Merah,Nusa Tenggara Timur,60400.0
 2026-01-05,com_16,Cabai Rawit Merah,Nusa Tenggara Timur,62900.0
@@ -307465,7 +307685,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,Nusa Tenggara Timur,69100.0
 2026-11-30,com_16,Cabai Rawit Merah,Nusa Tenggara Timur,83750.0
 2026-12-01,com_16,Cabai Rawit Merah,Nusa Tenggara Timur,84150.0
-2026-12-02,com_16,Cabai Rawit Merah,Nusa Tenggara Timur,
+2026-12-02,com_16,Cabai Rawit Merah,Nusa Tenggara Timur,83350.0
+2026-12-03,com_16,Cabai Rawit Merah,Nusa Tenggara Timur,
 2026-01-01,com_16,Cabai Rawit Merah,Kalimantan Barat,84150.0
 2026-01-02,com_16,Cabai Rawit Merah,Kalimantan Barat,84200.0
 2026-01-05,com_16,Cabai Rawit Merah,Kalimantan Barat,87350.0
@@ -307705,7 +307926,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,Kalimantan Barat,88600.0
 2026-11-30,com_16,Cabai Rawit Merah,Kalimantan Barat,89150.0
 2026-12-01,com_16,Cabai Rawit Merah,Kalimantan Barat,
-2026-12-02,com_16,Cabai Rawit Merah,Kalimantan Barat,
+2026-12-02,com_16,Cabai Rawit Merah,Kalimantan Barat,83800.0
+2026-12-03,com_16,Cabai Rawit Merah,Kalimantan Barat,
 2026-01-01,com_16,Cabai Rawit Merah,Kalimantan Selatan,58350.0
 2026-01-02,com_16,Cabai Rawit Merah,Kalimantan Selatan,52500.0
 2026-01-05,com_16,Cabai Rawit Merah,Kalimantan Selatan,58350.0
@@ -307945,7 +308167,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,Kalimantan Selatan,95000.0
 2026-11-30,com_16,Cabai Rawit Merah,Kalimantan Selatan,89600.0
 2026-12-01,com_16,Cabai Rawit Merah,Kalimantan Selatan,89600.0
-2026-12-02,com_16,Cabai Rawit Merah,Kalimantan Selatan,
+2026-12-02,com_16,Cabai Rawit Merah,Kalimantan Selatan,91650.0
+2026-12-03,com_16,Cabai Rawit Merah,Kalimantan Selatan,
 2026-01-01,com_16,Cabai Rawit Merah,Kalimantan Tengah,106250.0
 2026-01-02,com_16,Cabai Rawit Merah,Kalimantan Tengah,105000.0
 2026-01-05,com_16,Cabai Rawit Merah,Kalimantan Tengah,80650.0
@@ -308185,7 +308408,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,Kalimantan Tengah,102500.0
 2026-11-30,com_16,Cabai Rawit Merah,Kalimantan Tengah,100000.0
 2026-12-01,com_16,Cabai Rawit Merah,Kalimantan Tengah,100000.0
-2026-12-02,com_16,Cabai Rawit Merah,Kalimantan Tengah,
+2026-12-02,com_16,Cabai Rawit Merah,Kalimantan Tengah,100000.0
+2026-12-03,com_16,Cabai Rawit Merah,Kalimantan Tengah,
 2026-01-01,com_16,Cabai Rawit Merah,Kalimantan Timur,52900.0
 2026-01-02,com_16,Cabai Rawit Merah,Kalimantan Timur,52900.0
 2026-01-05,com_16,Cabai Rawit Merah,Kalimantan Timur,56650.0
@@ -308425,7 +308649,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,Kalimantan Timur,88100.0
 2026-11-30,com_16,Cabai Rawit Merah,Kalimantan Timur,83000.0
 2026-12-01,com_16,Cabai Rawit Merah,Kalimantan Timur,83000.0
-2026-12-02,com_16,Cabai Rawit Merah,Kalimantan Timur,
+2026-12-02,com_16,Cabai Rawit Merah,Kalimantan Timur,83750.0
+2026-12-03,com_16,Cabai Rawit Merah,Kalimantan Timur,
 2026-01-01,com_16,Cabai Rawit Merah,Kalimantan Utara,79400.0
 2026-01-02,com_16,Cabai Rawit Merah,Kalimantan Utara,83750.0
 2026-01-05,com_16,Cabai Rawit Merah,Kalimantan Utara,76900.0
@@ -308665,7 +308890,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,Kalimantan Utara,103750.0
 2026-11-30,com_16,Cabai Rawit Merah,Kalimantan Utara,101250.0
 2026-12-01,com_16,Cabai Rawit Merah,Kalimantan Utara,101250.0
-2026-12-02,com_16,Cabai Rawit Merah,Kalimantan Utara,
+2026-12-02,com_16,Cabai Rawit Merah,Kalimantan Utara,100850.0
+2026-12-03,com_16,Cabai Rawit Merah,Kalimantan Utara,
 2026-01-01,com_16,Cabai Rawit Merah,Gorontalo,36900.0
 2026-01-02,com_16,Cabai Rawit Merah,Gorontalo,50000.0
 2026-01-05,com_16,Cabai Rawit Merah,Gorontalo,45650.0
@@ -308905,7 +309131,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,Gorontalo,129400.0
 2026-11-30,com_16,Cabai Rawit Merah,Gorontalo,138150.0
 2026-12-01,com_16,Cabai Rawit Merah,Gorontalo,139400.0
-2026-12-02,com_16,Cabai Rawit Merah,Gorontalo,
+2026-12-02,com_16,Cabai Rawit Merah,Gorontalo,153750.0
+2026-12-03,com_16,Cabai Rawit Merah,Gorontalo,
 2026-01-01,com_16,Cabai Rawit Merah,Sulawesi Selatan,35650.0
 2026-01-02,com_16,Cabai Rawit Merah,Sulawesi Selatan,33750.0
 2026-01-05,com_16,Cabai Rawit Merah,Sulawesi Selatan,33750.0
@@ -309145,7 +309372,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,Sulawesi Selatan,78750.0
 2026-11-30,com_16,Cabai Rawit Merah,Sulawesi Selatan,80000.0
 2026-12-01,com_16,Cabai Rawit Merah,Sulawesi Selatan,80250.0
-2026-12-02,com_16,Cabai Rawit Merah,Sulawesi Selatan,
+2026-12-02,com_16,Cabai Rawit Merah,Sulawesi Selatan,81250.0
+2026-12-03,com_16,Cabai Rawit Merah,Sulawesi Selatan,
 2026-01-01,com_16,Cabai Rawit Merah,Sulawesi Tenggara,58750.0
 2026-01-02,com_16,Cabai Rawit Merah,Sulawesi Tenggara,58750.0
 2026-01-05,com_16,Cabai Rawit Merah,Sulawesi Tenggara,56250.0
@@ -309385,7 +309613,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,Sulawesi Tenggara,133750.0
 2026-11-30,com_16,Cabai Rawit Merah,Sulawesi Tenggara,133750.0
 2026-12-01,com_16,Cabai Rawit Merah,Sulawesi Tenggara,133750.0
-2026-12-02,com_16,Cabai Rawit Merah,Sulawesi Tenggara,
+2026-12-02,com_16,Cabai Rawit Merah,Sulawesi Tenggara,133750.0
+2026-12-03,com_16,Cabai Rawit Merah,Sulawesi Tenggara,
 2026-01-01,com_16,Cabai Rawit Merah,Sulawesi Tengah,51900.0
 2026-01-02,com_16,Cabai Rawit Merah,Sulawesi Tengah,51900.0
 2026-01-05,com_16,Cabai Rawit Merah,Sulawesi Tengah,51900.0
@@ -309625,7 +309854,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,Sulawesi Tengah,143150.0
 2026-11-30,com_16,Cabai Rawit Merah,Sulawesi Tengah,143150.0
 2026-12-01,com_16,Cabai Rawit Merah,Sulawesi Tengah,143150.0
-2026-12-02,com_16,Cabai Rawit Merah,Sulawesi Tengah,
+2026-12-02,com_16,Cabai Rawit Merah,Sulawesi Tengah,139400.0
+2026-12-03,com_16,Cabai Rawit Merah,Sulawesi Tengah,
 2026-01-01,com_16,Cabai Rawit Merah,Sulawesi Utara,32750.0
 2026-01-02,com_16,Cabai Rawit Merah,Sulawesi Utara,36250.0
 2026-01-05,com_16,Cabai Rawit Merah,Sulawesi Utara,34500.0
@@ -309865,7 +310095,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,Sulawesi Utara,120000.0
 2026-11-30,com_16,Cabai Rawit Merah,Sulawesi Utara,148750.0
 2026-12-01,com_16,Cabai Rawit Merah,Sulawesi Utara,133750.0
-2026-12-02,com_16,Cabai Rawit Merah,Sulawesi Utara,
+2026-12-02,com_16,Cabai Rawit Merah,Sulawesi Utara,137500.0
+2026-12-03,com_16,Cabai Rawit Merah,Sulawesi Utara,
 2026-01-01,com_16,Cabai Rawit Merah,Sulawesi Barat,38750.0
 2026-01-02,com_16,Cabai Rawit Merah,Sulawesi Barat,38750.0
 2026-01-05,com_16,Cabai Rawit Merah,Sulawesi Barat,34750.0
@@ -310105,7 +310336,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,Sulawesi Barat,91650.0
 2026-11-30,com_16,Cabai Rawit Merah,Sulawesi Barat,89600.0
 2026-12-01,com_16,Cabai Rawit Merah,Sulawesi Barat,89600.0
-2026-12-02,com_16,Cabai Rawit Merah,Sulawesi Barat,
+2026-12-02,com_16,Cabai Rawit Merah,Sulawesi Barat,89600.0
+2026-12-03,com_16,Cabai Rawit Merah,Sulawesi Barat,
 2026-01-01,com_16,Cabai Rawit Merah,Maluku,111250.0
 2026-01-02,com_16,Cabai Rawit Merah,Maluku,108750.0
 2026-01-05,com_16,Cabai Rawit Merah,Maluku,111250.0
@@ -310345,7 +310577,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,Maluku,110000.0
 2026-11-30,com_16,Cabai Rawit Merah,Maluku,117500.0
 2026-12-01,com_16,Cabai Rawit Merah,Maluku,118750.0
-2026-12-02,com_16,Cabai Rawit Merah,Maluku,
+2026-12-02,com_16,Cabai Rawit Merah,Maluku,118750.0
+2026-12-03,com_16,Cabai Rawit Merah,Maluku,
 2026-01-01,com_16,Cabai Rawit Merah,Maluku Utara,95000.0
 2026-01-02,com_16,Cabai Rawit Merah,Maluku Utara,95000.0
 2026-01-05,com_16,Cabai Rawit Merah,Maluku Utara,95000.0
@@ -310585,7 +310818,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,Maluku Utara,200000.0
 2026-11-30,com_16,Cabai Rawit Merah,Maluku Utara,200000.0
 2026-12-01,com_16,Cabai Rawit Merah,Maluku Utara,195000.0
-2026-12-02,com_16,Cabai Rawit Merah,Maluku Utara,
+2026-12-02,com_16,Cabai Rawit Merah,Maluku Utara,195000.0
+2026-12-03,com_16,Cabai Rawit Merah,Maluku Utara,
 2026-01-01,com_16,Cabai Rawit Merah,Papua,106400.0
 2026-01-02,com_16,Cabai Rawit Merah,Papua,95000.0
 2026-01-05,com_16,Cabai Rawit Merah,Papua,89500.0
@@ -310825,7 +311059,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,Papua,142500.0
 2026-11-30,com_16,Cabai Rawit Merah,Papua,140650.0
 2026-12-01,com_16,Cabai Rawit Merah,Papua,141900.0
-2026-12-02,com_16,Cabai Rawit Merah,Papua,
+2026-12-02,com_16,Cabai Rawit Merah,Papua,143250.0
+2026-12-03,com_16,Cabai Rawit Merah,Papua,143750.0
 2026-01-01,com_16,Cabai Rawit Merah,Papua Barat,105000.0
 2026-01-02,com_16,Cabai Rawit Merah,Papua Barat,117500.0
 2026-01-05,com_16,Cabai Rawit Merah,Papua Barat,112500.0
@@ -311065,7 +311300,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_16,Cabai Rawit Merah,Papua Barat,100000.0
 2026-11-30,com_16,Cabai Rawit Merah,Papua Barat,105000.0
 2026-12-01,com_16,Cabai Rawit Merah,Papua Barat,105000.0
-2026-12-02,com_16,Cabai Rawit Merah,Papua Barat,
+2026-12-02,com_16,Cabai Rawit Merah,Papua Barat,105000.0
+2026-12-03,com_16,Cabai Rawit Merah,Papua Barat,
 2018-01-01,com_17,Minyak Goreng Curah,Aceh,
 2018-01-02,com_17,Minyak Goreng Curah,Aceh,11850.0
 2018-01-03,com_17,Minyak Goreng Curah,Aceh,11850.0
@@ -378122,7 +378358,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,Aceh,19900.0
 2026-11-30,com_17,Minyak Goreng Curah,Aceh,19900.0
 2026-12-01,com_17,Minyak Goreng Curah,Aceh,19900.0
-2026-12-02,com_17,Minyak Goreng Curah,Aceh,
+2026-12-02,com_17,Minyak Goreng Curah,Aceh,19900.0
+2026-12-03,com_17,Minyak Goreng Curah,Aceh,
 2026-01-01,com_17,Minyak Goreng Curah,Sumatera Utara,20250.0
 2026-01-02,com_17,Minyak Goreng Curah,Sumatera Utara,20250.0
 2026-01-05,com_17,Minyak Goreng Curah,Sumatera Utara,20300.0
@@ -378362,7 +378599,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,Sumatera Utara,20650.0
 2026-11-30,com_17,Minyak Goreng Curah,Sumatera Utara,20600.0
 2026-12-01,com_17,Minyak Goreng Curah,Sumatera Utara,20650.0
-2026-12-02,com_17,Minyak Goreng Curah,Sumatera Utara,
+2026-12-02,com_17,Minyak Goreng Curah,Sumatera Utara,20650.0
+2026-12-03,com_17,Minyak Goreng Curah,Sumatera Utara,
 2026-01-01,com_17,Minyak Goreng Curah,Sumatera Barat,18650.0
 2026-01-02,com_17,Minyak Goreng Curah,Sumatera Barat,18650.0
 2026-01-05,com_17,Minyak Goreng Curah,Sumatera Barat,18650.0
@@ -378602,7 +378840,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,Sumatera Barat,20000.0
 2026-11-30,com_17,Minyak Goreng Curah,Sumatera Barat,20000.0
 2026-12-01,com_17,Minyak Goreng Curah,Sumatera Barat,19900.0
-2026-12-02,com_17,Minyak Goreng Curah,Sumatera Barat,
+2026-12-02,com_17,Minyak Goreng Curah,Sumatera Barat,19850.0
+2026-12-03,com_17,Minyak Goreng Curah,Sumatera Barat,
 2026-01-01,com_17,Minyak Goreng Curah,Riau,18950.0
 2026-01-02,com_17,Minyak Goreng Curah,Riau,18950.0
 2026-01-05,com_17,Minyak Goreng Curah,Riau,18950.0
@@ -378842,7 +379081,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,Riau,20700.0
 2026-11-30,com_17,Minyak Goreng Curah,Riau,20700.0
 2026-12-01,com_17,Minyak Goreng Curah,Riau,20750.0
-2026-12-02,com_17,Minyak Goreng Curah,Riau,
+2026-12-02,com_17,Minyak Goreng Curah,Riau,20700.0
+2026-12-03,com_17,Minyak Goreng Curah,Riau,
 2026-01-01,com_17,Minyak Goreng Curah,Kepulauan Riau,19050.0
 2026-01-02,com_17,Minyak Goreng Curah,Kepulauan Riau,18650.0
 2026-01-05,com_17,Minyak Goreng Curah,Kepulauan Riau,18650.0
@@ -379083,6 +379323,7 @@ date,commodity_id,commodity,region,price
 2026-11-30,com_17,Minyak Goreng Curah,Kepulauan Riau,
 2026-12-01,com_17,Minyak Goreng Curah,Kepulauan Riau,19500.0
 2026-12-02,com_17,Minyak Goreng Curah,Kepulauan Riau,
+2026-12-03,com_17,Minyak Goreng Curah,Kepulauan Riau,
 2026-01-01,com_17,Minyak Goreng Curah,Jambi,18750.0
 2026-01-02,com_17,Minyak Goreng Curah,Jambi,18750.0
 2026-01-05,com_17,Minyak Goreng Curah,Jambi,18750.0
@@ -379322,7 +379563,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,Jambi,20500.0
 2026-11-30,com_17,Minyak Goreng Curah,Jambi,20500.0
 2026-12-01,com_17,Minyak Goreng Curah,Jambi,20650.0
-2026-12-02,com_17,Minyak Goreng Curah,Jambi,
+2026-12-02,com_17,Minyak Goreng Curah,Jambi,20500.0
+2026-12-03,com_17,Minyak Goreng Curah,Jambi,
 2026-01-01,com_17,Minyak Goreng Curah,Bengkulu,18150.0
 2026-01-02,com_17,Minyak Goreng Curah,Bengkulu,18150.0
 2026-01-05,com_17,Minyak Goreng Curah,Bengkulu,18150.0
@@ -379562,7 +379804,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,Bengkulu,20000.0
 2026-11-30,com_17,Minyak Goreng Curah,Bengkulu,20000.0
 2026-12-01,com_17,Minyak Goreng Curah,Bengkulu,20000.0
-2026-12-02,com_17,Minyak Goreng Curah,Bengkulu,
+2026-12-02,com_17,Minyak Goreng Curah,Bengkulu,20000.0
+2026-12-03,com_17,Minyak Goreng Curah,Bengkulu,
 2026-01-01,com_17,Minyak Goreng Curah,Sumatera Selatan,20650.0
 2026-01-02,com_17,Minyak Goreng Curah,Sumatera Selatan,20650.0
 2026-01-05,com_17,Minyak Goreng Curah,Sumatera Selatan,20650.0
@@ -379802,7 +380045,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,Sumatera Selatan,20900.0
 2026-11-30,com_17,Minyak Goreng Curah,Sumatera Selatan,20900.0
 2026-12-01,com_17,Minyak Goreng Curah,Sumatera Selatan,20750.0
-2026-12-02,com_17,Minyak Goreng Curah,Sumatera Selatan,
+2026-12-02,com_17,Minyak Goreng Curah,Sumatera Selatan,20900.0
+2026-12-03,com_17,Minyak Goreng Curah,Sumatera Selatan,
 2026-01-01,com_17,Minyak Goreng Curah,Lampung,18750.0
 2026-01-02,com_17,Minyak Goreng Curah,Lampung,18800.0
 2026-01-05,com_17,Minyak Goreng Curah,Lampung,18800.0
@@ -380042,7 +380286,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,Lampung,21200.0
 2026-11-30,com_17,Minyak Goreng Curah,Lampung,21200.0
 2026-12-01,com_17,Minyak Goreng Curah,Lampung,21200.0
-2026-12-02,com_17,Minyak Goreng Curah,Lampung,
+2026-12-02,com_17,Minyak Goreng Curah,Lampung,21200.0
+2026-12-03,com_17,Minyak Goreng Curah,Lampung,
 2026-01-01,com_17,Minyak Goreng Curah,Banten,17000.0
 2026-01-02,com_17,Minyak Goreng Curah,Banten,17000.0
 2026-01-05,com_17,Minyak Goreng Curah,Banten,17000.0
@@ -380282,7 +380527,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,Banten,17650.0
 2026-11-30,com_17,Minyak Goreng Curah,Banten,17650.0
 2026-12-01,com_17,Minyak Goreng Curah,Banten,17650.0
-2026-12-02,com_17,Minyak Goreng Curah,Banten,
+2026-12-02,com_17,Minyak Goreng Curah,Banten,17350.0
+2026-12-03,com_17,Minyak Goreng Curah,Banten,
 2026-01-01,com_17,Minyak Goreng Curah,Jawa Barat,19600.0
 2026-01-02,com_17,Minyak Goreng Curah,Jawa Barat,19600.0
 2026-01-05,com_17,Minyak Goreng Curah,Jawa Barat,19600.0
@@ -380522,7 +380768,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,Jawa Barat,21350.0
 2026-11-30,com_17,Minyak Goreng Curah,Jawa Barat,21250.0
 2026-12-01,com_17,Minyak Goreng Curah,Jawa Barat,21250.0
-2026-12-02,com_17,Minyak Goreng Curah,Jawa Barat,
+2026-12-02,com_17,Minyak Goreng Curah,Jawa Barat,21350.0
+2026-12-03,com_17,Minyak Goreng Curah,Jawa Barat,
 2026-01-01,com_17,Minyak Goreng Curah,DKI Jakarta,20350.0
 2026-01-02,com_17,Minyak Goreng Curah,DKI Jakarta,20350.0
 2026-01-05,com_17,Minyak Goreng Curah,DKI Jakarta,20350.0
@@ -380762,7 +381009,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,DKI Jakarta,21950.0
 2026-11-30,com_17,Minyak Goreng Curah,DKI Jakarta,21950.0
 2026-12-01,com_17,Minyak Goreng Curah,DKI Jakarta,21950.0
-2026-12-02,com_17,Minyak Goreng Curah,DKI Jakarta,
+2026-12-02,com_17,Minyak Goreng Curah,DKI Jakarta,21950.0
+2026-12-03,com_17,Minyak Goreng Curah,DKI Jakarta,
 2026-01-01,com_17,Minyak Goreng Curah,Jawa Tengah,18950.0
 2026-01-02,com_17,Minyak Goreng Curah,Jawa Tengah,18950.0
 2026-01-05,com_17,Minyak Goreng Curah,Jawa Tengah,18900.0
@@ -381002,7 +381250,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,Jawa Tengah,20100.0
 2026-11-30,com_17,Minyak Goreng Curah,Jawa Tengah,19950.0
 2026-12-01,com_17,Minyak Goreng Curah,Jawa Tengah,20000.0
-2026-12-02,com_17,Minyak Goreng Curah,Jawa Tengah,
+2026-12-02,com_17,Minyak Goreng Curah,Jawa Tengah,20000.0
+2026-12-03,com_17,Minyak Goreng Curah,Jawa Tengah,19500.0
 2026-01-01,com_17,Minyak Goreng Curah,DI Yogyakarta,18000.0
 2026-01-02,com_17,Minyak Goreng Curah,DI Yogyakarta,18000.0
 2026-01-05,com_17,Minyak Goreng Curah,DI Yogyakarta,18000.0
@@ -381242,7 +381491,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,DI Yogyakarta,20500.0
 2026-11-30,com_17,Minyak Goreng Curah,DI Yogyakarta,20500.0
 2026-12-01,com_17,Minyak Goreng Curah,DI Yogyakarta,20500.0
-2026-12-02,com_17,Minyak Goreng Curah,DI Yogyakarta,
+2026-12-02,com_17,Minyak Goreng Curah,DI Yogyakarta,20250.0
+2026-12-03,com_17,Minyak Goreng Curah,DI Yogyakarta,
 2026-01-01,com_17,Minyak Goreng Curah,Jawa Timur,19350.0
 2026-01-02,com_17,Minyak Goreng Curah,Jawa Timur,19350.0
 2026-01-05,com_17,Minyak Goreng Curah,Jawa Timur,19400.0
@@ -381482,7 +381732,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,Jawa Timur,21050.0
 2026-11-30,com_17,Minyak Goreng Curah,Jawa Timur,21000.0
 2026-12-01,com_17,Minyak Goreng Curah,Jawa Timur,20950.0
-2026-12-02,com_17,Minyak Goreng Curah,Jawa Timur,
+2026-12-02,com_17,Minyak Goreng Curah,Jawa Timur,20950.0
+2026-12-03,com_17,Minyak Goreng Curah,Jawa Timur,19500.0
 2026-01-01,com_17,Minyak Goreng Curah,Bali,19450.0
 2026-01-02,com_17,Minyak Goreng Curah,Bali,19450.0
 2026-01-05,com_17,Minyak Goreng Curah,Bali,19450.0
@@ -381722,7 +381973,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,Bali,21700.0
 2026-11-30,com_17,Minyak Goreng Curah,Bali,21700.0
 2026-12-01,com_17,Minyak Goreng Curah,Bali,21700.0
-2026-12-02,com_17,Minyak Goreng Curah,Bali,
+2026-12-02,com_17,Minyak Goreng Curah,Bali,21700.0
+2026-12-03,com_17,Minyak Goreng Curah,Bali,
 2026-01-01,com_17,Minyak Goreng Curah,Nusa Tenggara Barat,20000.0
 2026-01-02,com_17,Minyak Goreng Curah,Nusa Tenggara Barat,20000.0
 2026-01-05,com_17,Minyak Goreng Curah,Nusa Tenggara Barat,20000.0
@@ -381962,7 +382214,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,Nusa Tenggara Barat,22700.0
 2026-11-30,com_17,Minyak Goreng Curah,Nusa Tenggara Barat,22700.0
 2026-12-01,com_17,Minyak Goreng Curah,Nusa Tenggara Barat,22700.0
-2026-12-02,com_17,Minyak Goreng Curah,Nusa Tenggara Barat,
+2026-12-02,com_17,Minyak Goreng Curah,Nusa Tenggara Barat,22700.0
+2026-12-03,com_17,Minyak Goreng Curah,Nusa Tenggara Barat,
 2026-01-01,com_17,Minyak Goreng Curah,Nusa Tenggara Timur,17500.0
 2026-01-02,com_17,Minyak Goreng Curah,Nusa Tenggara Timur,17500.0
 2026-01-05,com_17,Minyak Goreng Curah,Nusa Tenggara Timur,17500.0
@@ -382202,7 +382455,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,Nusa Tenggara Timur,17000.0
 2026-11-30,com_17,Minyak Goreng Curah,Nusa Tenggara Timur,17000.0
 2026-12-01,com_17,Minyak Goreng Curah,Nusa Tenggara Timur,17000.0
-2026-12-02,com_17,Minyak Goreng Curah,Nusa Tenggara Timur,
+2026-12-02,com_17,Minyak Goreng Curah,Nusa Tenggara Timur,17000.0
+2026-12-03,com_17,Minyak Goreng Curah,Nusa Tenggara Timur,
 2026-01-01,com_17,Minyak Goreng Curah,Kalimantan Barat,17600.0
 2026-01-02,com_17,Minyak Goreng Curah,Kalimantan Barat,17600.0
 2026-01-05,com_17,Minyak Goreng Curah,Kalimantan Barat,17600.0
@@ -382442,7 +382696,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,Kalimantan Barat,19000.0
 2026-11-30,com_17,Minyak Goreng Curah,Kalimantan Barat,19050.0
 2026-12-01,com_17,Minyak Goreng Curah,Kalimantan Barat,
-2026-12-02,com_17,Minyak Goreng Curah,Kalimantan Barat,
+2026-12-02,com_17,Minyak Goreng Curah,Kalimantan Barat,19000.0
+2026-12-03,com_17,Minyak Goreng Curah,Kalimantan Barat,
 2026-01-01,com_17,Minyak Goreng Curah,Kalimantan Selatan,17400.0
 2026-01-02,com_17,Minyak Goreng Curah,Kalimantan Selatan,17400.0
 2026-01-05,com_17,Minyak Goreng Curah,Kalimantan Selatan,17400.0
@@ -382682,7 +382937,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,Kalimantan Selatan,18600.0
 2026-11-30,com_17,Minyak Goreng Curah,Kalimantan Selatan,18600.0
 2026-12-01,com_17,Minyak Goreng Curah,Kalimantan Selatan,18600.0
-2026-12-02,com_17,Minyak Goreng Curah,Kalimantan Selatan,
+2026-12-02,com_17,Minyak Goreng Curah,Kalimantan Selatan,18600.0
+2026-12-03,com_17,Minyak Goreng Curah,Kalimantan Selatan,
 2026-01-01,com_17,Minyak Goreng Curah,Kalimantan Tengah,16850.0
 2026-01-02,com_17,Minyak Goreng Curah,Kalimantan Tengah,16850.0
 2026-01-05,com_17,Minyak Goreng Curah,Kalimantan Tengah,16850.0
@@ -382922,7 +383178,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,Kalimantan Tengah,18950.0
 2026-11-30,com_17,Minyak Goreng Curah,Kalimantan Tengah,18950.0
 2026-12-01,com_17,Minyak Goreng Curah,Kalimantan Tengah,18950.0
-2026-12-02,com_17,Minyak Goreng Curah,Kalimantan Tengah,
+2026-12-02,com_17,Minyak Goreng Curah,Kalimantan Tengah,18950.0
+2026-12-03,com_17,Minyak Goreng Curah,Kalimantan Tengah,
 2026-01-01,com_17,Minyak Goreng Curah,Kalimantan Timur,19250.0
 2026-01-02,com_17,Minyak Goreng Curah,Kalimantan Timur,19250.0
 2026-01-05,com_17,Minyak Goreng Curah,Kalimantan Timur,19250.0
@@ -383162,7 +383419,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,Kalimantan Timur,21150.0
 2026-11-30,com_17,Minyak Goreng Curah,Kalimantan Timur,21150.0
 2026-12-01,com_17,Minyak Goreng Curah,Kalimantan Timur,21150.0
-2026-12-02,com_17,Minyak Goreng Curah,Kalimantan Timur,
+2026-12-02,com_17,Minyak Goreng Curah,Kalimantan Timur,21450.0
+2026-12-03,com_17,Minyak Goreng Curah,Kalimantan Timur,
 2026-01-01,com_17,Minyak Goreng Curah,Kalimantan Utara,19250.0
 2026-01-02,com_17,Minyak Goreng Curah,Kalimantan Utara,19250.0
 2026-01-05,com_17,Minyak Goreng Curah,Kalimantan Utara,19500.0
@@ -383402,7 +383660,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,Kalimantan Utara,19500.0
 2026-11-30,com_17,Minyak Goreng Curah,Kalimantan Utara,19500.0
 2026-12-01,com_17,Minyak Goreng Curah,Kalimantan Utara,19500.0
-2026-12-02,com_17,Minyak Goreng Curah,Kalimantan Utara,
+2026-12-02,com_17,Minyak Goreng Curah,Kalimantan Utara,19500.0
+2026-12-03,com_17,Minyak Goreng Curah,Kalimantan Utara,
 2026-01-01,com_17,Minyak Goreng Curah,Gorontalo,20200.0
 2026-01-02,com_17,Minyak Goreng Curah,Gorontalo,20200.0
 2026-01-05,com_17,Minyak Goreng Curah,Gorontalo,20000.0
@@ -383642,7 +383901,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,Gorontalo,21650.0
 2026-11-30,com_17,Minyak Goreng Curah,Gorontalo,21650.0
 2026-12-01,com_17,Minyak Goreng Curah,Gorontalo,21650.0
-2026-12-02,com_17,Minyak Goreng Curah,Gorontalo,
+2026-12-02,com_17,Minyak Goreng Curah,Gorontalo,21650.0
+2026-12-03,com_17,Minyak Goreng Curah,Gorontalo,
 2026-01-01,com_17,Minyak Goreng Curah,Sulawesi Selatan,17750.0
 2026-01-02,com_17,Minyak Goreng Curah,Sulawesi Selatan,18000.0
 2026-01-05,com_17,Minyak Goreng Curah,Sulawesi Selatan,18000.0
@@ -383882,7 +384142,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,Sulawesi Selatan,19450.0
 2026-11-30,com_17,Minyak Goreng Curah,Sulawesi Selatan,19450.0
 2026-12-01,com_17,Minyak Goreng Curah,Sulawesi Selatan,19450.0
-2026-12-02,com_17,Minyak Goreng Curah,Sulawesi Selatan,
+2026-12-02,com_17,Minyak Goreng Curah,Sulawesi Selatan,19450.0
+2026-12-03,com_17,Minyak Goreng Curah,Sulawesi Selatan,
 2026-01-01,com_17,Minyak Goreng Curah,Sulawesi Tenggara,17750.0
 2026-01-02,com_17,Minyak Goreng Curah,Sulawesi Tenggara,17750.0
 2026-01-05,com_17,Minyak Goreng Curah,Sulawesi Tenggara,17750.0
@@ -384122,7 +384383,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,Sulawesi Tenggara,19000.0
 2026-11-30,com_17,Minyak Goreng Curah,Sulawesi Tenggara,19000.0
 2026-12-01,com_17,Minyak Goreng Curah,Sulawesi Tenggara,19000.0
-2026-12-02,com_17,Minyak Goreng Curah,Sulawesi Tenggara,
+2026-12-02,com_17,Minyak Goreng Curah,Sulawesi Tenggara,19000.0
+2026-12-03,com_17,Minyak Goreng Curah,Sulawesi Tenggara,
 2026-01-01,com_17,Minyak Goreng Curah,Sulawesi Tengah,17550.0
 2026-01-02,com_17,Minyak Goreng Curah,Sulawesi Tengah,17550.0
 2026-01-05,com_17,Minyak Goreng Curah,Sulawesi Tengah,17550.0
@@ -384362,7 +384624,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,Sulawesi Tengah,18250.0
 2026-11-30,com_17,Minyak Goreng Curah,Sulawesi Tengah,18250.0
 2026-12-01,com_17,Minyak Goreng Curah,Sulawesi Tengah,18250.0
-2026-12-02,com_17,Minyak Goreng Curah,Sulawesi Tengah,
+2026-12-02,com_17,Minyak Goreng Curah,Sulawesi Tengah,18250.0
+2026-12-03,com_17,Minyak Goreng Curah,Sulawesi Tengah,
 2026-01-01,com_17,Minyak Goreng Curah,Sulawesi Utara,15300.0
 2026-01-02,com_17,Minyak Goreng Curah,Sulawesi Utara,15300.0
 2026-01-05,com_17,Minyak Goreng Curah,Sulawesi Utara,15300.0
@@ -384602,7 +384865,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,Sulawesi Utara,16900.0
 2026-11-30,com_17,Minyak Goreng Curah,Sulawesi Utara,16800.0
 2026-12-01,com_17,Minyak Goreng Curah,Sulawesi Utara,16800.0
-2026-12-02,com_17,Minyak Goreng Curah,Sulawesi Utara,
+2026-12-02,com_17,Minyak Goreng Curah,Sulawesi Utara,16800.0
+2026-12-03,com_17,Minyak Goreng Curah,Sulawesi Utara,
 2026-01-01,com_17,Minyak Goreng Curah,Sulawesi Barat,17250.0
 2026-01-02,com_17,Minyak Goreng Curah,Sulawesi Barat,17250.0
 2026-01-05,com_17,Minyak Goreng Curah,Sulawesi Barat,17250.0
@@ -384842,7 +385106,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,Sulawesi Barat,19850.0
 2026-11-30,com_17,Minyak Goreng Curah,Sulawesi Barat,19850.0
 2026-12-01,com_17,Minyak Goreng Curah,Sulawesi Barat,19850.0
-2026-12-02,com_17,Minyak Goreng Curah,Sulawesi Barat,
+2026-12-02,com_17,Minyak Goreng Curah,Sulawesi Barat,19850.0
+2026-12-03,com_17,Minyak Goreng Curah,Sulawesi Barat,
 2026-01-01,com_17,Minyak Goreng Curah,Maluku Utara,23000.0
 2026-01-02,com_17,Minyak Goreng Curah,Maluku Utara,23000.0
 2026-01-05,com_17,Minyak Goreng Curah,Maluku Utara,23000.0
@@ -385082,7 +385347,8 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,Maluku Utara,24000.0
 2026-11-30,com_17,Minyak Goreng Curah,Maluku Utara,24000.0
 2026-12-01,com_17,Minyak Goreng Curah,Maluku Utara,24000.0
-2026-12-02,com_17,Minyak Goreng Curah,Maluku Utara,
+2026-12-02,com_17,Minyak Goreng Curah,Maluku Utara,24000.0
+2026-12-03,com_17,Minyak Goreng Curah,Maluku Utara,
 2026-01-01,com_17,Minyak Goreng Curah,Papua,21950.0
 2026-01-02,com_17,Minyak Goreng Curah,Papua,21950.0
 2026-01-05,com_17,Minyak Goreng Curah,Papua,21900.0
@@ -385322,4 +385588,5 @@ date,commodity_id,commodity,region,price
 2026-11-27,com_17,Minyak Goreng Curah,Papua,23150.0
 2026-11-30,com_17,Minyak Goreng Curah,Papua,23150.0
 2026-12-01,com_17,Minyak Goreng Curah,Papua,23150.0
-2026-12-02,com_17,Minyak Goreng Curah,Papua,
+2026-12-02,com_17,Minyak Goreng Curah,Papua,23150.0
+2026-12-03,com_17,Minyak Goreng Curah,Papua,23150.0

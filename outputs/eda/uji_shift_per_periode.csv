@@ -1,26 +1,26 @@
 komoditas,periode,mean_return_%,std_return_%,level_rata2,KS_vs_praCOVID,KS_p
-Beras Medium I,Pra-COVID (2018–Feb 2020),0.001,0.25,11863,0.0,1.0
-Beras Medium I,COVID (Mar–Agu 2020),-0.003,0.2,11919,0.089,0.3476
-Beras Medium I,Krisis migor (Nov 2021–Jul 2022),0.004,0.19,11765,0.049,0.8534
-Beras Medium I,El Niño (Jul 2023–Apr 2024),0.065,0.29,14750,0.155,0.0009
-Beras Medium I,Terkini (Mei 2024–Nov 2026),0.01,0.25,15793,0.109,0.0013
-Bawang Merah,Pra-COVID (2018–Feb 2020),0.061,1.05,31215,0.0,1.0
-Bawang Merah,COVID (Mar–Agu 2020),-0.152,1.36,42938,0.125,0.0639
-Bawang Merah,Krisis migor (Nov 2021–Jul 2022),0.318,1.14,38583,0.166,0.0006
-Bawang Merah,El Niño (Jul 2023–Apr 2024),0.141,1.71,35518,0.093,0.1229
-Bawang Merah,Terkini (Mei 2024–Nov 2026),-0.062,1.04,43005,0.096,0.007
-Cabai Merah Keriting,Pra-COVID (2018–Feb 2020),0.019,2.53,39361,0.0,1.0
-Cabai Merah Keriting,COVID (Mar–Agu 2020),-0.306,2.44,31860,0.139,0.0299
-Cabai Merah Keriting,Krisis migor (Nov 2021–Jul 2022),0.364,2.38,52525,0.125,0.0196
-Cabai Merah Keriting,El Niño (Jul 2023–Apr 2024),0.018,2.55,54478,0.084,0.2015
-Cabai Merah Keriting,Terkini (Mei 2024–Nov 2026),0.081,2.28,52785,0.052,0.3702
-Minyak Goreng Curah,Pra-COVID (2018–Feb 2020),0.007,0.28,11572,0.0,1.0
-Minyak Goreng Curah,COVID (Mar–Agu 2020),0.006,0.33,12148,0.095,0.2718
-Minyak Goreng Curah,Krisis migor (Nov 2021–Jul 2022),-0.037,0.79,18102,0.23,0.0
-Minyak Goreng Curah,El Niño (Jul 2023–Apr 2024),0.03,0.32,15650,0.125,0.013
-Minyak Goreng Curah,Terkini (Mei 2024–Nov 2026),0.031,0.21,18757,0.129,0.0001
-Cabai Rawit Merah,Pra-COVID (2018–Feb 2020),-0.033,2.53,48274,0.0,1.0
-Cabai Rawit Merah,COVID (Mar–Agu 2020),-0.167,2.88,39285,0.071,0.6295
-Cabai Rawit Merah,Krisis migor (Nov 2021–Jul 2022),0.352,3.18,65256,0.107,0.0646
-Cabai Rawit Merah,El Niño (Jul 2023–Apr 2024),0.035,2.8,61701,0.073,0.3453
-Cabai Rawit Merah,Terkini (Mei 2024–Nov 2026),0.084,2.5,66472,0.043,0.6012
+Beras Medium I,Pra-COVID (2018–Feb 2020),-0.002,0.25,11864,0.0,1.0
+Beras Medium I,COVID (Mar–Agu 2020),0.004,0.21,11916,0.094,0.3735
+Beras Medium I,Krisis migor (Nov 2021–Jul 2022),0.005,0.19,11762,0.049,0.8963
+Beras Medium I,El Niño (Jul 2023–Apr 2024),0.064,0.29,14751,0.155,0.0012
+Beras Medium I,Terkini (Mei 2024–Nov 2026),0.01,0.25,15793,0.113,0.0012
+Bawang Merah,Pra-COVID (2018–Feb 2020),0.052,1.03,31049,0.0,1.0
+Bawang Merah,COVID (Mar–Agu 2020),-0.233,1.29,42767,0.153,0.0259
+Bawang Merah,Krisis migor (Nov 2021–Jul 2022),0.29,1.13,38646,0.158,0.0026
+Bawang Merah,El Niño (Jul 2023–Apr 2024),0.119,1.68,35501,0.079,0.2887
+Bawang Merah,Terkini (Mei 2024–Nov 2026),-0.062,1.04,43005,0.116,0.0008
+Cabai Merah Keriting,Pra-COVID (2018–Feb 2020),-0.011,2.38,39456,0.0,1.0
+Cabai Merah Keriting,COVID (Mar–Agu 2020),-0.286,2.11,31915,0.132,0.0776
+Cabai Merah Keriting,Krisis migor (Nov 2021–Jul 2022),0.403,2.39,52910,0.139,0.0116
+Cabai Merah Keriting,El Niño (Jul 2023–Apr 2024),0.023,2.56,54380,0.09,0.1574
+Cabai Merah Keriting,Terkini (Mei 2024–Nov 2026),0.079,2.28,52835,0.045,0.5951
+Minyak Goreng Curah,Pra-COVID (2018–Feb 2020),0.003,0.29,11573,0.0,1.0
+Minyak Goreng Curah,COVID (Mar–Agu 2020),0.011,0.35,12140,0.099,0.3321
+Minyak Goreng Curah,Krisis migor (Nov 2021–Jul 2022),-0.033,0.83,18043,0.24,0.0
+Minyak Goreng Curah,El Niño (Jul 2023–Apr 2024),0.032,0.32,15652,0.138,0.0058
+Minyak Goreng Curah,Terkini (Mei 2024–Nov 2026),0.031,0.21,18757,0.142,0.0
+Cabai Rawit Merah,Pra-COVID (2018–Feb 2020),-0.094,2.5,48573,0.0,1.0
+Cabai Rawit Merah,COVID (Mar–Agu 2020),-0.251,2.06,39400,0.068,0.7692
+Cabai Rawit Merah,Krisis migor (Nov 2021–Jul 2022),0.28,3.24,66172,0.111,0.0743
+Cabai Rawit Merah,El Niño (Jul 2023–Apr 2024),0.022,2.81,61401,0.075,0.338
+Cabai Rawit Merah,Terkini (Mei 2024–Nov 2026),0.084,2.5,66472,0.068,0.1312
