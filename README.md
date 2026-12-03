@@ -147,7 +147,7 @@ Notebook 09 membandingkan Naive, ARIMA, LightGBM, LightGBM-Bagging, LightGBM-Blo
 | LightGBM | 1,697% |
 | Naive | 1,987% |
 
-ARIMA memiliki MAE rata-rata terendah tetapi hanya konvergen pada 122 dari 150 fit; 51 baris fit memiliki satu atau lebih warning. Notebook 09 memakai orde ARIMA tetap per komoditas: Beras `(3,0,3)`, Bawang `(2,0,3)`, Cabai Merah Keriting `(3,0,3)`, Minyak `(0,0,1)`, dan Cabai Rawit `(1,0,1)`. Karena performa berbeda per komoditas dan ada isu konvergensi, notebook 10 memilih model per komoditas pada development. Bagging memakai 10 anggota; LSTM memakai satu seed, sehingga tidak setara dengan eksperimen LSTM lima-seed notebook 03.
+ARIMA memiliki MAE rata-rata terendah tetapi hanya konvergen pada 122 dari 150 fit; 51 dari 150 baris fit memiliki satu atau lebih warning. Notebook 09 memakai orde ARIMA tetap per komoditas: Beras `(3,0,3)`, Bawang `(2,0,3)`, Cabai Merah Keriting `(3,0,3)`, Minyak `(0,0,1)`, dan Cabai Rawit `(1,0,1)`. Karena performa berbeda per komoditas dan ada isu konvergensi, notebook 10 memilih model per komoditas pada development. Bagging memakai 10 anggota; LSTM memakai satu seed, sehingga tidak setara dengan eksperimen LSTM lima-seed notebook 03.
 
 ### Status hasil yang tersimpan
 
@@ -209,7 +209,7 @@ Backtest notebook adalah evaluasi historis. Aplikasi lokal eksperimental tersedi
 
 ## Keputusan strategi aplikasi dan batas evaluasi
 
-Notebook 09 membandingkan enam kandidat pada origin bergulir yang sama, dengan parameter eksperimen yang telah ditetapkan. Notebook 10 memilih satu model per komoditas dari origin sebelum 1 Januari 2024 menggunakan rata-rata MAE horizon 1–5, lalu melaporkan prediksi titik pada 13 origin sesudah cutoff. Model terpilih di snapshot 3 Desember 2026:
+Notebook 09 membandingkan enam kandidat pada origin bergulir yang sama, dengan setelan kandidat yang ditetapkan. Notebook 10 memilih satu model per komoditas dari origin sebelum 1 Januari 2024 menggunakan rata-rata MAE horizon 1–5, lalu melaporkan prediksi titik pada 13 origin sesudah cutoff. Model terpilih di snapshot 3 Desember 2026:
 
 | Komoditas | Model |
 |---|---|
