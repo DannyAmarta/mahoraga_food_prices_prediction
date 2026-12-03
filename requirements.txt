@@ -13,3 +13,5 @@ importnb==2023.11.1
 ipykernel==7.4.0
 ipython==9.19.1
 certifi==2026.11.20
+fastapi>=0.115,<1.0
+uvicorn>=0.34,<1.0

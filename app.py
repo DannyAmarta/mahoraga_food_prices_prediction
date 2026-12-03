@@ -1,97 +1,111 @@
-"""Small local web application for the experimental forecast service."""
+"""FastAPI application for the local food-price forecast service."""
 from __future__ import annotations
 
-import json
+import logging
 import os
-from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from functools import lru_cache
 from pathlib import Path
-from urllib.parse import urlparse
+
+import uvicorn
+from fastapi import FastAPI, HTTPException, Request
+from fastapi.exceptions import RequestValidationError
+from fastapi.responses import FileResponse, JSONResponse
+from pydantic import BaseModel, StrictInt
 
 from food_price_service import PredictionError, load_artifact, predict
 
 ROOT = Path(__file__).resolve().parent
 ARTIFACT = Path(os.environ.get("FOOD_PRICE_ARTIFACT", ROOT / "artifacts" / "food_price_model.joblib"))
 WEB = ROOT / "web"
+logger = logging.getLogger("food-price-api")
+
+app = FastAPI(
+    title="Food Price Forecast API",
+    version="1.0.0",
+    description="Local inference API for the final food-price Joblib artifact.",
+)
 
 
-class Handler(BaseHTTPRequestHandler):
-    server_version = "FoodPriceForecast/1.0"
+class PredictionRequest(BaseModel):
+    commodity: str
+    horizon: StrictInt
 
-    def _send(self, status: int, body: bytes, content_type: str) -> None:
-        self.send_response(status)
-        self.send_header("Content-Type", content_type)
-        self.send_header("Content-Length", str(len(body)))
-        self.send_header("Cache-Control", "no-store")
-        self.end_headers()
-        self.wfile.write(body)
 
-    def _json(self, status: int, payload: dict) -> None:
-        self._send(status, json.dumps(payload, ensure_ascii=False).encode("utf-8"), "application/json; charset=utf-8")
+@lru_cache(maxsize=1)
+def _artifact() -> dict:
+    return load_artifact(ARTIFACT)
 
-    def do_GET(self) -> None:  # noqa: N802
-        route = urlparse(self.path).path
-        if route == "/":
-            path, mime = WEB / "index.html", "text/html; charset=utf-8"
-        elif route == "/app.js":
-            path, mime = WEB / "app.js", "text/javascript; charset=utf-8"
-        elif route == "/style.css":
-            path, mime = WEB / "style.css", "text/css; charset=utf-8"
-        elif route == "/api/meta":
-            try:
-                artifact = load_artifact(ARTIFACT)
-            except (FileNotFoundError, RuntimeError) as exc:
-                return self._json(503, {"error": str(exc)})
-            return self._json(200, {
-                "commodities": artifact["commodities"],
-                "last_data_date": artifact["last_data_date"],
-                "max_horizon": artifact["max_horizon"],
-                "calendar": artifact["calendar"],
-                "caveat": artifact["caveat"],
-            })
-        else:
-            return self._json(404, {"error": "Rute tidak ditemukan."})
-        if not path.is_file():
-            return self._json(404, {"error": "File antarmuka tidak ditemukan."})
-        self._send(200, path.read_bytes(), mime)
 
-    def do_POST(self) -> None:  # noqa: N802
-        if urlparse(self.path).path != "/api/predict":
-            return self._json(404, {"error": "Rute tidak ditemukan."})
-        try:
-            length = int(self.headers.get("Content-Length", "0"))
-            if length <= 0 or length > 4096:
-                raise PredictionError("Isi permintaan kosong atau terlalu besar.")
-            payload = json.loads(self.rfile.read(length))
-            if not isinstance(payload, dict):
-                raise PredictionError("Format permintaan tidak valid.")
-            artifact = load_artifact(ARTIFACT)
-            result = predict(artifact, payload.get("commodity"), payload.get("horizon"))
-            self._json(200, result)
-        except PredictionError as exc:
-            self._json(400, {"error": str(exc)})
-        except (json.JSONDecodeError, UnicodeDecodeError, TypeError) as exc:
-            self._json(400, {"error": f"Permintaan tidak valid: {exc}"})
-        except FileNotFoundError as exc:
-            self._json(503, {"error": str(exc)})
-        except Exception as exc:  # keep internals in server logs, not the response
-            self.log_error("Prediction failure: %s", exc)
-            self._json(500, {"error": "Prediksi gagal. Periksa log server."})
+@app.exception_handler(HTTPException)
+async def http_error_response(_: Request, exc: HTTPException) -> JSONResponse:
+    return JSONResponse(status_code=exc.status_code, content={"error": str(exc.detail)})
 
-    def log_message(self, fmt: str, *args) -> None:
-        print("%s - %s" % (self.address_string(), fmt % args))
+
+@app.exception_handler(RequestValidationError)
+async def request_validation_response(_: Request, __: RequestValidationError) -> JSONResponse:
+    return JSONResponse(status_code=400, content={"error": "Format permintaan tidak valid."})
+
+
+@app.get("/", include_in_schema=False)
+def legacy_home() -> FileResponse:
+    return FileResponse(WEB / "index.html")
+
+
+@app.get("/app.js", include_in_schema=False)
+def legacy_app_script() -> FileResponse:
+    return FileResponse(WEB / "app.js", media_type="text/javascript")
+
+
+@app.get("/style.css", include_in_schema=False)
+def legacy_stylesheet() -> FileResponse:
+    return FileResponse(WEB / "style.css", media_type="text/css")
+
+
+@app.get("/health")
+def health() -> dict[str, str]:
+    return {"status": "ok"}
+
+
+@app.get("/api/meta")
+def metadata() -> dict:
+    try:
+        artifact = _artifact()
+    except (FileNotFoundError, RuntimeError) as exc:
+        raise HTTPException(status_code=503, detail=str(exc)) from exc
+    return {
+        "commodities": artifact["commodities"],
+        "last_data_date": artifact["last_data_date"],
+        "max_horizon": None,
+        "calibrated_interval_max_horizon": max(
+            (int(h) for values in artifact.get("calibration_q", {}).values() for h in values),
+            default=0,
+        ),
+        "recursive_backtest_max_horizon": 365,
+        "alpha": artifact.get("alpha", 0.10),
+        "calendar": artifact["calendar"],
+        "strategy_by_commodity": artifact.get("strategy_by_commodity", {}),
+        "arima_convergence": artifact.get("arima_convergence", {}),
+        "caveat": artifact["caveat"],
+    }
+
+
+@app.post("/api/predict")
+def forecast(payload: PredictionRequest) -> dict:
+    try:
+        return predict(_artifact(), payload.commodity, payload.horizon)
+    except PredictionError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+    except (FileNotFoundError, RuntimeError) as exc:
+        raise HTTPException(status_code=503, detail=str(exc)) from exc
+    except Exception as exc:  # keep internal model details in server logs
+        logger.exception("Prediction failed")
+        raise HTTPException(status_code=500, detail="Prediksi gagal. Periksa log server.") from exc
 
 
 def main() -> None:
     host = os.environ.get("FOOD_PRICE_HOST", "127.0.0.1")
     port = int(os.environ.get("FOOD_PRICE_PORT", "8000"))
-    server = ThreadingHTTPServer((host, port), Handler)
-    print(f"Food price forecast app: http://{host}:{port}")
-    try:
-        server.serve_forever()
-    except KeyboardInterrupt:
-        print("Stopping server")
-    finally:
-        server.server_close()
+    uvicorn.run(app, host=host, port=port, log_level="info")
 
 
 if __name__ == "__main__":

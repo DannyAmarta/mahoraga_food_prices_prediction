@@ -41,3 +41,9 @@ references/*
 !references/VERIFIKASI_TANGGAL.md
 
 .git-sha256-backup/
+
+DESIGN(DO NOT CHANGE)
+
+frontend/node_modules/
+frontend/dist/
+.venv/

@@ -1,0 +1,301 @@
+import { useEffect, useRef, useState } from "react";
+import { gsap } from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { useGSAP } from "@gsap/react";
+import ForecastPanel from "./components/ForecastPanel.jsx";
+import ResearchMap from "./components/ResearchMap.jsx";
+import SiteFooter from "./components/SiteFooter.jsx";
+import { usePageMotion } from "./motion/usePageMotion.js";
+
+gsap.registerPlugin(ScrollTrigger, useGSAP);
+
+const formatDate = (value) => {
+  if (!value) return "—";
+  return new Intl.DateTimeFormat("id-ID", { day: "numeric", month: "long", year: "numeric" })
+    .format(new Date(`${value}T00:00:00`));
+};
+const formatShortDate = (value) => {
+  if (!value) return "—";
+  return new Intl.DateTimeFormat("id-ID", { day: "numeric", month: "short", year: "numeric" })
+    .format(new Date(`${value}T00:00:00`));
+};
+
+const formatMoney = (value) => new Intl.NumberFormat("id-ID", { maximumFractionDigits: 0 }).format(value);
+
+export default function App() {
+  const pageRef = useRef(null);
+  const [meta, setMeta] = useState(null);
+  const [heroVideoReady, setHeroVideoReady] = useState(false);
+  const [metaError, setMetaError] = useState("");
+  const [commodity, setCommodity] = useState("");
+  const [horizon, setHorizon] = useState(5);
+  const [forecast, setForecast] = useState(null);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState("");
+
+  usePageMotion(pageRef);
+
+  useGSAP(() => {
+    const activeChoice = pageRef.current?.querySelector(".horizon-choice[aria-pressed='true']");
+    if (activeChoice) gsap.fromTo(activeChoice, { scale: 0.78, rotate: -9 }, { scale: 1, rotate: 0, duration: 0.42, ease: "back.out(2.4)" });
+  }, { scope: pageRef, dependencies: [horizon] });
+
+  useEffect(() => {
+    let active = true;
+    fetch("/api/meta")
+      .then(async (response) => {
+        const raw = await response.text();
+        let body = null;
+        try { body = raw ? JSON.parse(raw) : null; } catch { /* handled as an unavailable API response below */ }
+        if (!response.ok) throw new Error(body?.error || `Backend model belum merespons (HTTP ${response.status}).`);
+        if (!body) throw new Error("Backend model mengirim respons kosong.");
+        return body;
+      })
+      .then((body) => {
+        if (!active) return;
+        setMeta(body);
+        const firstCommodity = Object.keys(body.commodities)[0];
+        setCommodity(firstCommodity || "");
+        setHorizon(5);
+        requestAnimationFrame(() => ScrollTrigger.refresh());
+      })
+      .catch((cause) => active && setMetaError(cause.message));
+    return () => { active = false; };
+  }, []);
+
+  const requestForecast = async (event) => {
+    event?.preventDefault();
+    if (!commodity) return;
+    setLoading(true);
+    setError("");
+    setForecast(null);
+    try {
+      const response = await fetch("/api/predict", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ commodity, horizon: Number(horizon) }),
+      });
+      const raw = await response.text();
+      let body = null;
+      try { body = raw ? JSON.parse(raw) : null; } catch { /* show a clear API status instead of a JSON parser error */ }
+      if (!response.ok) throw new Error(body?.error || `Backend model belum merespons (HTTP ${response.status}).`);
+      if (!body) throw new Error("Backend model mengirim respons prediksi kosong.");
+      setForecast(body);
+      requestAnimationFrame(() => document.getElementById("joblib")?.scrollIntoView({ behavior: "smooth", block: "start" }));
+    } catch (cause) {
+      setError(cause.message);
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  const changeCommodity = (nextCommodity) => {
+    setCommodity(nextCommodity);
+    setForecast(null);
+    setError("");
+  };
+
+  const changeHorizon = (nextHorizon) => {
+    setHorizon(nextHorizon);
+    setForecast(null);
+    setError("");
+  };
+
+  const chosenName = meta?.commodities?.[commodity] || "Komoditas";
+  const selectedStrategy = meta?.strategy_by_commodity?.[chosenName] || "Menunggu metadata model";
+  const point = forecast?.price_point_rupiah_per_kg;
+
+  return (
+    <div ref={pageRef} className="overflow-x-clip bg-paper text-ink selection:bg-lime selection:text-forest">
+      <div className="intro-curtain" data-intro-curtain aria-hidden="true">
+        <span className="font-editorial text-5xl italic">Ruang Pangan</span>
+        <span className="mt-3 text-[10px] uppercase tracking-[.35em]">membaca arah harga</span>
+      </div>
+
+      <header className="site-nav fixed inset-x-0 top-0 z-40 flex items-center justify-between px-5 py-4 text-ink md:px-10" data-nav>
+        <a href="#atas" className="group flex items-center gap-3" aria-label="Ruang Pangan, ke awal halaman">
+          <span className="grid size-9 place-items-center rounded-full border border-ink/25 font-editorial text-lg">R</span>
+          <span className="text-[11px] font-semibold uppercase tracking-[.18em]">Ruang Pangan</span>
+        </a>
+        <nav className="hidden items-center gap-8 text-[11px] uppercase tracking-[.16em] md:flex" aria-label="Navigasi halaman">
+          <a className="nav-link" href="#hasil-horizon">Temuan</a>
+          <a className="nav-link" href="#peta">Peta</a>
+          <a className="nav-link" href="#joblib">Prediksi</a>
+        </nav>
+        <a href="#joblib" className="nav-cta rounded-full border border-ink/25 px-4 py-2 text-[11px]">Jelajahi model <span aria-hidden="true">↗</span></a>
+      </header>
+
+      <main id="atas">
+        <section className="hero relative isolate flex min-h-[760px] items-center overflow-hidden bg-paper text-ink md:min-h-[100svh]" data-hero>
+          <div className="hero-media absolute inset-0 z-0" data-hero-media>
+            <video className="hero-video relative z-0 size-full object-cover" autoPlay muted loop playsInline poster="/assets/hero-valley.jpg" aria-hidden="true" onTimeUpdate={(event) => { if (event.currentTarget.currentTime > 1.5) setHeroVideoReady(true); }} onError={() => setHeroVideoReady(false)}>
+              <source src="https://framerusercontent.com/assets/cjmphipBPztybhHxWvQnnaRBK4.mp4" type="video/mp4" />
+            </video>
+            <img src="/assets/hero-valley.jpg" alt="" className={`hero-image absolute inset-0 z-10 size-full object-cover ${heroVideoReady ? "is-video-ready" : ""}`} aria-hidden="true" />
+            <div className="absolute inset-0 z-20 bg-paper/55" />
+            <div className="hero-shade absolute inset-0 z-30" />
+          </div>
+          <div className="hero-grain pointer-events-none absolute inset-0 z-[1] opacity-[.06]" />
+            <div className="relative z-10 mx-auto w-full max-w-[1440px] px-5 pb-16 pt-32 text-center md:px-10 md:pb-20 md:pt-36" data-hero-content>
+            <div className="mb-7 flex items-center justify-center gap-3 text-[10px] uppercase tracking-[.28em] text-forest/70" data-hero-kicker>
+              <span className="size-2 rounded-full bg-forest/70" />
+              Catatan harga pangan · Indonesia
+            </div>
+            <h1 className="hero-title mx-auto max-w-[1100px] font-editorial text-[clamp(3.35rem,9vw,9.6rem)] leading-[.86] tracking-[-.055em]" data-hero-title>
+              <span className="hero-line block">Harga bergerak,</span>
+              <span className="hero-line block">baca arahnya<span className="text-forest/60 italic">.</span></span>
+            </h1>
+            <p className="mx-auto mt-7 max-w-[620px] text-sm leading-6 text-ink/70 md:text-base">Pantau riwayat harga pangan dan baca proyeksi jangka pendek dari data PIHPS.</p>
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-3" data-hero-bottom>
+              <a href="#hasil-horizon" className="hero-primary rounded-full bg-forest px-6 py-3 text-xs font-semibold text-white">Mulai dari temuan <span className="ml-3">↗</span></a>
+              <a href="#joblib" className="hero-secondary rounded-full border border-ink/20 bg-paper/65 px-6 py-3 text-xs">Coba proyeksi <span className="ml-3">↓</span></a>
+            </div>
+            <div className="hero-stats mx-auto mt-14 grid max-w-[1040px] grid-cols-3 rounded-2xl border border-white/75 bg-paper/90 px-2 py-5 shadow-[0_16px_60px_rgba(50,54,38,.12)] backdrop-blur-md md:mt-16 md:px-8 md:py-6" data-hero-bottom>
+              <div className="px-2 md:px-5"><strong className="block font-editorial text-2xl font-normal leading-none md:text-4xl">{meta ? Object.keys(meta.commodities).length : "—"}</strong><span className="mt-2 block text-[8px] uppercase tracking-[.13em] text-ink/55 md:text-[10px]">Komoditas</span></div>
+              <div className="border-x border-ink/15 px-2 md:px-5"><strong className="block font-editorial text-2xl font-normal leading-none md:text-4xl">1–N</strong><span className="mt-2 block text-[8px] uppercase tracking-[.13em] text-ink/55 md:text-[10px]">Hari proyeksi</span></div>
+              <div className="px-2 md:px-5"><strong className="block whitespace-nowrap font-editorial text-sm font-normal leading-none md:text-3xl">{meta ? formatShortDate(meta.last_data_date) : "Memuat…"}</strong><span className="mt-2 block text-[8px] uppercase tracking-[.13em] text-ink/55 md:text-[10px]">Data terakhir</span></div>
+            </div>
+            {metaError && <p className="mt-4 text-xs text-ink/65">Joblib belum tersambung: {metaError}</p>}
+          </div>
+          <div className="hero-index absolute right-5 top-1/2 z-10 hidden -translate-y-1/2 rotate-90 text-[9px] uppercase tracking-[.3em] text-forest/55 md:block">01 · Amati pergerakan</div>
+        </section>
+
+        <section id="hasil-horizon" className="bg-[#f7f6f0]">
+          <ResearchMap />
+        </section>
+        <section className="transition-section relative isolate min-h-[100svh] overflow-hidden bg-paper" data-image-transition>
+          <div className="transition-photo absolute inset-0" data-transition-photo>
+            <img src="/assets/field-harvest.jpg" alt="Lahan pertanian dan hasil panen" className="size-full object-cover" loading="lazy" />
+            <div className="absolute inset-0 bg-paper/35" />
+          </div>
+          <div className="transition-wash absolute inset-0 z-[1] bg-paper" data-transition-wash aria-hidden="true" />
+          <div className="relative z-10 mx-auto flex min-h-[620px] max-w-[1440px] flex-col justify-between px-5 py-8 text-ink md:min-h-[800px] md:px-10 md:py-12">
+            <div className="flex justify-between text-[10px] uppercase tracking-[.22em] text-ink/65" data-transition-content><span>Antara peta dan peristiwa</span><span>PIHPS · Indonesia</span></div>
+            <div className="max-w-5xl" data-transition-content>
+              <p className="eyebrow text-forest">Harga adalah cerita yang bergerak</p>
+              <h2 className="font-editorial text-[clamp(3rem,8vw,8rem)] leading-[.88] tracking-[-.05em]">Bukan sekadar<br /><em className="pl-[9vw]">angka di pasar.</em></h2>
+            </div>
+            <div className="flex flex-col justify-between gap-5 border-t border-ink/35 pt-5 text-sm md:flex-row md:items-end" data-transition-content>
+              <p className="max-w-lg leading-6 text-ink/75">Kami menyusun catatan harga harian menjadi konteks yang lebih mudah dibaca: apa yang sudah terjadi, dan apa yang mungkin menyusul.</p>
+              <a href="#konteks" className="w-fit border-b border-forest pb-1 text-xs uppercase tracking-[.15em]">Lihat jejak peristiwa <span className="ml-3 text-forest">↓</span></a>
+            </div>
+          </div>
+        </section>
+
+        <section id="konteks" className="bg-[#f7f6f0] px-5 py-24 md:px-10 md:py-36">
+          <div className="mx-auto max-w-[1440px]">
+            <div className="grid gap-10 md:grid-cols-[1fr_.55fr] md:items-end" data-reveal>
+              <div><p className="eyebrow">03 — Harga melewati banyak musim</p><h2 className="font-editorial text-[clamp(2.8rem,6vw,6.4rem)] leading-[.92] tracking-[-.05em]">Pasar bergerak<br /><em className="text-forest/55">bersama peristiwa.</em></h2></div>
+              <p className="max-w-md pb-2 text-sm leading-6 text-ink/65">Eksperimen interval juga membaca periode-periode khusus secara terpisah. Ini cara melihat kapan ketidakpastian berubah—bukan klaim bahwa satu peristiwa sendirian menyebabkan perubahan harga.</p>
+            </div>
+            <div className="event-ribbon mt-14 grid gap-px overflow-hidden rounded-[1.6rem] bg-ink/10 md:grid-cols-5" data-event-ribbon>
+              {[
+                ["2020", "Pandemi", "Mar – Agu 2020", "COVID-19"],
+                ["2021—22", "Krisis minyak goreng", "Nov 2021 – Jul 2022", "Krisis migor + HET"],
+                ["2022", "Perubahan BBM", "Sep – Des 2022", "Kenaikan BBM"],
+                ["2023—24", "El Niño", "Jul 2023 – Apr 2024", "El Nino"],
+                ["Setiap tahun", "Ramadan—Lebaran", "± 2 minggu", "Ramadan-Lebaran"],
+              ].map(([date, title, period, event], index) => (
+                <article key={event} className="event-card flex min-h-52 flex-col justify-between bg-[#e9ede4] p-5 md:min-h-64 md:p-6">
+                  <span className="font-editorial text-2xl italic text-forest/65">{date}</span><div><h3 className="font-editorial text-xl leading-tight md:text-2xl">{title}</h3><p className="mt-2 text-[10px] uppercase tracking-[.13em] text-ink/50">{period}</p></div><span className="event-index border-t border-ink/15 pt-3 text-[9px] uppercase tracking-[.15em] text-ink/40">Jendela {String(index + 1).padStart(2, "0")}</span>
+              </article>
+              ))}
+            </div>
+            <p className="mt-5 max-w-3xl text-[10px] leading-5 text-ink/50">Notebook evaluasi membandingkan coverage dan skor interval pada jendela peristiwa serta periode tenang. Nilainya bergantung pada komoditas, model, dan metode interval; tidak diringkas menjadi satu angka universal.</p>
+          </div>
+        </section>
+
+        <section id="metode" className="bg-[#f7f6f0] px-5 py-24 md:px-10 md:py-36">
+          <div className="mx-auto max-w-[1440px]">
+            <div className="grid gap-10 md:grid-cols-[.72fr_1.28fr]">
+              <div className="method-heading" data-reveal><p className="eyebrow">04 — Transparansi</p><h2 className="font-editorial text-[clamp(2.7rem,5.8vw,6.3rem)] leading-[.92] tracking-[-.05em]">Dari data<br />menuju <em>arah.</em></h2></div>
+              <div className="method-track" data-method-track>
+                {[
+                  ["01", "Pilih komoditas", "Setiap komoditas memakai strategi yang dipilih dari hasil pengembangan notebook 09–10."],
+                  ["02", "Tentukan horizon", "Horizon 5 menjalankan prediksi satu hari berurutan lima kali; tiap harga proyeksi menjadi input langkah berikutnya. Kalender melewati akhir pekan, belum hari libur nasional."],
+                  ["03", "Baca jalur dan rentang", "Jalur menampilkan harga proyeksi tiap hari; interval nominal 90% hanya ditampilkan pada tanggal sasaran. Coverage aktual dapat berbeda dari level nominal."],
+                ].map(([number, title, copy]) => (
+                  <article key={number} className="method-row grid grid-cols-[3.5rem_1fr] gap-4 border-t border-ink/20 py-7 md:grid-cols-[5rem_1fr_1fr] md:gap-8" data-method-row>
+                    <span className="font-editorial text-xl text-forest/50">{number}</span><h3 className="font-editorial text-3xl tracking-[-.03em] md:text-4xl">{title}</h3><p className="col-start-2 max-w-sm text-sm leading-6 text-ink/60 md:col-start-3">{copy}</p>
+                  </article>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="cakupan" className="bg-[#e8ebdf] px-5 py-24 text-ink md:px-10 md:py-32">
+          <div className="mx-auto max-w-[1440px]">
+            <div className="grid gap-10 border-b border-ink/20 pb-12 md:grid-cols-[1fr_.6fr] md:items-end" data-reveal>
+              <div><p className="eyebrow text-forest">05 — Strategi dalam Joblib final</p><h2 className="font-editorial text-[clamp(3rem,7vw,7.4rem)] leading-[.9] tracking-[-.05em]">Lima bahan.<br /><em className="text-forest/65">Pilihan modelnya.</em></h2></div>
+              <div className="md:pb-2"><p className="max-w-sm text-sm leading-6 text-ink/65">Notebook 10 memilih strategi per komoditas pada data development sebelum 1 Januari 2024; holdout dipakai terpisah untuk pemeriksaan. Snapshot data: {meta ? formatDate(meta.last_data_date) : "memuat…"}.</p><div className="mt-7 flex items-baseline gap-3"><span className="coverage-number font-editorial text-6xl text-forest">{meta ? Object.keys(meta.commodities).length : "—"}</span><span className="text-xs uppercase tracking-[.2em] text-ink/55">komoditas</span><span className="mx-3 h-8 w-px bg-ink/25" /><span className="coverage-number font-editorial text-6xl text-forest">1–N</span><span className="text-xs uppercase tracking-[.2em] text-ink/55">hari kerja</span></div></div>
+            </div>
+            <div className="commodity-grid grid gap-px overflow-hidden rounded-2xl border border-forest/15 bg-forest/15 sm:grid-cols-2 lg:grid-cols-5" data-commodity-grid>
+              {Object.entries(meta?.commodities || {}).map(([commodityId, name], index) => {
+                const modelName = meta?.strategy_by_commodity?.[name] || "Strategi tidak tercatat";
+                const arimaConverged = meta?.arima_convergence?.[name];
+                return (
+                  <button key={commodityId} type="button" onClick={() => { changeCommodity(commodityId); document.getElementById("joblib")?.scrollIntoView({ behavior: "smooth" }); }} className="commodity-tile group flex min-h-48 flex-col justify-between bg-[#f3f1e9] p-5 text-left transition-colors hover:bg-[#dde4d4]">
+                    <span className="font-editorial text-lg text-forest/60">0{index + 1}</span><span className="font-editorial text-xl leading-tight text-ink md:text-2xl">{name}</span><span className="mt-5 border-t border-ink/10 pt-3 text-[9px] uppercase tracking-[.12em] text-ink/50">Model joblib</span><strong className="font-editorial text-lg font-normal leading-tight text-forest">{modelName}</strong>{modelName === "ARIMA" && <span className="text-[9px] text-ink/45">Fit final {arimaConverged === true ? "konvergen" : arimaConverged === false ? "perlu ditinjau" : "status tidak tersedia"}</span>}<span className="self-end translate-y-1 text-lg text-forest opacity-0 transition-all group-hover:translate-y-0 group-hover:opacity-100">↗</span>
+                  </button>
+                );
+              })}
+              {!meta && <div className="col-span-full p-8 text-sm text-ink/60">Daftar komoditas dan strategi muncul setelah backend memuat Joblib final.</div>}
+            </div>
+            <p className="mt-6 text-[10px] leading-5 text-ink/55">Rentang nominal {meta ? `${Math.round((1 - meta.alpha) * 100)}%` : "90%"} hanya terkalibrasi untuk horizon 1–5 hari; coverage aktual dapat berbeda. Proyeksi di atas 5 hari menampilkan jalur titik, tanpa interval tervalidasi. Kalender menghitung Senin–Jumat dan belum mengecualikan hari libur nasional.</p>
+          </div>
+        </section>
+
+        <section className="px-5 py-24 md:px-10 md:py-36" id="joblib">
+          <div className="mx-auto max-w-[1440px]">
+            <div className="section-intro grid gap-10 md:grid-cols-[1fr_.55fr] md:items-end" data-reveal>
+              <div><p className="eyebrow">06 — Prediksi langsung dari Joblib</p><h2 className="section-title font-editorial text-[clamp(2.8rem,6.3vw,6.8rem)] leading-[.92] tracking-[-.045em]">Bawa satu<br /><em className="text-forest/55">keingintahuan.</em></h2></div>
+              <p className="max-w-md pb-2 text-sm leading-6 text-ink/65">Pilih satu dari lima komoditas dan masukkan horizon berapa pun. Model menghitung harga satu hari demi satu hari; horizon riset 1/5/20 hari di atas berasal dari eksperimen notebook yang berbeda.</p>
+            </div>
+
+            <div className="forecast-layout mt-14 grid items-start gap-5 xl:grid-cols-[.62fr_1.38fr]" data-reveal>
+              <form onSubmit={requestForecast} className="forecast-controls flex h-fit flex-col gap-12 rounded-[1.7rem] bg-forest p-6 text-white md:p-8">
+                <div>
+                  <span className="text-[10px] uppercase tracking-[.22em] text-white/55">Atur pembacaan</span>
+                  <label htmlFor="commodity" className="mt-9 block text-xs text-white/65">Komoditas</label>
+                  <select id="commodity" value={commodity} onChange={(event) => changeCommodity(event.target.value)} disabled={!meta} className="mt-2 w-full appearance-none border-b border-white/35 bg-transparent py-3 font-editorial text-2xl outline-none focus:border-lime disabled:opacity-50">
+                    {Object.entries(meta?.commodities || {}).map(([id, name]) => <option className="bg-forest" key={id} value={id}>{name}</option>)}
+                    {!meta && <option value="">Menunggu API…</option>}
+                  </select>
+                  <label htmlFor="horizon-days" className="mt-8 block text-xs text-white/65">Jarak proyeksi</label>
+                  <div className="mt-3 flex flex-wrap items-center gap-2" id="horizon">
+                    {[1, 5, 20].map((days) => <button type="button" onClick={() => changeHorizon(days)} key={days} className={`horizon-choice grid size-9 place-items-center rounded-full border text-[11px] ${horizon === days ? "border-lime bg-lime text-forest" : "border-white/30 text-white"}`} aria-pressed={horizon === days}>{days}</button>)}
+                    <span className="px-1 text-[11px] text-white/60">atau</span>
+                    <input id="horizon-days" type="number" min="1" step="1" required value={horizon} onChange={(event) => changeHorizon(event.target.value === "" ? "" : Number(event.target.value))} className="w-24 rounded-xl border border-white/35 bg-white/10 px-3 py-2 text-lg text-white outline-none focus:border-lime" />
+                    <span className="text-[11px] text-white/60">hari kerja</span>
+                  </div>
+                </div>
+                <div className="mt-12">
+                  <button type="submit" disabled={!meta || loading || !Number.isSafeInteger(Number(horizon)) || Number(horizon) < 1} className="forecast-submit group flex w-full items-center justify-between rounded-full bg-lime px-5 py-4 text-sm font-semibold text-forest transition-transform hover:scale-[1.02] disabled:cursor-wait disabled:opacity-60">
+                    <span>{loading ? "Sedang membaca…" : "Lihat proyeksi"}</span><span className="text-lg transition-transform group-hover:translate-x-1">↗</span>
+                  </button>
+                  <p className="mt-4 text-[10px] leading-5 text-white/50">Prediksi dihitung rekursif satu langkah per hari kerja. Interval nominal 90% hanya tersedia sampai 5 hari; kalender belum mengecualikan hari libur nasional.</p>
+                  {error && <p role="alert" className="mt-3 text-xs text-[#ffd2be]">{error}</p>}
+                  {!error && metaError && <p className="mt-3 text-xs text-[#ffd2be]">Backend lokal belum tersambung; prediksi Joblib belum tersedia.</p>}
+                </div>
+              </form>
+
+              <ForecastPanel forecast={forecast} loading={loading} commodityName={chosenName} modelName={forecast?.selected_model || selectedStrategy} horizon={horizon} intervalLevel={1 - (meta?.alpha ?? 0.1)} formatMoney={formatMoney} formatDate={formatDate} />
+            </div>
+          </div>
+        </section>
+
+        <section className="closing-section relative overflow-hidden px-5 py-28 md:px-10 md:py-40" data-closing>
+          <div className="closing-orbit absolute -right-24 -top-20 size-[32rem] rounded-full border border-forest/10 md:right-10 md:top-0" />
+          <div className="relative mx-auto max-w-[1440px]" data-reveal>
+            <p className="eyebrow">Akhir catatan · awal pembacaanmu</p>
+            <h2 className="max-w-5xl font-editorial text-[clamp(3.3rem,8vw,8rem)] leading-[.88] tracking-[-.055em]">Lihat perubahan.<br /><em className="pl-[8vw] text-forest/55">Baca kemungkinan.</em></h2>
+            <a href="#joblib" className="closing-button mt-10 inline-flex items-center gap-6 rounded-full bg-forest px-7 py-4 text-sm text-white transition-colors hover:bg-[#315941]">Pilih komoditas <span className="text-lime">↗</span></a>
+          </div>
+          {point && <p className="absolute bottom-8 right-8 hidden text-right text-[10px] uppercase tracking-[.16em] text-ink/50 md:block">Pembacaan terakhir<br /><span className="font-editorial text-xl normal-case tracking-normal text-ink">{chosenName} · Rp {formatMoney(point)}/kg</span></p>}
+        </section>
+      </main>
+      <SiteFooter lastDataDate={meta?.last_data_date} formatDate={formatDate} />
+    </div>
+  );
+}
