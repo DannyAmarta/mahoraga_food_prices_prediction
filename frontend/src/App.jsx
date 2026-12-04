@@ -4,6 +4,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import ForecastPanel from "./components/ForecastPanel.jsx";
 import ResearchMap from "./components/ResearchMap.jsx";
+import PriceHistorySection from "./components/PriceHistorySection.jsx";
 import SiteFooter from "./components/SiteFooter.jsx";
 import { usePageMotion } from "./motion/usePageMotion.js";
 
@@ -44,6 +45,8 @@ const eventSpatialType = [
 export default function App() {
   const pageRef = useRef(null);
   const [meta, setMeta] = useState(null);
+  const [selectedProvince, setSelectedProvince] = useState("DKI Jakarta");
+  const [mapCommodityId, setMapCommodityId] = useState("com_3");
   const [heroVideoReady, setHeroVideoReady] = useState(false);
   const [metaError, setMetaError] = useState("");
   const [commodity, setCommodity] = useState("");
@@ -180,7 +183,7 @@ export default function App() {
         </section>
 
         <section id="hasil-horizon" className="relative bg-gradient-to-b from-paper via-[#f7f6f0] to-[#f7f6f0]">
-          <ResearchMap />
+          <ResearchMap province={selectedProvince} onProvinceChange={setSelectedProvince} activeCommodityId={mapCommodityId} onCommodityChange={setMapCommodityId} />
         </section>
         <section className="transition-section relative isolate overflow-hidden bg-paper" data-image-transition>
           <div className="transition-copy-wrap relative z-10 mx-auto flex min-h-[100svh] max-w-[1440px] items-center px-5 py-20 text-ink md:px-10 md:py-24">
@@ -314,6 +317,8 @@ export default function App() {
             </div>
           </div>
         </section>
+
+        <PriceHistorySection province={selectedProvince} activeCommodityId={mapCommodityId} />
 
         <section className="closing-section relative overflow-hidden px-5 py-28 md:px-10 md:py-40" data-closing>
           <div className="closing-orbit absolute -right-24 -top-20 size-[32rem] rounded-full border border-forest/10 md:right-10 md:top-0" />

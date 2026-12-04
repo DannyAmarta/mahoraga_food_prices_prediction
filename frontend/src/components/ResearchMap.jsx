@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { gsap } from "gsap";
 import provinceShapes from "../data/indonesiaProvinceShapes.json";
 import provincePrices from "../data/provincePriceSnapshots.json";
+import ProvinceHistoryChart from "./ProvinceHistoryChart.jsx";
 
 const horizonResults = {
   1: { model: "LightGBM-Bagging", mae: 0.6705, rmse: 1.0933, observations: "8.597" },
@@ -79,9 +80,19 @@ function OdometerPrice({ value }) {
   );
 }
 
-export default function ResearchMap() {
-  const [commodityId, setCommodityId] = useState(commodityOptions[0]?.[0] || "");
-  const [province, setProvince] = useState("DKI Jakarta");
+export default function ResearchMap({ province: selectedProvince, onProvinceChange, activeCommodityId, onCommodityChange } = {}) {
+  const [localCommodityId, setLocalCommodityId] = useState(commodityOptions[0]?.[0] || "");
+  const [localProvince, setLocalProvince] = useState("DKI Jakarta");
+  const commodityId = activeCommodityId || localCommodityId;
+  const province = selectedProvince || localProvince;
+  const changeProvince = (name) => {
+    setLocalProvince(name);
+    onProvinceChange?.(name);
+  };
+  const changeCommodity = (id) => {
+    setLocalCommodityId(id);
+    onCommodityChange?.(id);
+  };
   const [isFocused, setIsFocused] = useState(false);
   const [activeHorizon, setActiveHorizon] = useState(5);
   const mapGroupRef = useRef(null);
@@ -198,7 +209,7 @@ export default function ResearchMap() {
   };
 
   const focusProvince = (name, event) => {
-    setProvince(name);
+    changeProvince(name);
     const bounds = event.currentTarget.getBBox();
     if (!bounds.width || !bounds.height) return;
 
@@ -273,12 +284,13 @@ export default function ResearchMap() {
               </div>
             </div>
             <p className="map-data-note mt-3 max-w-3xl text-[10px] leading-5 text-ink/50" data-map-note>Warna menunjukkan harga terakhir yang tercatat. Abu-abu menandakan data lebih lama dari 90 hari atau belum tersedia; tanggal observasi provinsi dapat berbeda.</p>
+            <ProvinceHistoryChart province={province} />
           </div>
 
           <aside className="map-inspector border-t border-ink/15 pt-5 lg:sticky lg:top-24 lg:border-l lg:border-t-0 lg:pl-7 lg:pt-0" aria-live="polite" data-map-inspector>
             <label htmlFor="map-commodity" className="block text-[10px] uppercase tracking-[.16em] text-ink/50" data-inspector-label>Komoditas</label>
             <div className="relative mt-1 border-b border-ink/20">
-              <select id="map-commodity" value={commodityId} onChange={(event) => setCommodityId(event.target.value)} className="w-full appearance-none bg-transparent py-2 pr-7 font-editorial text-xl text-ink outline-none focus:border-forest">
+              <select id="map-commodity" value={commodityId} onChange={(event) => changeCommodity(event.target.value)} className="w-full appearance-none bg-transparent py-2 pr-7 font-editorial text-xl text-ink outline-none focus:border-forest">
                 {commodityOptions.map(([id, name]) => <option key={id} value={id}>{name}</option>)}
               </select>
               <span className="pointer-events-none absolute right-1 top-2 text-ink/55" aria-hidden="true">⌄</span>
