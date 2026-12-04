@@ -25,10 +25,7 @@ export function usePageMotion(pageRef) {
     const heroActions = one("[data-hero-bottom]");
     const heroStats = one(".hero-stats");
     const transition = one("[data-image-transition]");
-    const transitionPhoto = one("[data-transition-photo]");
-    const transitionWash = one("[data-transition-wash]");
-    const transitionInk = one("[data-transition-ink]");
-    const transitionContent = many("[data-transition-content]");
+    const transitionWords = many("[data-transition-word]");
     const mapVisual = one("[data-map-visual]");
     const mapIntro = one("[data-map-intro]");
     const mapKickerLine = one("[data-map-kicker-line]");
@@ -55,9 +52,17 @@ export function usePageMotion(pageRef) {
     const commodityTiles = many("[data-commodity-grid] > *");
     const eventTiles = many("[data-event-card]");
     const eventSpatialTypes = many("[data-event-spatial-type]");
+    const eventSection = one("[data-event-section]");
+    const eventIntro = one("[data-event-intro]");
+    const eventIntroKicker = one("[data-event-intro-kicker]");
+    const eventIntroLines = many("[data-event-intro-line]");
+    const eventIntroCopy = one("[data-event-intro-copy]");
     const eventStage = one("[data-event-stage]");
     const eventWorld = one("[data-event-world]");
     const eventCoda = one("[data-event-coda]");
+    const eventOutroKicker = one("[data-event-outro-kicker]");
+    const eventOutroLines = many("[data-event-outro-line]");
+    const eventOutroCopy = one("[data-event-outro-copy]");
     const eventExitWash = one("[data-event-exit-wash]");
     const eventProgress = one("[data-event-progress]");
     const eventDepthReadout = one("[data-event-depth]");
@@ -91,7 +96,6 @@ export function usePageMotion(pageRef) {
 
       if (reduced || !curtain || !hero || !heroMedia) {
         if (curtain) gsap.set(curtain, { autoAlpha: 0, display: "none", yPercent: 0 });
-        if (reduced && transitionWash) gsap.set(transitionWash, { yPercent: -101 });
         if (reduced && heroVideo && heroImage) {
           const showReducedMotionVideo = () => {
             gsap.set(heroImage, { autoAlpha: 0 });
@@ -142,12 +146,12 @@ export function usePageMotion(pageRef) {
         if (heroContent) heroExit.to(heroContent, { y: -24, autoAlpha: 0, duration: 0.4, ease: "none" }, 0.02);
         if (heroIndex) heroExit.to(heroIndex, { autoAlpha: 0, duration: 0.4, ease: "none" }, 0.02);
 
-        if (transition && transitionPhoto && transitionWash && transitionInk && transitionContent.length) {
-          const imagePassage = gsap.timeline({
+        if (transition && transitionWords.length) {
+          const textPassage = gsap.timeline({
             scrollTrigger: {
               trigger: transition,
               start: "top top",
-              end: () => `+=${Math.round(window.innerHeight * 1.05)}`,
+              end: () => `+=${Math.round(window.innerHeight * 0.95)}`,
               pin: true,
               pinSpacing: true,
               scrub: 0.65,
@@ -155,27 +159,29 @@ export function usePageMotion(pageRef) {
               invalidateOnRefresh: true,
             },
           });
-          imagePassage.fromTo(transitionPhoto, { scale: 1.06, filter: "brightness(1.08) saturate(.82)" }, { scale: 1, filter: "brightness(1) saturate(.92)", duration: 1, ease: "none" });
-          imagePassage.to(transitionWash, { yPercent: -101, duration: 1, ease: "none" }, 0);
-          imagePassage.fromTo(transitionContent, { y: 28, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.34, stagger: 0.055, ease: "none" }, 0.42);
-          imagePassage.to(transitionContent, { y: -14, autoAlpha: 0, duration: 0.2, stagger: 0.018, ease: "none" }, 0.78);
-          imagePassage.fromTo(transitionInk, { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.22, ease: "none" }, 0.78);
+          textPassage.fromTo(transitionWords, { color: "#c9c7bd" }, {
+            color: "#28271f",
+            duration: 0.32,
+            stagger: 0.012,
+            ease: "none",
+          }, 0.04);
         }
-      } else if (!reduced && transition && transitionPhoto && transitionWash && transitionInk && transitionContent.length) {
+      } else if (!reduced && transition && transitionWords.length) {
         const mobilePassage = gsap.timeline({
           scrollTrigger: {
             trigger: transition,
             start: "top bottom",
-            end: "top top",
+            end: "bottom top",
             scrub: 0.45,
             invalidateOnRefresh: true,
           },
         });
-        mobilePassage.fromTo(transitionPhoto, { scale: 1.045 }, { scale: 1, duration: 1, ease: "none" }, 0);
-        mobilePassage.fromTo(transitionWash, { yPercent: 0 }, { yPercent: -101, duration: 1, ease: "none" }, 0);
-        mobilePassage.fromTo(transitionContent, { y: 20, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.72, stagger: 0.06, ease: "none" }, 0.28);
-        mobilePassage.to(transitionContent, { y: -12, autoAlpha: 0, duration: 0.18, stagger: 0.018, ease: "none" }, 0.79);
-        mobilePassage.fromTo(transitionInk, { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.21, ease: "none" }, 0.79);
+        mobilePassage.fromTo(transitionWords, { color: "#c9c7bd" }, {
+          color: "#28271f",
+          duration: 0.28,
+          stagger: 0.012,
+          ease: "none",
+        }, 0.04);
       }
 
       revealItems.forEach((element) => {
@@ -186,6 +192,21 @@ export function usePageMotion(pageRef) {
           scrollTrigger: { trigger: element, start: "top 88%", end: "top 64%", scrub: 0.55, invalidateOnRefresh: true },
         });
       });
+
+      if (eventIntro) {
+        const introTypography = gsap.timeline({
+          scrollTrigger: { trigger: eventIntro, start: "top 88%", end: "top 38%", scrub: 0.8, invalidateOnRefresh: true },
+        });
+        if (eventIntroKicker) introTypography.fromTo(eventIntroKicker,
+          { y: 10, autoAlpha: 0, letterSpacing: ".38em" },
+          { y: 0, autoAlpha: 1, letterSpacing: ".22em", ease: "none" }, 0);
+        if (eventIntroLines.length) introTypography.fromTo(eventIntroLines,
+          { yPercent: 112, xPercent: -1.5, autoAlpha: 0 },
+          { yPercent: 0, xPercent: 0, autoAlpha: 1, stagger: 0.13, ease: "none" }, 0.12);
+        if (eventIntroCopy) introTypography.fromTo(eventIntroCopy,
+          { y: 18, autoAlpha: 0 },
+          { y: 0, autoAlpha: 1, ease: "none" }, 0.52);
+      }
 
       if (mapVisual) gsap.fromTo(mapVisual, { y: 20, autoAlpha: 0.55 }, {
         y: 0,
@@ -383,18 +404,37 @@ export function usePageMotion(pageRef) {
         scrollTrigger: { trigger: one("[data-event-ribbon]"), start: "top 88%", end: "top 54%", scrub: 0.55 },
       });
 
-      if (eventCoda) gsap.fromTo(eventCoda, { y: 28, autoAlpha: 0 }, {
-        y: 0,
-        autoAlpha: 1,
-        ease: "none",
-        scrollTrigger: { trigger: eventCoda, start: "top 88%", end: "top 58%", scrub: 0.65, invalidateOnRefresh: true },
-      });
+      if (eventCoda) {
+        const outroTypography = gsap.timeline({
+          scrollTrigger: { trigger: eventCoda, start: "top 86%", end: "top 38%", scrub: 0.9, invalidateOnRefresh: true },
+        });
+        if (eventOutroKicker) outroTypography.fromTo(eventOutroKicker,
+          { y: 10, autoAlpha: 0, letterSpacing: ".38em" },
+          { y: 0, autoAlpha: 1, letterSpacing: ".2em", ease: "none" }, 0);
+        if (eventOutroLines.length) outroTypography.fromTo(eventOutroLines,
+          { yPercent: 112, xPercent: 1.5, autoAlpha: 0 },
+          { yPercent: 0, xPercent: 0, autoAlpha: 1, stagger: 0.12, ease: "none" }, 0.12);
+        if (eventOutroCopy) outroTypography.fromTo(eventOutroCopy,
+          { x: -12, y: 8, autoAlpha: 0 },
+          { x: 0, y: 0, autoAlpha: 1, ease: "none" }, 0.58);
+      }
 
-      if (eventExitWash && !reduced) gsap.fromTo(eventExitWash, { yPercent: 100 }, {
-        yPercent: 0,
-        ease: "none",
-        scrollTrigger: { trigger: eventExitWash, start: "top bottom", end: "top top", scrub: 0.7, invalidateOnRefresh: true },
-      });
+      if (eventExitWash && eventSection) {
+        gsap.fromTo(eventExitWash, { yPercent: 100 }, {
+          yPercent: -100,
+          ease: "none",
+          scrollTrigger: {
+            trigger: eventSection,
+            start: "bottom bottom",
+            end: "bottom -70%",
+            scrub: 0.9,
+            invalidateOnRefresh: true,
+            onUpdate: (self) => {
+              eventExitWash.style.visibility = self.progress > 0 && self.progress < 1 ? "visible" : "hidden";
+            },
+          },
+        });
+      }
 
       const coverageNumbers = many(".coverage-number");
       if (coverageNumbers.length) gsap.fromTo(coverageNumbers, { y: 16, autoAlpha: 0 }, {

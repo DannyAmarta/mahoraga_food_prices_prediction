@@ -182,31 +182,25 @@ export default function App() {
         <section id="hasil-horizon" className="relative bg-gradient-to-b from-paper via-[#f7f6f0] to-[#f7f6f0]">
           <ResearchMap />
         </section>
-        <section className="transition-section relative isolate min-h-[100svh] overflow-hidden bg-paper" data-image-transition>
-          <div className="transition-photo absolute inset-0" data-transition-photo>
-            <img src="/assets/field-harvest.jpg" alt="Lahan pertanian dan hasil panen" className="size-full object-cover" loading="lazy" />
-            <div className="absolute inset-0 bg-paper/35" />
+        <section className="transition-section relative isolate overflow-hidden bg-paper" data-image-transition>
+          <div className="transition-copy-wrap relative z-10 mx-auto flex min-h-[100svh] max-w-[1440px] items-center px-5 py-20 text-ink md:px-10 md:py-24">
+            <p className="transition-copy font-editorial" aria-label="Harga pangan berubah dari hari ke hari. Catatan harga membantu kita membaca pergerakan beras, cabai, dan kebutuhan pokok di berbagai daerah.">
+              {"Harga pangan berubah dari hari ke hari. Catatan harga membantu kita membaca pergerakan beras, cabai, dan kebutuhan pokok di berbagai daerah."
+                .split(" ")
+                .map((word, index, words) => (
+                  <span className="transition-word" data-transition-word key={`${word}-${index}`}>
+                    {word}{index < words.length - 1 ? " " : ""}
+                  </span>
+                ))}
+            </p>
           </div>
-          <div className="transition-wash absolute inset-0 z-[1] bg-paper" data-transition-wash aria-hidden="true" />
-          <div className="relative z-10 mx-auto flex min-h-[620px] max-w-[1440px] flex-col justify-between px-5 py-8 text-ink md:min-h-[800px] md:px-10 md:py-12">
-            <div className="flex justify-between text-[10px] uppercase tracking-[.22em] text-ink/65" data-transition-content><span>Antara peta dan peristiwa</span><span>PIHPS · Indonesia</span></div>
-            <div className="max-w-5xl" data-transition-content>
-              <p className="eyebrow text-forest">Harga adalah cerita yang bergerak</p>
-              <h2 className="font-editorial text-[clamp(3rem,8vw,8rem)] leading-[.88] tracking-[-.05em]">Bukan sekadar<br /><em className="pl-[9vw]">angka di pasar.</em></h2>
-            </div>
-            <div className="flex flex-col justify-between gap-5 border-t border-ink/35 pt-5 text-sm md:flex-row md:items-end" data-transition-content>
-              <p className="max-w-lg leading-6 text-ink/75">Kami menyusun catatan harga harian menjadi konteks yang lebih mudah dibaca: apa yang sudah terjadi, dan apa yang mungkin menyusul.</p>
-              <a href="#konteks" className="w-fit border-b border-forest pb-1 text-xs uppercase tracking-[.15em]">Lihat jejak peristiwa <span className="ml-3 text-forest">↓</span></a>
-            </div>
-          </div>
-          <div className="transition-ink pointer-events-none absolute inset-0 z-20 bg-[#050607]" data-transition-ink aria-hidden="true" />
         </section>
 
         <section id="konteks" className="event-section relative isolate overflow-hidden bg-[#050607] px-5 py-24 text-[#f2efe7] md:px-10 md:py-36" data-event-section>
           <div className="relative z-10 mx-auto max-w-[1440px]">
-            <div className="grid gap-10 md:grid-cols-[1fr_.55fr] md:items-end" data-reveal>
-              <div><p className="eyebrow">03 — Harga melewati banyak musim</p><h2 className="font-editorial text-[clamp(2.8rem,6vw,6.4rem)] leading-[.92] tracking-[-.05em]">Pasar bergerak<br /><em className="text-white/55">bersama peristiwa.</em></h2></div>
-              <p className="max-w-md pb-2 text-sm leading-6 text-white/60">Lima jendela waktu yang dianalisis, lalu lima lensa untuk membaca hasil evaluasinya. Perbandingan ini menunjukkan konteks ketidakpastian—bukan klaim bahwa satu peristiwa sendirian menyebabkan perubahan harga.</p>
+            <div className="event-section-intro grid gap-10 md:grid-cols-[1fr_.55fr] md:items-end" data-event-intro>
+              <div><p className="eyebrow" data-event-intro-kicker>03 — Harga melewati banyak musim</p><h2 className="font-editorial text-[clamp(2.8rem,6vw,6.4rem)] leading-[.92] tracking-[-.05em]" aria-label="Pasar bergerak bersama peristiwa."><span className="event-typography-mask"><span data-event-intro-line>Pasar bergerak</span></span><span className="event-typography-mask"><em className="text-white/55"><span data-event-intro-line>bersama peristiwa.</span></em></span></h2></div>
+              <p className="max-w-md pb-2 text-sm leading-6 text-white/60" data-event-intro-copy>Lima jendela waktu yang dianalisis, lalu lima lensa untuk membaca hasil evaluasinya. Perbandingan ini menunjukkan konteks ketidakpastian—bukan klaim bahwa satu peristiwa sendirian menyebabkan perubahan harga.</p>
             </div>
             <div className="event-ribbon mt-14" data-event-ribbon>
               <div className="event-engine-stage" data-event-stage aria-label="Ruang tiga dimensi berisi jendela peristiwa dan lensa evaluasi">
@@ -229,13 +223,17 @@ export default function App() {
               </div>
             </div>
             <div className="event-section-coda mx-auto mt-24 max-w-5xl border-t border-white/20 pt-8 md:mt-36 md:pt-12" data-event-coda>
-              <p className="eyebrow text-white/45">Batas interpretasi</p>
-              <h3 className="mt-5 max-w-4xl font-editorial text-[clamp(2.8rem,7vw,7rem)] leading-[.92] tracking-[-.055em]">Peristiwa memberi konteks,<br /><em className="text-white/45">bukan kepastian sebab-akibat.</em></h3>
-              <p className="mt-8 max-w-2xl text-sm leading-6 text-white/55">Bagian ini menunjukkan jendela waktu yang diuji dan cara membaca evaluasi. Ia tidak memuat angka performa model untuk masing-masing peristiwa.</p>
+              <p className="eyebrow text-white/45" data-event-outro-kicker>Berikutnya · Cara kerja model</p>
+              <h3 className="mt-5 max-w-5xl font-editorial text-[clamp(2.8rem,6vw,6rem)] leading-[.92] tracking-[-.055em]" aria-label="Konteksnya terlihat. Kini, kita telusuri cara model membaca harga."><span className="event-typography-mask"><span data-event-outro-line>Konteksnya terlihat.</span></span><span className="event-typography-mask"><em className="text-white/55"><span data-event-outro-line>Kini, kita telusuri</span></em></span><span className="event-typography-mask"><em className="text-white/55"><span data-event-outro-line>cara model membaca</span></em></span><span className="event-typography-mask"><em className="text-white/55"><span data-event-outro-line>harga.</span></em></span></h3>
+              <p className="mt-8 max-w-2xl text-sm leading-6 text-white/55" data-event-outro-copy>Dari pilihan komoditas dan horizon hingga jalur proyeksi dan interval ketidakpastian.</p>
             </div>
           </div>
-          <div className="event-exit-wash absolute bottom-0 left-0 right-0 z-20 h-svh translate-y-full bg-paper" data-event-exit-wash aria-hidden="true" />
         </section>
+        <div className="event-wave-curtain" data-event-exit-wash aria-hidden="true">
+          <svg viewBox="0 0 1440 1000" preserveAspectRatio="none" focusable="false">
+            <path d="M0 0 C190 26 252 19 390 8 C570 -7 658 30 820 19 C1002 7 1100 -8 1252 8 C1334 17 1380 18 1440 5 L1440 1000 L0 1000 Z" fill="#f7f6f0" />
+          </svg>
+        </div>
 
         <section id="metode" className="bg-[#f7f6f0] px-5 py-24 md:px-10 md:py-36">
           <div className="mx-auto max-w-[1440px]">
