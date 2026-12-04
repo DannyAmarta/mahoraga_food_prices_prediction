@@ -22,6 +22,19 @@ const formatShortDate = (value) => {
 
 const formatMoney = (value) => new Intl.NumberFormat("id-ID", { maximumFractionDigits: 0 }).format(value);
 
+const eventCards = [
+  { kind: "window", marker: "2020", title: "Pandemi", period: "Mar – Agu 2020", index: "Jendela 01", detail: "Periode pandemi yang masuk dalam analisis jendela peristiwa." },
+  { kind: "window", marker: "2021—22", title: "Krisis minyak goreng", period: "Nov 2021 – Jul 2022", index: "Jendela 02", detail: "Periode krisis minyak goreng dan perubahan kebijakan harga eceran tertinggi." },
+  { kind: "window", marker: "2022", title: "Perubahan BBM", period: "Sep – Des 2022", index: "Jendela 03", detail: "Periode setelah perubahan harga BBM yang dicakup dalam evaluasi." },
+  { kind: "window", marker: "2023—24", title: "El Niño", period: "Jul 2023 – Apr 2024", index: "Jendela 04", detail: "Jendela El Niño yang dibandingkan sebagai periode khusus." },
+  { kind: "window", marker: "Setiap tahun", title: "Ramadan—Lebaran", period: "Sekitar ± 2 minggu", index: "Jendela 05", detail: "Jendela musiman Ramadan dan Lebaran yang dianalisis terpisah." },
+  { kind: "lens", marker: "Lensa 01", title: "Di dalam jendela peristiwa", period: "Coverage · skor interval", index: "Cara membaca", detail: "Notebook mengevaluasi coverage dan skor interval pada tanggal-tanggal dalam periode peristiwa." },
+  { kind: "lens", marker: "Lensa 02", title: "Dibandingkan dengan periode tenang", period: "Periode khusus · periode tenang", index: "Cara membaca", detail: "Hasil pada jendela peristiwa dibaca berdampingan dengan hasil pada periode yang relatif tenang." },
+  { kind: "lens", marker: "Lensa 03", title: "Coverage aktual", period: "Rentang prediksi · harga aktual", index: "Cara membaca", detail: "Coverage aktual dapat berbeda dari level nominal; rentang 90% bukan jaminan setiap harga aktual berada di dalamnya." },
+  { kind: "lens", marker: "Lensa 04", title: "Skor mengikuti metode", period: "Komoditas · model · interval", index: "Cara membaca", detail: "Nilai evaluasi berubah menurut komoditas, model, dan metode interval yang digunakan." },
+  { kind: "lens", marker: "Lensa 05", title: "Konteks, bukan sebab-akibat", period: "Pembacaan historis", index: "Batas interpretasi", detail: "Kehadiran peristiwa dalam jendela analisis tidak membuktikan bahwa peristiwa itu sendirian menyebabkan perubahan harga." },
+];
+
 export default function App() {
   const pageRef = useRef(null);
   const [meta, setMeta] = useState(null);
@@ -182,26 +195,32 @@ export default function App() {
           </div>
         </section>
 
-        <section id="konteks" className="bg-[#f7f6f0] px-5 py-24 md:px-10 md:py-36">
+        <section id="konteks" className="event-section bg-[#f7f6f0] px-5 py-24 md:px-10 md:py-36" data-event-section>
           <div className="mx-auto max-w-[1440px]">
             <div className="grid gap-10 md:grid-cols-[1fr_.55fr] md:items-end" data-reveal>
               <div><p className="eyebrow">03 — Harga melewati banyak musim</p><h2 className="font-editorial text-[clamp(2.8rem,6vw,6.4rem)] leading-[.92] tracking-[-.05em]">Pasar bergerak<br /><em className="text-forest/55">bersama peristiwa.</em></h2></div>
-              <p className="max-w-md pb-2 text-sm leading-6 text-ink/65">Eksperimen interval juga membaca periode-periode khusus secara terpisah. Ini cara melihat kapan ketidakpastian berubah—bukan klaim bahwa satu peristiwa sendirian menyebabkan perubahan harga.</p>
+              <p className="max-w-md pb-2 text-sm leading-6 text-ink/65">Lima jendela waktu yang dianalisis, lalu lima lensa untuk membaca hasil evaluasinya. Perbandingan ini menunjukkan konteks ketidakpastian—bukan klaim bahwa satu peristiwa sendirian menyebabkan perubahan harga.</p>
             </div>
-            <div className="event-ribbon mt-14 grid gap-px overflow-hidden rounded-[1.6rem] bg-ink/10 md:grid-cols-5" data-event-ribbon>
-              {[
-                ["2020", "Pandemi", "Mar – Agu 2020", "COVID-19"],
-                ["2021—22", "Krisis minyak goreng", "Nov 2021 – Jul 2022", "Krisis migor + HET"],
-                ["2022", "Perubahan BBM", "Sep – Des 2022", "Kenaikan BBM"],
-                ["2023—24", "El Niño", "Jul 2023 – Apr 2024", "El Nino"],
-                ["Setiap tahun", "Ramadan—Lebaran", "± 2 minggu", "Ramadan-Lebaran"],
-              ].map(([date, title, period, event], index) => (
-                <article key={event} className="event-card flex min-h-52 flex-col justify-between bg-[#e9ede4] p-5 md:min-h-64 md:p-6">
-                  <span className="font-editorial text-2xl italic text-forest/65">{date}</span><div><h3 className="font-editorial text-xl leading-tight md:text-2xl">{title}</h3><p className="mt-2 text-[10px] uppercase tracking-[.13em] text-ink/50">{period}</p></div><span className="event-index border-t border-ink/15 pt-3 text-[9px] uppercase tracking-[.15em] text-ink/40">Jendela {String(index + 1).padStart(2, "0")}</span>
-              </article>
-              ))}
+            <div className="event-ribbon mt-14" data-event-ribbon>
+              <div className="event-engine-stage" data-event-stage aria-label="Ruang tiga dimensi berisi jendela peristiwa dan lensa evaluasi">
+                <div className="event-engine-world" data-event-world>
+                {Array.from({ length: 3 }, (_, copy) => eventCards.map((card, index) => (
+                  <article key={`${copy}-${card.kind}-${card.marker}`} className="event-card" data-event-card data-event-kind={card.kind} data-event-index={index} data-event-copy={copy} aria-hidden={copy > 0}>
+                    <div className="event-card-top"><span className="event-card-type">{card.kind === "window" ? "Peristiwa yang dianalisis" : "Lensa evaluasi"}</span><span className="event-card-number">{String(index + 1).padStart(2, "0")} / 10</span></div>
+                    <div className="event-card-main"><span className="event-card-marker">{card.marker}</span><h3 className="event-card-title">{card.title}</h3><p className="event-card-period">{card.period}</p></div>
+                    <div className="event-card-bottom"><p className="event-card-detail">{card.detail}</p><span className="event-index">{card.index}</span></div>
+                  </article>
+                ))) }
+                </div>
+                <div className="event-engine-caption" aria-hidden="true">
+                  <span>RUANG 3D · MENYUSURI KEDALAMAN</span>
+                  <span className="event-engine-readout"><span data-event-depth>KEDALAMAN 0000</span><span data-event-velocity>KECEPATAN 0.0</span><span data-event-fov>FOV 1000</span></span>
+                  <span className="event-engine-prompt">GULIR UNTUK MENYUSURI RUANG</span>
+                  <i className="event-engine-progress"><i data-event-progress /></i>
+                </div>
+              </div>
             </div>
-            <p className="mt-5 max-w-3xl text-[10px] leading-5 text-ink/50">Notebook evaluasi membandingkan coverage dan skor interval pada jendela peristiwa serta periode tenang. Nilainya bergantung pada komoditas, model, dan metode interval; tidak diringkas menjadi satu angka universal.</p>
+            <p className="event-section-note mt-5 max-w-3xl text-[10px] leading-5 text-ink/50">Kartu peristiwa menunjukkan periode yang diuji dalam evaluasi historis. Kartu lensa menjelaskan cara membaca hasil yang tersedia; bagian ini tidak memuat angka evaluasi per peristiwa.</p>
           </div>
         </section>
 

@@ -52,7 +52,13 @@ export function usePageMotion(pageRef) {
     const revealItems = many("[data-reveal]");
     const methodRows = many("[data-method-row]");
     const commodityTiles = many("[data-commodity-grid] > *");
-    const eventTiles = many("[data-event-ribbon] > *");
+    const eventTiles = many("[data-event-card]");
+    const eventStage = one("[data-event-stage]");
+    const eventWorld = one("[data-event-world]");
+    const eventProgress = one("[data-event-progress]");
+    const eventDepthReadout = one("[data-event-depth]");
+    const eventVelocityReadout = one("[data-event-velocity]");
+    const eventFovReadout = one("[data-event-fov]");
     const orbit = one(".closing-orbit");
 
     const media = gsap.matchMedia();
@@ -65,6 +71,7 @@ export function usePageMotion(pageRef) {
       let videoIsPlaying = heroVideo?.dataset.videoReady === "true" || Boolean(heroVideo && !heroVideo.paused && heroVideo.readyState >= 2);
       let introIsComplete = false;
       let videoRevealStarted = false;
+      let eventEngineCleanup;
       const revealVideo = () => {
         if (!videoIsPlaying || !introIsComplete || videoRevealStarted || !heroVideo || !heroImage) return;
         videoRevealStarted = true;
@@ -226,7 +233,104 @@ export function usePageMotion(pageRef) {
         scrollTrigger: { trigger: one("[data-commodity-grid]"), start: "top 88%", end: "top 54%", scrub: 0.55 },
       });
 
-      if (eventTiles.length) gsap.fromTo(eventTiles, { y: 24, autoAlpha: 0 }, {
+      if (eventTiles.length && eventStage && eventWorld && wide) {
+        const cardCount = eventTiles.filter((card) => card.dataset.eventCopy === "0").length;
+        const loopCount = 2;
+        const cardSpacing = 760;
+        const loopDepth = cardCount * cardSpacing;
+        const travelDistance = loopDepth * loopCount;
+        const scatter = [
+          [-0.43, -0.24], [0.25, 0.27], [-0.08, 0.06], [0.42, -0.29],
+          [-0.34, 0.31], [0.12, -0.36], [0.44, 0.19], [-0.2, 0.38],
+          [0.04, -0.16], [0.34, 0.02],
+        ];
+        const stagePerspective = gsap.quickTo(eventStage, "perspective", { duration: 0.38, ease: "power2.out" });
+        const setWorldDepth = gsap.quickSetter(eventWorld, "z", "px");
+        const setEventProgress = eventProgress ? gsap.quickSetter(eventProgress, "scaleX") : undefined;
+        const modulo = (value, divisor) => ((value % divisor) + divisor) % divisor;
+        const seeded = (value) => modulo(Math.sin(value * 12.9898 + 78.233) * 43758.5453, 1);
+        let lastReadout = "";
+        let lastHudUpdate = 0;
+        eventStage.classList.add("is-3d");
+
+        eventTiles.forEach((card) => {
+          const stageWidth = eventStage.clientWidth;
+          const stageHeight = eventStage.clientHeight;
+          const index = Number(card.dataset.eventIndex);
+          const copy = Number(card.dataset.eventCopy);
+          const staticDepth = cardSpacing * (0.5 + index) + copy * loopDepth;
+          const [scatterX, scatterY] = scatter[index % scatter.length];
+          const x = scatterX * stageWidth * 0.72;
+          const y = scatterY * stageHeight * 0.72;
+
+          gsap.set(card, {
+            xPercent: -50,
+            yPercent: -50,
+            x,
+            y,
+            z: -staticDepth,
+            rotateX: (seeded(index * 3 + 3) - 0.5) * 22,
+            rotateY: (seeded(index * 3 + 4) - 0.5) * 30,
+            rotateZ: (seeded(index * 3 + 5) - 0.5) * 12,
+          });
+        });
+
+        const renderEventSpace = (travel) => {
+          setWorldDepth(travel);
+
+          eventTiles.forEach((card) => {
+            const index = Number(card.dataset.eventIndex);
+            const copy = Number(card.dataset.eventCopy);
+            const staticDepth = cardSpacing * (0.5 + index) + copy * loopDepth;
+            const depth = staticDepth - travel;
+            if (depth > 5200) {
+              if (card.style.visibility !== "hidden") gsap.set(card, { autoAlpha: 0 });
+              return;
+            }
+            const fog = Math.exp(-Math.max(depth, 0) / 1800) * gsap.utils.clamp(0, 1, depth / 180);
+            gsap.set(card, { autoAlpha: fog });
+          });
+
+          if (setEventProgress) setEventProgress(travel / travelDistance);
+
+          const readout = `${Math.round(travel / 50)}`;
+          if (readout !== lastReadout) {
+            if (eventDepthReadout) eventDepthReadout.textContent = `KEDALAMAN ${(Number(readout) * 50).toLocaleString("id-ID")}`;
+            lastReadout = readout;
+          }
+        };
+
+        const playhead = { travel: 0 };
+        renderEventSpace(0);
+        gsap.to(playhead, {
+          travel: travelDistance,
+          ease: "none",
+          onUpdate: () => renderEventSpace(playhead.travel),
+          scrollTrigger: {
+            id: "event-space",
+            trigger: eventStage,
+            start: "top 100px",
+            end: () => `+=${travelDistance}`,
+            scrub: 0.45,
+            pin: eventStage,
+            pinSpacing: true,
+            anticipatePin: 1,
+            invalidateOnRefresh: true,
+            onUpdate: (self) => {
+              const velocity = Math.abs(self.getVelocity()) / 1000;
+              const fov = gsap.utils.clamp(840, 1000, 1000 - velocity * 12);
+              stagePerspective(fov);
+              const now = performance.now();
+              if (now - lastHudUpdate >= 100) {
+                if (eventVelocityReadout) eventVelocityReadout.textContent = `KECEPATAN ${velocity.toFixed(1)}`;
+                if (eventFovReadout) eventFovReadout.textContent = `FOV ${Math.round(fov)}`;
+                lastHudUpdate = now;
+              }
+            },
+          },
+        });
+        eventEngineCleanup = () => eventStage.classList.remove("is-3d");
+      } else if (eventTiles.length) gsap.fromTo(eventTiles, { y: 24, autoAlpha: 0 }, {
         y: 0,
         autoAlpha: 1,
         stagger: 0.07,
@@ -267,6 +371,7 @@ export function usePageMotion(pageRef) {
       if (document.readyState === "complete") requestAnimationFrame(refresh);
 
       return () => {
+        if (eventEngineCleanup) eventEngineCleanup();
         if (heroVideo) heroVideo.removeEventListener("playing", handleVideoPlaying);
         hoverHandlers.forEach(([element, enter, leave]) => {
           element.removeEventListener("mouseenter", enter);
