@@ -30,7 +30,25 @@ export function usePageMotion(pageRef) {
     const transitionContent = many("[data-transition-content]");
     const mapVisual = one("[data-map-visual]");
     const mapIntro = one("[data-map-intro]");
+    const mapKickerLine = one("[data-map-kicker-line]");
+    const mapKickerText = one("[data-map-kicker-text]");
+    const mapTitleFirst = one("[data-map-title-first]");
+    const mapTitleSecond = one("[data-map-title-second]");
+    const mapCopyLines = many("[data-map-copy-first], [data-map-copy-second]");
+    const mapLegendLabels = many("[data-map-legend-label]");
+    const mapLegendCount = one("[data-map-count]");
+    const mapPriceGradient = one("[data-map-price-gradient]");
+    const mapNote = one("[data-map-note]");
     const horizonResults = one("[data-horizon-results]");
+    const horizonKicker = one("[data-horizon-kicker]");
+    const horizonTitleFirst = one("[data-horizon-title-first]");
+    const horizonTitleSecond = one("[data-horizon-title-second]");
+    const horizonDescription = one("[data-horizon-description]");
+    const horizonLegend = one("[data-horizon-legend]");
+    const horizonGridlines = many(".horizon-gridline");
+    const horizonBars = many(".horizon-bar");
+    const horizonChartLabels = many(".horizon-chart-group text");
+    const meridianBridge = one("[data-meridian-bridge]");
     const revealItems = many("[data-reveal]");
     const methodRows = many("[data-method-row]");
     const commodityTiles = many("[data-commodity-grid] > *");
@@ -161,19 +179,35 @@ export function usePageMotion(pageRef) {
         scrollTrigger: { trigger: mapVisual, start: "top 88%", end: "top 60%", scrub: 0.55 },
       });
 
-      if (mapIntro) gsap.fromTo(mapIntro, { y: 26, autoAlpha: 0.2 }, {
-        y: 0,
-        autoAlpha: 1,
-        ease: "none",
-        scrollTrigger: { trigger: mapIntro, start: "top 92%", end: "top 62%", scrub: 0.45, invalidateOnRefresh: true },
-      });
+      if (mapIntro) {
+        const mapTypography = gsap.timeline({
+          scrollTrigger: { trigger: mapIntro, start: "top 91%", end: "top 42%", scrub: 0.7, invalidateOnRefresh: true },
+        });
+        if (mapKickerLine) mapTypography.fromTo(mapKickerLine, { scaleX: 0 }, { scaleX: 1, ease: "none" }, 0);
+        if (mapKickerText) mapTypography.fromTo(mapKickerText, { x: -14, autoAlpha: 0, letterSpacing: ".34em" }, { x: 0, autoAlpha: 1, letterSpacing: ".22em", ease: "none" }, 0.04);
+        if (mapTitleFirst) mapTypography.fromTo(mapTitleFirst, { x: "-8vw", autoAlpha: 0, letterSpacing: ".015em" }, { x: 0, autoAlpha: 1, letterSpacing: "-.05em", ease: "none" }, 0.1);
+        if (mapTitleSecond) mapTypography.fromTo(mapTitleSecond, { x: "8vw", autoAlpha: 0, letterSpacing: ".045em" }, { x: 0, autoAlpha: 1, letterSpacing: "-.025em", ease: "none" }, 0.15);
+        if (mapCopyLines.length) mapTypography.fromTo(mapCopyLines, { y: 14, autoAlpha: 0 }, { y: 0, autoAlpha: 1, stagger: 0.06, ease: "none" }, 0.48);
+        if (mapLegendLabels.length) mapTypography.fromTo(mapLegendLabels, { y: 6, autoAlpha: 0 }, { y: 0, autoAlpha: 1, stagger: 0.04, ease: "none" }, 0.72);
+        if (mapLegendCount) mapTypography.fromTo(mapLegendCount, { autoAlpha: 0 }, { autoAlpha: 1, ease: "none" }, 0.78);
+        if (mapPriceGradient) mapTypography.fromTo(mapPriceGradient, { scaleX: 0, transformOrigin: "left center" }, { scaleX: 1, ease: "none" }, 0.72);
+        if (mapNote) mapTypography.fromTo(mapNote, { y: 8, autoAlpha: 0 }, { y: 0, autoAlpha: 1, ease: "none" }, 0.82);
+      }
 
-      if (horizonResults) gsap.fromTo(horizonResults, { y: 22, autoAlpha: 0.5 }, {
-        y: 0,
-        autoAlpha: 1,
-        ease: "none",
-        scrollTrigger: { trigger: horizonResults, start: "top 88%", end: "top 62%", scrub: 0.5, invalidateOnRefresh: true },
-      });
+      if (horizonResults) {
+        const horizonEntrance = gsap.timeline({
+          scrollTrigger: { trigger: horizonResults, start: "top 90%", end: "top 40%", scrub: 0.68, invalidateOnRefresh: true },
+        });
+        if (horizonKicker) horizonEntrance.fromTo(horizonKicker, { x: -12, autoAlpha: 0, letterSpacing: ".32em" }, { x: 0, autoAlpha: 1, letterSpacing: ".22em", ease: "none" }, 0);
+        if (horizonTitleFirst) horizonEntrance.fromTo(horizonTitleFirst, { x: "-7vw", autoAlpha: 0, letterSpacing: ".01em" }, { x: 0, autoAlpha: 1, letterSpacing: "-.04em", ease: "none" }, 0.08);
+        if (horizonTitleSecond) horizonEntrance.fromTo(horizonTitleSecond, { x: "7vw", autoAlpha: 0, letterSpacing: ".05em" }, { x: 0, autoAlpha: 1, letterSpacing: "-.02em", ease: "none" }, 0.14);
+        if (horizonDescription) horizonEntrance.fromTo(horizonDescription, { y: 14, autoAlpha: 0 }, { y: 0, autoAlpha: 1, ease: "none" }, 0.36);
+        if (horizonLegend) horizonEntrance.fromTo(horizonLegend, { y: 8, autoAlpha: 0 }, { y: 0, autoAlpha: 1, ease: "none" }, 0.42);
+        if (horizonGridlines.length) horizonEntrance.fromTo(horizonGridlines, { scaleX: 0, transformOrigin: "left center" }, { scaleX: 1, stagger: 0.045, ease: "none" }, 0.46);
+        if (horizonChartLabels.length) horizonEntrance.fromTo(horizonChartLabels, { y: 8, autoAlpha: 0 }, { y: 0, autoAlpha: 1, stagger: 0.045, ease: "none" }, 0.52);
+        if (horizonBars.length) horizonEntrance.fromTo(horizonBars, { scaleY: 0, transformOrigin: "center bottom" }, { scaleY: 1, stagger: { each: 0.035, from: "start" }, ease: "none" }, 0.56);
+        if (meridianBridge) horizonEntrance.fromTo(meridianBridge, { scaleX: 0, transformOrigin: "left center" }, { scaleX: 1, ease: "none" }, 0);
+      }
 
       const methodTrack = one("[data-method-track]");
       if (methodRows.length && methodTrack) gsap.fromTo(methodRows, { x: -22, autoAlpha: 0 }, {
