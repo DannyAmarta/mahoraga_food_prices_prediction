@@ -14,7 +14,10 @@ export function usePageMotion(pageRef) {
     const curtain = one("[data-intro-curtain]");
     const hero = one("[data-hero]");
     const heroMedia = one("[data-hero-media]");
+    const heroVideo = one(".hero-video");
+    const heroImage = one(".hero-image");
     const heroContent = one("[data-hero-content]");
+    const heroIndex = one(".hero-index");
     const heroKicker = one("[data-hero-kicker]");
     const heroTitle = one("[data-hero-title]");
     const heroLines = many(".hero-line");
@@ -26,6 +29,8 @@ export function usePageMotion(pageRef) {
     const transitionWash = one("[data-transition-wash]");
     const transitionContent = many("[data-transition-content]");
     const mapVisual = one("[data-map-visual]");
+    const mapIntro = one("[data-map-intro]");
+    const horizonResults = one("[data-horizon-results]");
     const revealItems = many("[data-reveal]");
     const methodRows = many("[data-method-row]");
     const commodityTiles = many("[data-commodity-grid] > *");
@@ -39,19 +44,54 @@ export function usePageMotion(pageRef) {
     }, ({ conditions }) => {
       const reduced = conditions.reduceMotion;
       const wide = conditions.wideScreen;
+      let videoIsPlaying = heroVideo?.dataset.videoReady === "true" || Boolean(heroVideo && !heroVideo.paused && heroVideo.readyState >= 2);
+      let introIsComplete = false;
+      let videoRevealStarted = false;
+      const revealVideo = () => {
+        if (!videoIsPlaying || !introIsComplete || videoRevealStarted || !heroVideo || !heroImage) return;
+        videoRevealStarted = true;
+        gsap.timeline({ delay: 0.04 })
+          .to(heroImage, { filter: "blur(16px) brightness(1.12) saturate(.78)", scale: 1.045, duration: 0.3, ease: "power2.inOut" })
+          .to(heroImage, { autoAlpha: 0, duration: 0.44, ease: "power2.inOut" }, "+=0.08")
+          .to(heroVideo, { autoAlpha: 0.94, filter: "blur(0px)", scale: 1, duration: 0.48, ease: "power2.inOut" }, "<");
+      };
+      const handleVideoPlaying = () => {
+        videoIsPlaying = true;
+        revealVideo();
+      };
 
       if (reduced || !curtain || !hero || !heroMedia) {
         if (curtain) gsap.set(curtain, { autoAlpha: 0, display: "none", yPercent: 0 });
         if (reduced && transitionWash) gsap.set(transitionWash, { yPercent: -101 });
+        if (reduced && heroVideo && heroImage) {
+          const showReducedMotionVideo = () => {
+            gsap.set(heroImage, { autoAlpha: 0 });
+            gsap.set(heroVideo, { autoAlpha: 1, filter: "blur(0px)", scale: 1 });
+          };
+          heroVideo.addEventListener("playing", showReducedMotionVideo);
+          if (videoIsPlaying) showReducedMotionVideo();
+          return () => heroVideo.removeEventListener("playing", showReducedMotionVideo);
+        }
         return undefined;
       }
+
+      if (heroVideo) heroVideo.addEventListener("playing", handleVideoPlaying);
 
       gsap.set(curtain, { display: "flex", autoAlpha: 1, yPercent: 0 });
       const intro = gsap.timeline({
         defaults: { ease: "power3.out" },
-        onComplete: () => gsap.set(curtain, { display: "none", yPercent: 0 }),
+        onComplete: () => {
+          gsap.set(curtain, { display: "none", yPercent: 0 });
+          introIsComplete = true;
+          revealVideo();
+        },
       });
       intro.to(curtain, { yPercent: -101, duration: 0.85, delay: 0.08, ease: "power4.inOut" });
+      intro.call(() => {
+        gsap.set(curtain, { display: "none", yPercent: 0 });
+        introIsComplete = true;
+        revealVideo();
+      });
       if (heroNav) intro.fromTo(heroNav, { y: -16, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.5 }, "-=0.38");
       intro.fromTo(heroMedia, { autoAlpha: 0.72 }, { autoAlpha: 1, duration: 1.05, ease: "power2.inOut" }, "-=0.4");
       if (heroKicker) intro.fromTo(heroKicker, { y: 14, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.42 }, "-=0.62");
@@ -64,16 +104,14 @@ export function usePageMotion(pageRef) {
           scrollTrigger: {
             trigger: hero,
             start: "top top",
-            end: () => `+=${Math.round(window.innerHeight * 0.85)}`,
-            pin: true,
-            pinSpacing: true,
-            scrub: 0.65,
-            anticipatePin: 1,
+            end: "bottom top",
+            scrub: 0.55,
             invalidateOnRefresh: true,
           },
         });
-        heroExit.to(heroMedia, { scale: 1.075, yPercent: 2, ease: "none" }, 0);
-        if (heroContent) heroExit.to(heroContent, { y: -18, autoAlpha: 0.18, ease: "none" }, 0.06);
+        heroExit.to(heroMedia, { scale: 1.04, yPercent: 1, autoAlpha: 0, duration: 1, ease: "none" }, 0);
+        if (heroContent) heroExit.to(heroContent, { y: -24, autoAlpha: 0, duration: 0.4, ease: "none" }, 0.02);
+        if (heroIndex) heroExit.to(heroIndex, { autoAlpha: 0, duration: 0.4, ease: "none" }, 0.02);
 
         if (transition && transitionPhoto && transitionWash && transitionContent.length) {
           const imagePassage = gsap.timeline({
@@ -121,6 +159,20 @@ export function usePageMotion(pageRef) {
         autoAlpha: 1,
         ease: "none",
         scrollTrigger: { trigger: mapVisual, start: "top 88%", end: "top 60%", scrub: 0.55 },
+      });
+
+      if (mapIntro) gsap.fromTo(mapIntro, { y: 26, autoAlpha: 0.2 }, {
+        y: 0,
+        autoAlpha: 1,
+        ease: "none",
+        scrollTrigger: { trigger: mapIntro, start: "top 92%", end: "top 62%", scrub: 0.45, invalidateOnRefresh: true },
+      });
+
+      if (horizonResults) gsap.fromTo(horizonResults, { y: 22, autoAlpha: 0.5 }, {
+        y: 0,
+        autoAlpha: 1,
+        ease: "none",
+        scrollTrigger: { trigger: horizonResults, start: "top 88%", end: "top 62%", scrub: 0.5, invalidateOnRefresh: true },
       });
 
       const methodTrack = one("[data-method-track]");
@@ -181,6 +233,7 @@ export function usePageMotion(pageRef) {
       if (document.readyState === "complete") requestAnimationFrame(refresh);
 
       return () => {
+        if (heroVideo) heroVideo.removeEventListener("playing", handleVideoPlaying);
         hoverHandlers.forEach(([element, enter, leave]) => {
           element.removeEventListener("mouseenter", enter);
           element.removeEventListener("mouseleave", leave);

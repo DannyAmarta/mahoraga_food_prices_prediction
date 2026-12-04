@@ -19,9 +19,8 @@ a { color: inherit; text-decoration: none; }
 .intro-curtain { position: fixed; inset: 0; z-index: 100; display: flex; visibility: hidden; flex-direction: column; align-items: center; justify-content: center; background: #f5f2ea; color: #294936; pointer-events: none; }
 .hero-media { isolation: isolate; background: #e6e2d5 url("/assets/hero-valley.jpg") center / cover no-repeat; }
 .hero-shade { background: linear-gradient(180deg, rgba(245,242,234,.2) 0%, rgba(245,242,234,.08) 42%, rgba(245,242,234,.38) 78%, #f5f2ea 100%); }
-.hero-video { opacity: .08; mix-blend-mode: screen; }
-.hero-image { filter: brightness(1.16) saturate(.9); opacity: 1; transition: opacity 1.4s ease, filter 1.4s ease; }
-.hero-image.is-video-ready { filter: brightness(1.2) saturate(.86); opacity: .94; }
+.hero-video { opacity: 0; filter: blur(10px); transform: scale(1.035); }
+.hero-image { filter: brightness(1.08) saturate(.9); opacity: 1; }
 .hero-grain { background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.15'/%3E%3C/svg%3E"); }
 .eyebrow { margin-bottom: 1.15rem; color: #75836a; font-size: .65rem; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; }
 .hero-title { text-wrap: balance; }
@@ -36,16 +35,24 @@ a { color: inherit; text-decoration: none; }
 .chart-placeholder svg { min-height: 185px; }
 .chart-svg { min-height: 205px; overflow: visible; }
 .research-map-section { scroll-margin-top: 5rem; }
+.research-map-section::before { position: absolute; inset: 0 0 auto; height: 8rem; background: linear-gradient(180deg, rgba(245,242,234,.74), rgba(247,246,240,0)); content: ""; pointer-events: none; }
+.research-map-section > div { position: relative; z-index: 1; }
 .province-map { overflow: visible; }
 .province-shape { cursor: pointer; outline: none; transition: fill .22s ease, stroke .18s ease, stroke-width .18s ease; }
-.province-shape:hover { stroke: #294936 !important; stroke-width: 2.3 !important; }
-.province-shape:focus-visible { stroke: #182e22 !important; stroke-width: 3 !important; }
-.map-zoom-button { display: grid; width: 2.35rem; height: 2.25rem; place-items: center; color: #294936; font-size: 1.2rem; line-height: 1; }
-.map-zoom-button:hover:not(:disabled) { background: #eef1e8; }
+.province-shape:hover { stroke: #405d49 !important; stroke-width: 1.8 !important; }
+.province-shape:focus-visible { stroke: #203c2c !important; stroke-width: 2 !important; }
+.province-shape.is-selected { filter: drop-shadow(0 0 1px rgba(41,73,54,.25)); }
+.map-zoom-button { display: grid; width: 2rem; height: 2rem; place-items: center; color: #294936; font-size: 1.1rem; line-height: 1; }
+.map-zoom-button:hover:not(:disabled), .map-reset-button:hover { color: #182e22; background: rgba(220,229,216,.72); }
 .map-zoom-button:disabled { color: #a8aaa2; }
+.map-reset-button { height: 2rem; }
 .map-price-gradient { background: linear-gradient(90deg,#dee9dc 0%,#e5c471 52%,#cf704d 100%); }
-.horizon-result-card { transition: background-color .2s ease, border-color .2s ease; }
-.horizon-result-card:hover { border-color: rgba(41,73,54,.35); background-color: #fbfaf5; }
+.horizon-tab { position: relative; padding: .55rem .1rem; color: rgba(40,39,31,.55); font-family: Georgia, "Times New Roman", serif; font-size: 1.05rem; transition: color .2s ease; }
+.horizon-tab::after { position: absolute; right: 0; bottom: 0; left: 0; height: 1px; background: #294936; content: ""; transform: scaleX(0); transform-origin: left; transition: transform .25s ease; }
+.horizon-tab:hover, .horizon-tab.is-active { color: #294936; }
+.horizon-tab.is-active::after { transform: scaleX(1); }
+.horizon-chart-group { transition: opacity .35s ease; }
+.horizon-chart-group rect { transition: opacity .35s ease; }
 .event-card { transition: background-color .35s ease, color .35s ease; }
 .event-card:hover { background: #dce5d8; }
 .event-card:hover .event-index { color: #294936; }

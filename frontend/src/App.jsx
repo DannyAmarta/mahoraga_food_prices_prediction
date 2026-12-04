@@ -128,11 +128,11 @@ export default function App() {
       <main id="atas">
         <section className="hero relative isolate flex min-h-[760px] items-center overflow-hidden bg-paper text-ink md:min-h-[100svh]" data-hero>
           <div className="hero-media absolute inset-0 z-0" data-hero-media>
-            <video className="hero-video relative z-0 size-full object-cover" autoPlay muted loop playsInline poster="/assets/hero-valley.jpg" aria-hidden="true" onTimeUpdate={(event) => { if (event.currentTarget.currentTime > 1.5) setHeroVideoReady(true); }} onError={() => setHeroVideoReady(false)}>
+            <video className="hero-video relative z-0 size-full object-cover" data-video-ready={heroVideoReady} autoPlay muted loop playsInline preload="auto" poster="/assets/hero-valley.jpg" aria-hidden="true" onPlaying={(event) => { setHeroVideoReady(true); event.currentTarget.dataset.videoReady = "true"; }} onError={() => setHeroVideoReady(false)}>
               <source src="https://framerusercontent.com/assets/cjmphipBPztybhHxWvQnnaRBK4.mp4" type="video/mp4" />
             </video>
-            <img src="/assets/hero-valley.jpg" alt="" className={`hero-image absolute inset-0 z-10 size-full object-cover ${heroVideoReady ? "is-video-ready" : ""}`} aria-hidden="true" />
-            <div className="absolute inset-0 z-20 bg-paper/55" />
+            <img src="/assets/hero-valley.jpg" alt="" className="hero-image absolute inset-0 z-10 size-full object-cover" aria-hidden="true" />
+            <div className="absolute inset-0 z-20 bg-paper/38" />
             <div className="hero-shade absolute inset-0 z-30" />
           </div>
           <div className="hero-grain pointer-events-none absolute inset-0 z-[1] opacity-[.06]" />
@@ -160,7 +160,7 @@ export default function App() {
           <div className="hero-index absolute right-5 top-1/2 z-10 hidden -translate-y-1/2 rotate-90 text-[9px] uppercase tracking-[.3em] text-forest/55 md:block">01 · Amati pergerakan</div>
         </section>
 
-        <section id="hasil-horizon" className="bg-[#f7f6f0]">
+        <section id="hasil-horizon" className="relative bg-gradient-to-b from-paper via-[#f7f6f0] to-[#f7f6f0]">
           <ResearchMap />
         </section>
         <section className="transition-section relative isolate min-h-[100svh] overflow-hidden bg-paper" data-image-transition>
