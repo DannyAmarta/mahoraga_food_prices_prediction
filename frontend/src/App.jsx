@@ -35,6 +35,12 @@ const eventCards = [
   { kind: "lens", marker: "Lensa 05", title: "Konteks, bukan sebab-akibat", period: "Pembacaan historis", index: "Batas interpretasi", detail: "Kehadiran peristiwa dalam jendela analisis tidak membuktikan bahwa peristiwa itu sendirian menyebabkan perubahan harga." },
 ];
 
+const eventSpatialType = [
+  { word: "SCROLL", depth: 2.7, x: 0, y: 0, rotate: 0 },
+  { word: "3D", depth: 5.4, x: 0, y: 0, rotate: 0 },
+  { word: "DEPTH", depth: 8.25, x: 0, y: 0, rotate: 0 },
+];
+
 export default function App() {
   const pageRef = useRef(null);
   const [meta, setMeta] = useState(null);
@@ -193,17 +199,21 @@ export default function App() {
               <a href="#konteks" className="w-fit border-b border-forest pb-1 text-xs uppercase tracking-[.15em]">Lihat jejak peristiwa <span className="ml-3 text-forest">↓</span></a>
             </div>
           </div>
+          <div className="transition-ink pointer-events-none absolute inset-0 z-20 bg-[#050607]" data-transition-ink aria-hidden="true" />
         </section>
 
-        <section id="konteks" className="event-section bg-[#f7f6f0] px-5 py-24 md:px-10 md:py-36" data-event-section>
-          <div className="mx-auto max-w-[1440px]">
+        <section id="konteks" className="event-section relative isolate overflow-hidden bg-[#050607] px-5 py-24 text-[#f2efe7] md:px-10 md:py-36" data-event-section>
+          <div className="relative z-10 mx-auto max-w-[1440px]">
             <div className="grid gap-10 md:grid-cols-[1fr_.55fr] md:items-end" data-reveal>
-              <div><p className="eyebrow">03 — Harga melewati banyak musim</p><h2 className="font-editorial text-[clamp(2.8rem,6vw,6.4rem)] leading-[.92] tracking-[-.05em]">Pasar bergerak<br /><em className="text-forest/55">bersama peristiwa.</em></h2></div>
-              <p className="max-w-md pb-2 text-sm leading-6 text-ink/65">Lima jendela waktu yang dianalisis, lalu lima lensa untuk membaca hasil evaluasinya. Perbandingan ini menunjukkan konteks ketidakpastian—bukan klaim bahwa satu peristiwa sendirian menyebabkan perubahan harga.</p>
+              <div><p className="eyebrow">03 — Harga melewati banyak musim</p><h2 className="font-editorial text-[clamp(2.8rem,6vw,6.4rem)] leading-[.92] tracking-[-.05em]">Pasar bergerak<br /><em className="text-white/55">bersama peristiwa.</em></h2></div>
+              <p className="max-w-md pb-2 text-sm leading-6 text-white/60">Lima jendela waktu yang dianalisis, lalu lima lensa untuk membaca hasil evaluasinya. Perbandingan ini menunjukkan konteks ketidakpastian—bukan klaim bahwa satu peristiwa sendirian menyebabkan perubahan harga.</p>
             </div>
             <div className="event-ribbon mt-14" data-event-ribbon>
               <div className="event-engine-stage" data-event-stage aria-label="Ruang tiga dimensi berisi jendela peristiwa dan lensa evaluasi">
                 <div className="event-engine-world" data-event-world>
+                {Array.from({ length: 3 }, (_, copy) => eventSpatialType.map((label, index) => (
+                  <div key={`${copy}-${label.word}`} className="event-spatial-type" data-event-spatial-type data-spatial-index={index} data-spatial-depth={label.depth} data-spatial-x={label.x} data-spatial-y={label.y} data-spatial-rotation={label.rotate} data-spatial-word={label.word} data-event-copy={copy} aria-hidden="true">{label.word}</div>
+                ))) }
                 {Array.from({ length: 3 }, (_, copy) => eventCards.map((card, index) => (
                   <article key={`${copy}-${card.kind}-${card.marker}`} className="event-card" data-event-card data-event-kind={card.kind} data-event-index={index} data-event-copy={copy} aria-hidden={copy > 0}>
                     <div className="event-card-top"><span className="event-card-type">{card.kind === "window" ? "Peristiwa yang dianalisis" : "Lensa evaluasi"}</span><span className="event-card-number">{String(index + 1).padStart(2, "0")} / 10</span></div>
@@ -213,15 +223,18 @@ export default function App() {
                 ))) }
                 </div>
                 <div className="event-engine-caption" aria-hidden="true">
-                  <span>RUANG 3D · MENYUSURI KEDALAMAN</span>
                   <span className="event-engine-readout"><span data-event-depth>KEDALAMAN 0000</span><span data-event-velocity>KECEPATAN 0.0</span><span data-event-fov>FOV 1000</span></span>
-                  <span className="event-engine-prompt">GULIR UNTUK MENYUSURI RUANG</span>
                   <i className="event-engine-progress"><i data-event-progress /></i>
                 </div>
               </div>
             </div>
-            <p className="event-section-note mt-5 max-w-3xl text-[10px] leading-5 text-ink/50">Kartu peristiwa menunjukkan periode yang diuji dalam evaluasi historis. Kartu lensa menjelaskan cara membaca hasil yang tersedia; bagian ini tidak memuat angka evaluasi per peristiwa.</p>
+            <div className="event-section-coda mx-auto mt-24 max-w-5xl border-t border-white/20 pt-8 md:mt-36 md:pt-12" data-event-coda>
+              <p className="eyebrow text-white/45">Batas interpretasi</p>
+              <h3 className="mt-5 max-w-4xl font-editorial text-[clamp(2.8rem,7vw,7rem)] leading-[.92] tracking-[-.055em]">Peristiwa memberi konteks,<br /><em className="text-white/45">bukan kepastian sebab-akibat.</em></h3>
+              <p className="mt-8 max-w-2xl text-sm leading-6 text-white/55">Bagian ini menunjukkan jendela waktu yang diuji dan cara membaca evaluasi. Ia tidak memuat angka performa model untuk masing-masing peristiwa.</p>
+            </div>
           </div>
+          <div className="event-exit-wash absolute bottom-0 left-0 right-0 z-20 h-svh translate-y-full bg-paper" data-event-exit-wash aria-hidden="true" />
         </section>
 
         <section id="metode" className="bg-[#f7f6f0] px-5 py-24 md:px-10 md:py-36">

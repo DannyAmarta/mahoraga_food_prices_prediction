@@ -27,6 +27,7 @@ export function usePageMotion(pageRef) {
     const transition = one("[data-image-transition]");
     const transitionPhoto = one("[data-transition-photo]");
     const transitionWash = one("[data-transition-wash]");
+    const transitionInk = one("[data-transition-ink]");
     const transitionContent = many("[data-transition-content]");
     const mapVisual = one("[data-map-visual]");
     const mapIntro = one("[data-map-intro]");
@@ -53,8 +54,11 @@ export function usePageMotion(pageRef) {
     const methodRows = many("[data-method-row]");
     const commodityTiles = many("[data-commodity-grid] > *");
     const eventTiles = many("[data-event-card]");
+    const eventSpatialTypes = many("[data-event-spatial-type]");
     const eventStage = one("[data-event-stage]");
     const eventWorld = one("[data-event-world]");
+    const eventCoda = one("[data-event-coda]");
+    const eventExitWash = one("[data-event-exit-wash]");
     const eventProgress = one("[data-event-progress]");
     const eventDepthReadout = one("[data-event-depth]");
     const eventVelocityReadout = one("[data-event-velocity]");
@@ -138,7 +142,7 @@ export function usePageMotion(pageRef) {
         if (heroContent) heroExit.to(heroContent, { y: -24, autoAlpha: 0, duration: 0.4, ease: "none" }, 0.02);
         if (heroIndex) heroExit.to(heroIndex, { autoAlpha: 0, duration: 0.4, ease: "none" }, 0.02);
 
-        if (transition && transitionPhoto && transitionWash && transitionContent.length) {
+        if (transition && transitionPhoto && transitionWash && transitionInk && transitionContent.length) {
           const imagePassage = gsap.timeline({
             scrollTrigger: {
               trigger: transition,
@@ -154,8 +158,10 @@ export function usePageMotion(pageRef) {
           imagePassage.fromTo(transitionPhoto, { scale: 1.06, filter: "brightness(1.08) saturate(.82)" }, { scale: 1, filter: "brightness(1) saturate(.92)", duration: 1, ease: "none" });
           imagePassage.to(transitionWash, { yPercent: -101, duration: 1, ease: "none" }, 0);
           imagePassage.fromTo(transitionContent, { y: 28, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.34, stagger: 0.055, ease: "none" }, 0.42);
+          imagePassage.to(transitionContent, { y: -14, autoAlpha: 0, duration: 0.2, stagger: 0.018, ease: "none" }, 0.78);
+          imagePassage.fromTo(transitionInk, { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.22, ease: "none" }, 0.78);
         }
-      } else if (!reduced && transition && transitionPhoto && transitionWash && transitionContent.length) {
+      } else if (!reduced && transition && transitionPhoto && transitionWash && transitionInk && transitionContent.length) {
         const mobilePassage = gsap.timeline({
           scrollTrigger: {
             trigger: transition,
@@ -168,6 +174,8 @@ export function usePageMotion(pageRef) {
         mobilePassage.fromTo(transitionPhoto, { scale: 1.045 }, { scale: 1, duration: 1, ease: "none" }, 0);
         mobilePassage.fromTo(transitionWash, { yPercent: 0 }, { yPercent: -101, duration: 1, ease: "none" }, 0);
         mobilePassage.fromTo(transitionContent, { y: 20, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.72, stagger: 0.06, ease: "none" }, 0.28);
+        mobilePassage.to(transitionContent, { y: -12, autoAlpha: 0, duration: 0.18, stagger: 0.018, ease: "none" }, 0.79);
+        mobilePassage.fromTo(transitionInk, { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.21, ease: "none" }, 0.79);
       }
 
       revealItems.forEach((element) => {
@@ -239,6 +247,7 @@ export function usePageMotion(pageRef) {
         const cardSpacing = 760;
         const loopDepth = cardCount * cardSpacing;
         const travelDistance = loopDepth * loopCount;
+        const eventTypeElements = eventSpatialTypes;
         const scatter = [
           [-0.43, -0.24], [0.25, 0.27], [-0.08, 0.06], [0.42, -0.29],
           [-0.34, 0.31], [0.12, -0.36], [0.44, 0.19], [-0.2, 0.38],
@@ -246,6 +255,7 @@ export function usePageMotion(pageRef) {
         ];
         const stagePerspective = gsap.quickTo(eventStage, "perspective", { duration: 0.38, ease: "power2.out" });
         const setWorldDepth = gsap.quickSetter(eventWorld, "z", "px");
+        const setWorldLift = gsap.quickSetter(eventWorld, "y", "px");
         const setEventProgress = eventProgress ? gsap.quickSetter(eventProgress, "scaleX") : undefined;
         const modulo = (value, divisor) => ((value % divisor) + divisor) % divisor;
         const seeded = (value) => modulo(Math.sin(value * 12.9898 + 78.233) * 43758.5453, 1);
@@ -275,7 +285,26 @@ export function usePageMotion(pageRef) {
           });
         });
 
+        eventTypeElements.forEach((label) => {
+          const stageWidth = eventStage.clientWidth;
+          const stageHeight = eventStage.clientHeight;
+          const copy = Number(label.dataset.eventCopy);
+          const baseDepth = Number(label.dataset.spatialDepth) * cardSpacing + cardSpacing * 0.65;
+          const staticDepth = baseDepth + copy * loopDepth;
+          const perspectiveCompensation = 1 + baseDepth / 1000;
+          gsap.set(label, {
+            xPercent: -50,
+            yPercent: -50,
+            x: Number(label.dataset.spatialX) * stageWidth * perspectiveCompensation,
+            y: Number(label.dataset.spatialY) * stageHeight * perspectiveCompensation,
+            z: -staticDepth,
+            rotateZ: Number(label.dataset.spatialRotation),
+          });
+          label.dataset.staticDepth = String(staticDepth);
+        });
+
         const renderEventSpace = (travel) => {
+          setWorldLift(-eventStage.clientHeight * 0.12);
           setWorldDepth(travel);
 
           eventTiles.forEach((card) => {
@@ -289,6 +318,22 @@ export function usePageMotion(pageRef) {
             }
             const fog = Math.exp(-Math.max(depth, 0) / 1800) * gsap.utils.clamp(0, 1, depth / 180);
             gsap.set(card, { autoAlpha: fog });
+          });
+
+          eventTypeElements.forEach((label) => {
+            const depth = Number(label.dataset.staticDepth) - travel;
+            if (depth > 1900) {
+              if (label.style.visibility !== "hidden") gsap.set(label, { autoAlpha: 0 });
+              return;
+            }
+            const perspectiveCompensation = 1 + Math.max(depth, 0) / 1000;
+            const x = Number(label.dataset.spatialX) * eventStage.clientWidth * perspectiveCompensation;
+            const y = Number(label.dataset.spatialY) * eventStage.clientHeight * perspectiveCompensation;
+            const scale = Math.pow(perspectiveCompensation, 0.45);
+            const nearFade = gsap.utils.clamp(0, 1, depth / 320);
+            const farFade = 1 - gsap.utils.clamp(0, 1, (depth - 1100) / 800);
+            const fog = nearFade * farFade;
+            gsap.set(label, { x, y, scale, autoAlpha: fog });
           });
 
           if (setEventProgress) setEventProgress(travel / travelDistance);
@@ -336,6 +381,19 @@ export function usePageMotion(pageRef) {
         stagger: 0.07,
         ease: "none",
         scrollTrigger: { trigger: one("[data-event-ribbon]"), start: "top 88%", end: "top 54%", scrub: 0.55 },
+      });
+
+      if (eventCoda) gsap.fromTo(eventCoda, { y: 28, autoAlpha: 0 }, {
+        y: 0,
+        autoAlpha: 1,
+        ease: "none",
+        scrollTrigger: { trigger: eventCoda, start: "top 88%", end: "top 58%", scrub: 0.65, invalidateOnRefresh: true },
+      });
+
+      if (eventExitWash && !reduced) gsap.fromTo(eventExitWash, { yPercent: 100 }, {
+        yPercent: 0,
+        ease: "none",
+        scrollTrigger: { trigger: eventExitWash, start: "top bottom", end: "top top", scrub: 0.7, invalidateOnRefresh: true },
       });
 
       const coverageNumbers = many(".coverage-number");
