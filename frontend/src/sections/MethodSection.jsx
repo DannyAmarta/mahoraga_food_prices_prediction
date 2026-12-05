@@ -14,7 +14,7 @@ export default function MethodSection() {
           </div>
           <div className="relative z-10 mx-auto max-w-[1440px]">
             <div className="grid gap-10 md:grid-cols-[.72fr_1.28fr]">
-              <div className="method-heading"><p className="eyebrow" data-method-kicker>04 — Transparansi</p><h2 className="font-editorial text-[clamp(2.7rem,5.8vw,6.3rem)] leading-[.92] tracking-[-.05em]" aria-label="Dari data menuju arah."><span className="method-title-line"><span data-method-title-line>Dari data</span></span><span className="method-title-line"><span data-method-title-line>menuju <em>arah.</em></span></span></h2></div>
+              <div className="method-heading"><p className="eyebrow" data-method-kicker>04 — Cara kerja model</p><h2 className="font-editorial text-[clamp(2.7rem,5.8vw,6.3rem)] leading-[.92] tracking-[-.05em]" aria-label="Dari data ke proyeksi."><span className="method-title-line"><span data-method-title-line>Dari data</span></span><span className="method-title-line"><span data-method-title-line>ke <em>proyeksi.</em></span></span></h2></div>
               <div className="method-track" data-method-track>
                 {[
                   ["01", "Pilih komoditas", "Setiap komoditas memakai strategi yang dipilih dari hasil pengembangan notebook 09–10."],

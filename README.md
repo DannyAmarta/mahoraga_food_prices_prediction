@@ -255,12 +255,12 @@ Aplikasi terdiri dari frontend React/Vite di `frontend/` dan backend FastAPI di 
 
 Bagian bernomor di antarmuka mengikuti urutan riset:
 
-1. **02 — Sebaran harga** (`#hasil-horizon`) — peta interaktif 34 provinsi, pilihan komoditas, horizon evaluasi, dan panel harga provinsi.
-2. **03 — Harga melewati banyak musim** — jendela pandemi, krisis minyak goreng/HET, perubahan BBM, El Niño, dan Ramadan–Lebaran, beserta cara membaca analisisnya.
-3. **04 — Transparansi** — penjelasan alur eksperimen dan metode interval.
-4. **05 — Evaluasi kandidat model** (`#cakupan`) — grafik kinerja enam kandidat, dapat difilter menurut komoditas, horizon atau periode, dan metrik yang tersedia.
-5. **06 — Prediksi langsung dari Joblib** (`#joblib`) — pilih komoditas dan horizon hari kerja, lalu lihat harga sasaran, jalur proyeksi, interval jika tersedia, dan metrik historis.
-6. **07 — Perbandingan antardaerah** (`#riwayat`) — pilih salah satu dari lima komoditas untuk membandingkan seri bulanan pada 34 provinsi.
+1. **02 — Peta harga** (`#hasil-horizon`) — peta interaktif 34 provinsi, pilihan komoditas, jangka proyeksi untuk evaluasi, dan panel harga provinsi.
+2. **03 — Konteks harga** — jendela pandemi, krisis minyak goreng/HET, perubahan BBM, El Niño, dan Ramadan–Lebaran, beserta cara membaca analisisnya.
+3. **04 — Cara kerja model** — penjelasan alur eksperimen dan metode interval.
+4. **05 — Kinerja model** (`#cakupan`) — grafik enam kandidat model, dapat difilter menurut komoditas, jangka proyeksi atau periode, dan metrik yang tersedia.
+5. **06 — Proyeksi harga** (`#joblib`) — pilih komoditas dan jangka proyeksi dalam hari kerja, lalu lihat harga sasaran, jalur proyeksi, interval jika tersedia, dan metrik historis.
+6. **07 — Riwayat provinsi** (`#riwayat`) — pilih salah satu dari lima komoditas untuk membandingkan seri bulanan pada 34 provinsi.
 
 Halaman juga memuat hero pembuka, transisi editorial antarbab, penutup, dan footer; elemen-elemen itu tidak memakai nomor bab.
 

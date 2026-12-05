@@ -60,6 +60,45 @@ export default function App() {
   const [forecast, setForecast] = useState(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
+  const [activeChapter, setActiveChapter] = useState("peta");
+  const [chapterMenuOpen, setChapterMenuOpen] = useState(false);
+
+  const chapters = [
+    { id: "peta", href: "#peta", number: "02", label: "Peta" },
+    { id: "konteks", href: "#konteks", number: "03", label: "Peristiwa" },
+    { id: "metode", href: "#metode", number: "04", label: "Metode" },
+    { id: "cakupan", href: "#cakupan", number: "05", label: "Evaluasi" },
+    { id: "joblib", href: "#joblib", number: "06", label: "Prediksi" },
+    { id: "riwayat", href: "#riwayat", number: "07", label: "Provinsi" },
+  ];
+
+  useEffect(() => {
+    const sections = chapters.map(({ id }) => document.getElementById(id)).filter(Boolean);
+    if (!sections.length || !("IntersectionObserver" in window)) return undefined;
+
+    const observer = new IntersectionObserver((entries) => {
+      const visible = entries.filter((entry) => entry.isIntersecting);
+      if (!visible.length) return;
+      const center = window.innerHeight / 2;
+      const nearest = visible.sort((a, b) =>
+        Math.abs(a.boundingClientRect.top + a.boundingClientRect.height / 2 - center)
+        - Math.abs(b.boundingClientRect.top + b.boundingClientRect.height / 2 - center),
+      )[0];
+      setActiveChapter(nearest.target.id);
+    }, { rootMargin: "-30% 0px -55% 0px", threshold: 0 });
+
+    sections.forEach((section) => observer.observe(section));
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (!chapterMenuOpen) return undefined;
+    const closeOnEscape = (event) => {
+      if (event.key === "Escape") setChapterMenuOpen(false);
+    };
+    window.addEventListener("keydown", closeOnEscape);
+    return () => window.removeEventListener("keydown", closeOnEscape);
+  }, [chapterMenuOpen]);
 
   usePageMotion(pageRef);
 
@@ -139,17 +178,29 @@ export default function App() {
         <span className="mt-3 text-[10px] uppercase tracking-[.35em]">membaca arah harga</span>
       </div>
 
-      <header className="site-nav fixed inset-x-0 top-0 z-40 flex items-center justify-between px-5 py-4 text-ink md:px-10" data-nav>
-        <a href="#atas" className="group flex items-center gap-3" aria-label="Ruang Pangan, ke awal halaman">
-          <span className="grid size-9 place-items-center rounded-full border border-ink/25 font-editorial text-lg">R</span>
-          <span className="text-[11px] font-semibold uppercase tracking-[.18em]">Ruang Pangan</span>
+      <header className={`site-nav fixed inset-x-0 top-0 z-40 flex items-center justify-between px-5 py-4 md:px-10 ${activeChapter === "konteks" ? "is-inverse" : ""}`} data-nav>
+        <a href="#atas" className="group flex shrink-0 items-center gap-3" aria-label="Ruang Pangan, ke awal halaman">
+          <span className="grid size-9 place-items-center rounded-full border border-current/25 font-editorial text-lg">R</span>
+          <span className="hidden text-[11px] font-semibold uppercase tracking-[.18em] sm:inline">Ruang Pangan</span>
         </a>
-        <nav className="hidden items-center gap-8 text-[11px] uppercase tracking-[.16em] md:flex" aria-label="Navigasi halaman">
-          <a className="nav-link" href="#hasil-horizon">Temuan</a>
-          <a className="nav-link" href="#peta">Peta</a>
-          <a className="nav-link" href="#joblib">Prediksi</a>
+        <nav className="hidden items-center gap-4 text-[11px] lg:flex" aria-label="Navigasi bab">
+          {chapters.map((chapter) => (
+            <a key={chapter.id} className="nav-link" href={chapter.href} aria-current={activeChapter === chapter.id ? "location" : undefined}>{chapter.label}</a>
+          ))}
         </nav>
-        <a href="#joblib" className="nav-cta rounded-full border border-ink/25 px-4 py-2 text-[11px]">Jelajahi model <span aria-hidden="true">↗</span></a>
+        <div className="flex shrink-0 items-center gap-2 sm:gap-3">
+          <button type="button" className="chapter-menu-toggle inline-flex min-h-10 items-center gap-2 rounded-full border border-current/25 px-3 text-[10px] uppercase tracking-[.12em] lg:hidden" aria-expanded={chapterMenuOpen} aria-controls="chapter-menu" onClick={() => setChapterMenuOpen((open) => !open)}>
+            <span aria-hidden="true">{chapterMenuOpen ? "×" : "☰"}</span> Bab
+          </button>
+          <a href="#joblib" className="nav-cta rounded-full border border-current/25 px-3 py-2 text-[10px] sm:px-4 sm:text-[11px]"><span className="sm:hidden">Model</span><span className="hidden sm:inline">Jelajahi model</span> <span aria-hidden="true">↗</span></a>
+        </div>
+        <nav id="chapter-menu" className={`chapter-menu absolute right-4 top-[calc(100%+0.25rem)] w-[min(340px,calc(100vw-2rem))] rounded-2xl border border-ink/10 bg-paper p-2 shadow-xl lg:hidden ${chapterMenuOpen ? "is-open" : ""}`} aria-label="Navigasi bab" aria-hidden={!chapterMenuOpen}>
+          {chapters.map((chapter) => (
+            <a key={chapter.id} className="chapter-menu-link flex items-center justify-between rounded-xl px-4 py-3 text-[12px]" href={chapter.href} aria-current={activeChapter === chapter.id ? "location" : undefined} tabIndex={chapterMenuOpen ? 0 : -1} onClick={() => setChapterMenuOpen(false)}>
+              <span>{chapter.label}</span><span className="font-editorial text-sm text-ink/40">{chapter.number}</span>
+            </a>
+          ))}
+        </nav>
       </header>
 
       <main id="atas">

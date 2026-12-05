@@ -30,9 +30,20 @@ a { color: inherit; text-decoration: none; }
 .transition-section { isolation: isolate; }
 .transition-copy { max-width: 1260px; font-size: clamp(1.9rem, 4.5vw, 4.1rem); letter-spacing: -.045em; line-height: 1.06; text-wrap: pretty; }
 .transition-word { color: var(--color-ink); }
-.nav-link { position: relative; padding-block: .35rem; }
-.nav-link::after { position: absolute; right: 0; bottom: 0; left: 0; height: 1px; background: currentColor; content: ""; transform: scaleX(0); transform-origin: left; transition: transform .3s ease; }
-.nav-link:hover::after { transform: scaleX(1); }
+.site-nav { color: var(--color-ink); transition: color .25s ease; }
+.site-nav.is-inverse { color: var(--color-paper); }
+.nav-link { position: relative; padding-block: .35rem; opacity: .78; transition: opacity .2s ease; }
+.nav-link::after { position: absolute; right: 0; bottom: 0; left: 0; height: 1px; background: currentColor; content: ""; transform: scaleX(0); transform-origin: left; transition: transform .25s ease; }
+.nav-link:hover, .nav-link[aria-current="location"] { opacity: 1; }
+.nav-link:hover::after, .nav-link[aria-current="location"]::after { transform: scaleX(1); }
+.nav-cta { color: inherit; transition: background-color .2s ease, color .2s ease; }
+.nav-cta:hover { background-color: currentColor; color: var(--color-paper); }
+.site-nav.is-inverse .nav-cta:hover { color: var(--color-ink); }
+.chapter-menu { visibility: hidden; opacity: 0; pointer-events: none; transform: translateY(-.4rem); transition: opacity .2s ease, transform .2s ease, visibility .2s; }
+.chapter-menu.is-open { visibility: visible; opacity: 1; pointer-events: auto; transform: translateY(0); }
+.chapter-menu-link { transition: background-color .18s ease, color .18s ease; }
+.chapter-menu-link:hover, .chapter-menu-link[aria-current="location"] { background: rgba(41,73,54,.08); color: var(--color-forest); }
+.chapter-menu-toggle:focus-visible, .chapter-menu-link:focus-visible { outline: 2px solid #75836a; outline-offset: 2px; }
 .chart-placeholder svg { min-height: 185px; }
 .chart-svg { min-height: 205px; overflow: visible; }
 .price-history-panel { min-width: 0; }

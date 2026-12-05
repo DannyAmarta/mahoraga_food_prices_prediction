@@ -31,12 +31,12 @@ npm run preview
 
 Halaman disusun di `src/App.jsx` dengan bab bernomor berikut:
 
-1. **02 — Sebaran harga**: peta interaktif 34 provinsi, pilihan komoditas dan horizon, serta panel harga provinsi.
-2. **03 — Harga melewati banyak musim**: jendela peristiwa dan konteks pembacaannya.
-3. **04 — Transparansi**: metode eksperimen.
-4. **05 — Evaluasi kandidat model**: enam kandidat dengan pilihan komoditas, horizon/periode, dan metrik.
-5. **06 — Prediksi langsung dari Joblib**: pilihan komoditas, tombol horizon cepat, dan horizon kustom.
-6. **07 — Perbandingan antardaerah**: riwayat bulanan lima komoditas di 34 provinsi.
+1. **02 — Peta harga**: peta interaktif 34 provinsi, pilihan komoditas dan jangka proyeksi, serta panel harga provinsi.
+2. **03 — Konteks harga**: jendela peristiwa dan cara membacanya.
+3. **04 — Cara kerja model**: penjelasan metode eksperimen.
+4. **05 — Kinerja model**: enam kandidat dengan pilihan komoditas, jangka proyeksi/periode, dan metrik.
+5. **06 — Proyeksi harga**: pilihan komoditas, tombol jangka proyeksi cepat, dan input kustom.
+6. **07 — Riwayat provinsi**: riwayat bulanan lima komoditas di 34 provinsi.
 
 Ada juga hero pembuka, transisi editorial, penutup, dan footer yang tidak memakai nomor bab.
 
@@ -46,7 +46,7 @@ Peta dan riwayat provinsi menggunakan snapshot lokal, bukan endpoint API dan buk
 
 Frontend menggunakan `GET /api/meta` untuk mengisi daftar komoditas, tanggal data terakhir, strategi, dan tingkat interval. Saat formulir dikirim, frontend mengirim `POST /api/predict` dengan `commodity` dan `horizon` (bilangan bulat hari kerja positif).
 
-Pilihan cepatnya adalah 1, 5, dan 20 hari. Input kustom menerima horizon positif tanpa batas produk tetap di backend. Jalur harga dihitung rekursif satu langkah per hari kerja; kalender hanya mengecualikan akhir pekan. Interval empiris nominal 90% tersedia sampai batas kalibrasi artefak, saat ini lima hari. UI menjelaskan bahwa horizon di luar batas tersebut hanya menampilkan jalur titik. Evaluasi historis untuk horizon 1–5 berasal dari holdout strategi Joblib terpilih; metrik horizon 6–365 berasal dari benchmark Recursive LightGBM notebook 06; metrik tidak ditampilkan di atas horizon 365.
+Pilihan cepatnya adalah 1, 5, dan 20 hari. Input kustom menerima jangka proyeksi positif tanpa batas produk tetap di backend. Jalur harga dihitung bertahap, satu langkah per hari kerja; kalender hanya mengecualikan akhir pekan. Interval empiris nominal 90% tersedia sampai batas kalibrasi artefak, saat ini lima hari. UI menjelaskan bahwa jangka di luar batas tersebut hanya menampilkan jalur titik. Evaluasi historis untuk hari ke-1–5 berasal dari data uji strategi Joblib terpilih; metrik hari ke-6–365 berasal dari benchmark Recursive LightGBM notebook 06; metrik tidak ditampilkan di atas hari ke-365.
 
 ## Struktur kode
 

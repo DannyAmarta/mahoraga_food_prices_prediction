@@ -3,7 +3,7 @@ export default function EventSection({ eventCards, eventSpatialType }) {
 <section id="konteks" className="event-section relative isolate overflow-hidden bg-[#050607] px-5 py-24 text-[#f2efe7] md:px-10 md:py-36" data-event-section>
           <div className="relative z-10 mx-auto max-w-[1440px]">
             <div className="event-section-intro grid gap-10 md:grid-cols-[1fr_.55fr] md:items-end" data-event-intro>
-              <div><p className="eyebrow" data-event-intro-kicker>03 — Harga melewati banyak musim</p><h2 className="font-editorial text-[clamp(2.8rem,6vw,6.4rem)] leading-[.92] tracking-[-.05em]" aria-label="Pasar bergerak bersama peristiwa."><span className="event-typography-mask"><span data-event-intro-line>Pasar bergerak</span></span><span className="event-typography-mask"><em className="text-white/55"><span data-event-intro-line>bersama peristiwa.</span></em></span></h2></div>
+              <div><p className="eyebrow" data-event-intro-kicker>03 — Konteks harga</p><h2 className="font-editorial text-[clamp(2.8rem,6vw,6.4rem)] leading-[.92] tracking-[-.05em]" aria-label="Pasar bergerak bersama peristiwa."><span className="event-typography-mask"><span data-event-intro-line>Pasar bergerak</span></span><span className="event-typography-mask"><em className="text-white/55"><span data-event-intro-line>bersama peristiwa.</span></em></span></h2></div>
               <p className="max-w-md pb-2 text-sm leading-6 text-white/60" data-event-intro-copy>Lima jendela waktu yang dianalisis, lalu lima lensa untuk membaca hasil evaluasinya. Perbandingan ini menunjukkan konteks ketidakpastian—bukan klaim bahwa satu peristiwa sendirian menyebabkan perubahan harga.</p>
             </div>
             <div className="event-ribbon mt-14" data-event-ribbon>

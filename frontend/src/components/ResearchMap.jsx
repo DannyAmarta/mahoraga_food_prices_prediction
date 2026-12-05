@@ -244,7 +244,7 @@ export default function ResearchMap({ province: selectedProvince, onProvinceChan
       <div className="mx-auto max-w-[1440px]">
         <div className="grid gap-8 md:grid-cols-[1fr_.55fr] md:items-end" data-map-intro>
           <div>
-            <p className="eyebrow map-kicker" data-map-kicker><span className="map-kicker-line" data-map-kicker-line /><span data-map-kicker-text>02 — Sebaran harga</span></p>
+            <p className="eyebrow map-kicker" data-map-kicker><span className="map-kicker-line" data-map-kicker-line /><span data-map-kicker-text>02 — Peta harga</span></p>
             <h2 className="map-title font-editorial text-[clamp(2.8rem,6.5vw,6.8rem)] leading-[.92] tracking-[-.05em]" data-map-title>
               <span className="map-title-line"><span data-map-title-first>Satu komoditas,</span></span>
               <span className="map-title-line map-title-line-accent"><em className="text-forest/55"><span data-map-title-second>banyak harga.</span></em></span>
