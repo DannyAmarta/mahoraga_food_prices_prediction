@@ -166,7 +166,7 @@ export default function App() {
 
         <JoblibSection meta={meta} commodity={commodity} horizon={horizon} forecast={forecast} loading={loading} error={error} metaError={metaError} requestForecast={requestForecast} changeCommodity={changeCommodity} changeHorizon={changeHorizon} chosenName={chosenName} selectedStrategy={selectedStrategy} formatMoney={formatMoney} formatDate={formatDate}/>
 
-        <PriceHistorySection province={selectedProvince} activeCommodityId={mapCommodityId} />
+        <PriceHistorySection />
 
         <ClosingSection point={point} chosenName={chosenName} formatMoney={formatMoney}/>
       </main>
