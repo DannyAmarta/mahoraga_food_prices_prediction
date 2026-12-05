@@ -131,7 +131,6 @@ export default function App() {
 
   const chosenName = meta?.commodities?.[commodity] || "Komoditas";
   const selectedStrategy = meta?.strategy_by_commodity?.[chosenName] || "Menunggu metadata model";
-  const point = forecast?.price_point_rupiah_per_kg;
 
   return (
     <div ref={pageRef} className="overflow-x-clip bg-paper text-ink selection:bg-lime selection:text-forest">
@@ -168,7 +167,7 @@ export default function App() {
 
         <PriceHistorySection />
 
-        <ClosingSection point={point} chosenName={chosenName} formatMoney={formatMoney}/>
+        <ClosingSection />
       </main>
       <SiteFooter lastDataDate={meta?.last_data_date} formatDate={formatDate} />
     </div>
