@@ -278,11 +278,21 @@ Di terminal kedua, jalankan frontend:
 
 ```powershell
 cd frontend
-npm install
+npm ci
 npm run dev
 ```
 
 Buka `http://127.0.0.1:5173`. Server Vite meneruskan permintaan `/api/*` ke backend `http://127.0.0.1:8000`. Backend juga menyajikan UI statis lama di `http://127.0.0.1:8000`; untuk frontend React terbaru gunakan alamat Vite. Perintah `npm run build` membuat hasil build produksi di `frontend/dist`, sedangkan `npm run preview` menyajikan build tersebut untuk pratinjau lokal.
+
+### Deploy frontend ke Vercel
+
+Saat mengimpor repo, pilih `frontend/` sebagai **Root Directory**. Vercel akan membangun Vite dengan `npm ci` dan `npm run build`, lalu menerbitkan `dist/`. Untuk mengaktifkan metadata dan proyeksi, deploy backend FastAPI secara terpisah dan atur `VITE_API_BASE_URL` di environment Vercel ke origin API HTTPS. Backend tersebut perlu mengizinkan domain frontend melalui CORS. Langkah lengkap dan perilaku tanpa backend ada di [`frontend/README.md`](frontend/README.md#deploy-ke-vercel).
+
+### Deploy backend ke Vercel
+
+Backend siap deploy mandiri dari salinan di `backend/`; file penelitian dan aplikasi lokal di root tetap tersedia. Buat project Vercel terpisah dari repo yang sama, pilih `backend/` sebagai **Root Directory**, lalu deploy. `backend/vercel.json` menyertakan artefak final, helper notebook, dan dua berkas evaluasi yang dibutuhkan fungsi; backend ini hanya melayani API.
+
+Setelah domain frontend tersedia, tambahkan `FOOD_PRICE_CORS_ORIGINS` di **Project Settings → Environment Variables** pada project backend. Isinya origin frontend, tanpa path, misalnya `https://mahoraga.example` (pisahkan beberapa origin dengan koma). Pada project frontend, set `VITE_API_BASE_URL` ke origin backend HTTPS tanpa garis miring di akhir, lalu buat deployment baru. Backend memakai `backend/artifacts/food_price_model_final.joblib` secara default; `FOOD_PRICE_ARTIFACT` hanya diperlukan bila ingin memilih path artefak lain.
 
 Frontend menggunakan React, Vite, Tailwind CSS, GSAP, dan ScrollTrigger. Komponen halaman berada di `frontend/src/sections/` dan `frontend/src/components/`, animasi per bagian berada di `frontend/src/motion/`, visualisasi dan snapshot JSON lokal berada di `frontend/src/components/` dan `frontend/src/data/`, serta token/gaya khusus berada di `frontend/src/style.css`. Aset gambar lokal tersimpan di `frontend/public/assets/`; video hero menggunakan sumber eksternal dengan poster lokal sebagai fallback.
 
@@ -294,4 +304,4 @@ Frontend menggunakan React, Vite, Tailwind CSS, GSAP, dan ScrollTrigger. Kompone
 
 Frontend menyediakan pilihan cepat 1, 5, dan 20 hari serta input horizon kustom. Backend menghitung jalur satu langkah per hari kerja dan tidak menerapkan batas horizon produk tetap; tanggal mengikuti kalender Senin–Jumat tanpa mengecualikan hari libur nasional. Interval empiris 90% dari artefak hanya tersedia sampai horizon kalibrasi yang dikirim oleh `/api/meta` (saat ini horizon 1–5); di luar itu UI menampilkan jalur titik dan memberi keterangan bahwa interval tidak tersedia. Evaluasi historis untuk horizon 1–5 berasal dari holdout strategi Joblib terpilih, sementara metrik horizon 6–365 berasal dari benchmark Recursive LightGBM notebook 06 dan bukan strategi yang menghasilkan proyeksi itu. Di atas 365 hari, metrik historis tidak ditampilkan.
 
-API menggunakan `artifacts/food_price_model.joblib`. Lokasi artefak dapat diganti dengan `FOOD_PRICE_ARTIFACT`; host dan port backend dapat diatur dengan `FOOD_PRICE_HOST` dan `FOOD_PRICE_PORT` (default `127.0.0.1:8000`). Tanpa artefak yang valid, halaman tetap dapat dibuka, tetapi metadata dan proyeksi model tidak tersedia. Untuk memperbarui artefak final, jalankan notebook 09 dan 10 sesuai alur di atas; notebook 08 membuat artefak pembanding lama dan dapat menimpa artefak final.
+Backend lokal di root menggunakan `artifacts/food_price_model.joblib`; salinan untuk deploy di `backend/` menggunakan `backend/artifacts/food_price_model_final.joblib`. Lokasi artefak dapat diganti dengan `FOOD_PRICE_ARTIFACT`; host dan port backend lokal dapat diatur dengan `FOOD_PRICE_HOST` dan `FOOD_PRICE_PORT` (default `127.0.0.1:8000`). Notebook 08 membuat artefak pembanding lama dan dapat menimpa artefak bernama `food_price_model.joblib`; salinan deploy mengambil artefak final bernama eksplisit.

@@ -28,6 +28,7 @@ const formatShortDate = (value) => {
 };
 
 const formatMoney = (value) => new Intl.NumberFormat("id-ID", { maximumFractionDigits: 0 }).format(value);
+const apiBaseUrl = (import.meta.env.VITE_API_BASE_URL || "").replace(/\/+$/, "");
 
 const eventCards = [
   { kind: "window", marker: "2020", title: "Pandemi", period: "Mar – Agu 2020", index: "Jendela 01", detail: "Periode pandemi yang masuk dalam analisis jendela peristiwa." },
@@ -109,7 +110,7 @@ export default function App() {
 
   useEffect(() => {
     let active = true;
-    fetch("/api/meta")
+    fetch(`${apiBaseUrl}/api/meta`)
       .then(async (response) => {
         const raw = await response.text();
         let body = null;
@@ -137,7 +138,7 @@ export default function App() {
     setError("");
     setForecast(null);
     try {
-      const response = await fetch("/api/predict", {
+      const response = await fetch(`${apiBaseUrl}/api/predict`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ commodity, horizon: Number(horizon) }),

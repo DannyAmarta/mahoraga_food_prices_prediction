@@ -14,7 +14,7 @@ Di terminal kedua, jalankan Vite:
 
 ```powershell
 cd frontend
-npm install
+npm ci
 npm run dev
 ```
 
@@ -26,6 +26,24 @@ Perintah lain:
 npm run build
 npm run preview
 ```
+
+## Deploy ke Vercel
+
+Frontend ini dibangun sebagai situs statis Vite. Saat mengimpor repo ke Vercel, atur:
+
+- **Root Directory:** `frontend`
+- **Framework Preset:** Vite
+- **Build Command:** `npm run build`
+- **Output Directory:** `dist`
+- **Install Command:** `npm ci`
+
+Vercel dapat mendeteksi setelan Vite otomatis setelah root directory dipilih.
+
+Proyeksi memerlukan backend FastAPI yang tersedia di alamat HTTPS publik. Deploy backend secara terpisah, lalu tambahkan `VITE_API_BASE_URL` di **Project Settings → Environment Variables** dengan origin API tanpa garis miring di akhir, misalnya `https://api.example.com`. Variabel `VITE_` dimasukkan ke bundle saat build, jadi buat deployment baru setelah mengubah nilainya. Backend juga perlu mengizinkan domain deployment Vercel melalui CORS.
+
+Tanpa backend publik, snapshot peta, grafik provinsi, dan konten riset tetap tersedia; metadata model dan formulir proyeksi tidak dapat dipakai. `.env.example` menunjukkan variabel frontend yang diperlukan. Vite memakai proxy lokal di `vite.config.js` untuk meneruskan `/api/*` ke `http://127.0.0.1:8000`.
+
+Lihat [panduan Vite di Vercel](https://vercel.com/docs/frameworks/frontend/vite) dan [dokumentasi environment variables](https://vercel.com/docs/environment-variables).
 
 ## Isi halaman
 
