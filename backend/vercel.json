@@ -2,11 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "functions": {
     "app.py": {
-      "includeFiles": [
-        "artifacts/**",
-        "outputs/experiments/recursive/**",
-        "_shared_helpers.ipynb"
-      ],
+      "includeFiles": "{artifacts/**,outputs/experiments/recursive/**,_shared_helpers.ipynb}",
       "maxDuration": 60
     }
   }
