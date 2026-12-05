@@ -13,7 +13,10 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, StrictInt
 
-from food_price_service import PredictionError, load_artifact, predict
+if __package__:
+    from .food_price_service import PredictionError, load_artifact, predict
+else:  # Vercel loads backend/app.py as a top-level FastAPI entrypoint.
+    from food_price_service import PredictionError, load_artifact, predict
 
 ROOT = Path(__file__).resolve().parent
 ARTIFACT = Path(os.environ.get("FOOD_PRICE_ARTIFACT", ROOT / "artifacts" / "food_price_model_final.joblib"))

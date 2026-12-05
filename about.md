@@ -14,7 +14,7 @@ Status dan angka di bawah diturunkan dari pemeriksaan source seluruh notebook da
 - Evaluasi mencakup akurasi prediksi titik, kualitas interval, sensitivity, evaluasi provinsi, dan periode ekstrem.
 - Hasil notebook merupakan backtest historis. Prototipe lokal tersedia, tetapi belum di-deploy sebagai layanan publik atau operasional.
 - Notebook 06–10, artefak Joblib campuran per komoditas, backend lokal, dan antarmuka prototipe sudah dibuat. Artefak mengikuti tanggal snapshot dan tidak diperbarui otomatis.
-- Snapshot aplikasi yang tersimpan terakhir memakai data sampai 3 Desember 2026 dan membatasi ramalan ke 1–5 hari kerja. Lihat `artifacts/metadata_final.json` untuk metadata yang berlaku.
+- Snapshot aplikasi yang tersimpan terakhir memakai data sampai 3 Desember 2026 dan membatasi ramalan ke 1–5 hari kerja. Lihat `backend/artifacts/metadata_final.json` untuk metadata yang berlaku.
 
 ## Tahapan kerja
 
@@ -141,7 +141,7 @@ Jangan menentukan model default hanya dari angka ringkasan run lama. Gunakan has
 
 **Selesai jika:** Cara aplikasi menghasilkan prediksi sudah ditetapkan dan sesuai dengan rentang horizon yang tervalidasi.
 
-**Keputusan:** Artefak final dibatasi ke 1–5 hari kerja dan memakai strategi per komoditas yang dipilih pada origin sebelum 2024-01-01, lalu evaluasi prediksi titik dilakukan pada 13 origin setelahnya. Pemilihan berdasarkan rata-rata MAE horizon 1–5. Strategi yang tersimpan: Naive untuk beras, ARIMA untuk bawang dan cabai merah keriting, LightGBM-BlockBagging untuk cabai rawit, serta LightGBM-Bagging untuk minyak goreng. Pemilihan minyak memakai Bagging karena MAE development dekat dengan ARIMA dan menghindari risiko konvergensi ARIMA. LSTM satu seed hanya kandidat pembanding, tidak dipilih. Strategi per commodity ada di `artifacts/metadata_final.json`.
+**Keputusan:** Artefak final dibatasi ke 1–5 hari kerja dan memakai strategi per komoditas yang dipilih pada origin sebelum 2024-01-01, lalu evaluasi prediksi titik dilakukan pada 13 origin setelahnya. Pemilihan berdasarkan rata-rata MAE horizon 1–5. Strategi yang tersimpan: Naive untuk beras, ARIMA untuk bawang dan cabai merah keriting, LightGBM-BlockBagging untuk cabai rawit, serta LightGBM-Bagging untuk minyak goreng. Pemilihan minyak memakai Bagging karena MAE development dekat dengan ARIMA dan menghindari risiko konvergensi ARIMA. LSTM satu seed hanya kandidat pembanding, tidak dipilih. Strategi per commodity ada di `backend/artifacts/metadata_final.json`.
 
 **Hasil evaluasi enam model (origin sama, h=1–5):** Rata-rata sama-bobot MAE komoditas ARIMA 1,529% perubahan log; LSTM 1,601%; BlockBagging 1,603%; Bagging 1,642%; LightGBM tunggal 1,697%; Naive 1,987%. Ini adalah rata-rata ringkasan per komoditas (lalu horizon), bukan penggabungan seluruh baris prediksi; jumlah origin valid per komoditas 26–27. ARIMA terendah pada keseluruhan kandidat, tetapi konvergen pada 122 dari 150 fit dan 51/150 baris fit memiliki satu atau lebih warning. Hasil stabilitas per komoditas ada di `recursive_model_comparison_arima_convergence.csv`. Model dengan rata-rata MAE terendah per komoditas pada keseluruhan origin notebook 09 adalah ARIMA untuk bawang, cabai merah keriting, dan minyak; Naive untuk beras; BlockBagging untuk cabai rawit. Notebook 10 memilih hanya dengan development sebelum cutoff, sehingga pemenang final minyak menjadi Bagging. Angka LSTM eksploratif (satu seed); Bagging memakai 10 anggota.
 
@@ -170,11 +170,11 @@ Joblib menyimpan objek Python. Logika iterasi multi-horizon, pembentukan fitur p
 4. Uji semua komoditas serta beberapa horizon pendek dan panjang.
 5. Pastikan metadata menjelaskan versi Python/dependensi dan tanggal data latih.
 
-**Keluaran utama:** Notebook `10_final_joblib.ipynb`, `artifacts/food_price_model_final.joblib` sebagai snapshot final, `artifacts/food_price_model.joblib` sebagai artefak yang dibaca aplikasi, `artifacts/metadata_final.json`, dan catatan validasi.
+**Keluaran utama:** Notebook `10_final_joblib.ipynb`, `backend/artifacts/food_price_model_final.joblib` sebagai satu-satunya artefak runtime final, `backend/artifacts/metadata_final.json`, dan catatan validasi.
 
 **Selesai jika:** Artefak bisa dimuat ulang dan menghasilkan prediksi yang konsisten dengan hasil notebook.
 
-**Hasil:** `10_final_joblib.ipynb` membuat `artifacts/food_price_model.joblib` dengan model per komoditas, sejarah fitur, urutan fitur, metadata versi, dan kuantil kalibrasi horizon 1–5. Reload menghasilkan prediksi identik untuk semua komoditas pada horizon 1 dan 5.
+**Hasil:** `10_final_joblib.ipynb` membuat `backend/artifacts/food_price_model_final.joblib` dengan model per komoditas, sejarah fitur, urutan fitur, metadata versi, dan kuantil kalibrasi horizon 1–5. Reload menghasilkan prediksi identik untuk semua komoditas pada horizon 1 dan 5.
 
 ### 6. Bangun backend prediksi dan web interaktif
 
@@ -207,7 +207,7 @@ Tanggal tujuan dihitung dari tanggal data terakhir; pilihan tanggal bebas belum 
 
 **Selesai jika:** Permintaan dari web diteruskan ke backend, diproses oleh artefak model, dan ditampilkan dengan tanggal serta satuan yang benar.
 
-**Hasil:** `app.py` menyediakan backend HTTP lokal, sedangkan `web/` menyediakan antarmuka responsif dengan pilihan komoditas/horizon, grafik, estimasi rupiah/kg, rentang interval, tanggal data, dan batas cakupan. Jalankan dengan `python app.py` setelah memasang dependency. Aplikasi hanya menerima horizon 1–5 hari kerja.
+**Hasil:** Backend FastAPI kanonis berada di `backend/`; `app.py` di root meneruskannya untuk pemakaian lokal. Frontend React di `frontend/` menyediakan pilihan komoditas/horizon, grafik, estimasi rupiah/kg, rentang interval, tanggal data, dan batas cakupan. Jalankan backend lokal dengan `python app.py` setelah memasang dependency. Aplikasi hanya menerima horizon 1–5 hari kerja.
 
 ### 7. Validasi alur pengguna dan rencana pemeliharaan
 

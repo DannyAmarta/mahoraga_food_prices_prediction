@@ -9,12 +9,12 @@
 5. Jalankan `09_joblib_evaluation.ipynb` untuk membandingkan enam kandidat satu hari pada origin yang sama dan menulis ramalan per-origin.
 6. Tinjau metrik per komoditas, horizon, serta periode di `outputs/experiments/recursive/`. Periksa tanggal data terakhir, jumlah origin, sampel kalibrasi, coverage, lebar interval, konvergensi ARIMA, dan interval score. Jangan memperluas batas horizon hanya dari coverage gabungan.
 7. Jalankan `10_final_joblib.ipynb` untuk memilih strategi per komoditas dari split temporal, mengevaluasi holdout, membangun artefak final, mencocokkan prediksi setelah reload, dan mempromosikan berkas aplikasi.
-8. Periksa `artifacts/metadata_final.json`, `outputs/experiments/recursive/final_model_holdout_point_metrics.csv`, dan `final_model_holdout_interval_metrics.csv`. Pastikan tanggal data dan strategi sesuai keputusan yang disetujui.
+8. Periksa `backend/artifacts/metadata_final.json`, `outputs/experiments/recursive/final_model_holdout_point_metrics.csv`, dan `final_model_holdout_interval_metrics.csv`. Pastikan tanggal data dan strategi sesuai keputusan yang disetujui.
 9. Jalankan validasi alur aplikasi sebelum memakai snapshot baru. Simpan salinan artefak lama dengan versi/tanggal agar bisa dipulihkan.
 
-Urutan di atas menjelaskan alur notebook, bukan klaim bahwa setiap notebook tersimpan berhasil Run All. Pada output notebook 06 yang diaudit, sel metrik berjalan tetapi sel grafik terakhir gagal dengan `NameError: name 'plt' is not defined`. Audit dokumentasi ini tidak menjalankan ulang notebook. Sebelum menyatakan pembaruan lengkap, perbaiki/selesaikan error itu dan simpan run serta manifest baru.
+Urutan di atas menjelaskan alur notebook, bukan klaim bahwa setiap notebook tersimpan berhasil Run All. Output lama notebook 06 pernah mencatat `NameError` karena `plt` belum diimpor; sel grafik sekarang mengimpor `matplotlib.pyplot` secara mandiri. Perubahan ini belum dijalankan ulang dan tidak memperbarui hasil eksperimen atau manifest.
 
-`08_joblib_creation.ipynb` membuat artefak LightGBM tunggal untuk pembanding historis. Notebook itu menulis nama artefak yang sama dengan aplikasi dan dapat menimpa model campuran final. Lewati notebook 08 saat pembaruan aplikasi biasa; bila terlanjur menjalankannya setelah notebook 10, jalankan kembali notebook 10.
+`08_joblib_creation.ipynb` membuat artefak LightGBM tunggal untuk pembanding historis di `artifacts/food_price_model_comparison.joblib`. Artefak ini terpisah dari model runtime. Notebook 10 adalah satu-satunya sumber artefak final aplikasi di `backend/artifacts/food_price_model_final.joblib`.
 
 ## Keputusan seleksi dan evaluasi
 
@@ -37,7 +37,7 @@ Backend menyediakan `GET /api/meta` dan `POST /api/predict`. Prediksi menerima `
 
 Tanggal tujuan dihitung dari tanggal data terakhir pada artefak menggunakan hari Senin–Jumat; hari libur nasional tidak dikecualikan. Model tidak dilatih ulang ketika aplikasi dijalankan.
 
-Artefak aplikasi terbaru (`artifacts/food_price_model.joblib`, metadata `artifacts/metadata_final.json`) mendukung horizon integer **1, 2, 3, 4, atau 5 hari kerja**. Horizon 6–365 yang diuji notebook 06 hanya hasil eksperimen dan tidak bisa diminta melalui aplikasi. ARIMA mengeluarkan jalur forecast multi-step secara langsung; Naive meneruskan perubahan nol; LightGBM ensemble mengiterasi prediksi satu langkah dengan riwayat simulasi. Ketiga mekanisme itu memiliki arti komputasi berbeda, tetapi antarmuka tetap hanya menawarkan integer horizon 1–5.
+Artefak aplikasi kanonis (`backend/artifacts/food_price_model_final.joblib`, metadata `backend/artifacts/metadata_final.json`) mendukung horizon integer **1, 2, 3, 4, atau 5 hari kerja**. Horizon 6–365 yang diuji notebook 06 hanya hasil eksperimen dan tidak bisa diminta melalui aplikasi. ARIMA mengeluarkan jalur forecast multi-step secara langsung; Naive meneruskan perubahan nol; LightGBM ensemble mengiterasi prediksi satu langkah dengan riwayat simulasi. Ketiga mekanisme itu memiliki arti komputasi berbeda, tetapi antarmuka tetap hanya menawarkan integer horizon 1–5.
 
 ## Perangkat komputasi
 

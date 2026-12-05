@@ -153,7 +153,7 @@ ARIMA memiliki MAE rata-rata terendah tetapi hanya konvergen pada 122 dari 150 f
 
 Data terproses dan keluaran riset yang tersimpan berubah pada run terbaru. `outputs/experiments/baseline_manifest.json` masih merekam snapshot 2 Desember 2026; hash di dalamnya tidak lagi cocok dengan data dan metrik yang sekarang berada di repo. Karena itu, manifest tersebut **bukan provenance yang valid untuk berkas keluaran terkini**. Buat ulang manifest setelah run baseline lengkap sebelum menggunakannya untuk audit reproduksibilitas.
 
-Snapshot aplikasi terbaru dijelaskan oleh `artifacts/metadata_final.json` (data terakhir 3 Desember 2026, horizon maksimum 5 hari kerja). Angka holdout aplikasi ada di `outputs/experiments/recursive/final_model_holdout_point_metrics.csv` dan `final_model_holdout_interval_metrics.csv`. Berkas ini berasal dari hasil tersimpan; tanpa log eksekusi lengkap dan manifest yang cocok, jangan menganggapnya bukti bahwa semua notebook 00–10 baru saja dijalankan dari awal dengan kode yang sama.
+Snapshot aplikasi terbaru dijelaskan oleh `backend/artifacts/metadata_final.json` (data terakhir 3 Desember 2026, horizon maksimum 5 hari kerja). Angka holdout aplikasi ada di `outputs/experiments/recursive/final_model_holdout_point_metrics.csv` dan `final_model_holdout_interval_metrics.csv`. Berkas ini berasal dari hasil tersimpan; tanpa log eksekusi lengkap dan manifest yang cocok, jangan menganggapnya bukti bahwa semua notebook 00–10 baru saja dijalankan dari awal dengan kode yang sama.
 
 Untuk membangun ulang baseline riset, jalankan notebook 01–05 berurutan. Hasil utama berada di `outputs/experiments/point_forecast_metrics_summary.csv`, `metrics_overall.csv`, `metrics_events.csv`, `extreme_cases.csv`, serta folder `sensitivity/` dan `province/`.
 
@@ -169,11 +169,11 @@ Model prediksi titik mencakup lima model pada horizon 1 hari dan empat model pad
 | [`03_training.ipynb`](03_training.ipynb) | Membuat prediksi rolling-origin untuk model dan horizon penelitian | `outputs/forecasts/`, `outputs/forecasts_h5/`, `outputs/forecasts_h20/` |
 | [`04_inference.ipynb`](04_inference.ipynb) | Membentuk interval dan metrik untuk horizon 1/5/20 dalam satu Run All | `outputs/experiments/` dan subfolder `h5/`, `h20/` |
 | [`05_evaluation.ipynb`](05_evaluation.ipynb) | Mengukur akurasi semua model, menguji interval, sensitivity dan provinsi, membandingkan horizon, serta menganalisis extreme case | `outputs/experiments/` |
-| [`06_recursive_horizon.ipynb`](06_recursive_horizon.ipynb) | Membandingkan prediksi berulang, Naive, dan prediksi langsung pada horizon 1–365; sel grafik terakhir pada output tersimpan gagal karena `plt` tidak didefinisikan | `outputs/experiments/recursive/` |
+| [`06_recursive_horizon.ipynb`](06_recursive_horizon.ipynb) | Membandingkan prediksi berulang, Naive, dan prediksi langsung pada horizon 1–365; sel grafik mengimpor `matplotlib.pyplot` secara mandiri | `outputs/experiments/recursive/` |
 | [`07_multi_step_intervals.ipynb`](07_multi_step_intervals.ipynb) | Mengkalibrasi serta mengevaluasi interval prediksi berulang | `outputs/experiments/recursive/` |
-| [`08_joblib_creation.ipynb`](08_joblib_creation.ipynb) | Membuat artefak awal LightGBM tunggal sebagai pembanding; bukan artefak final | `artifacts/food_price_model.joblib` (dapat menimpa berkas final) |
+| [`08_joblib_creation.ipynb`](08_joblib_creation.ipynb) | Membuat artefak awal LightGBM tunggal sebagai pembanding; bukan artefak final | `artifacts/food_price_model_comparison.joblib` |
 | [`09_joblib_evaluation.ipynb`](09_joblib_evaluation.ipynb) | Membandingkan enam kandidat dengan rolling-origin untuk horizon 1–5 dan menyimpan hasil per-origin | `outputs/experiments/recursive/` |
-| [`10_final_joblib.ipynb`](10_final_joblib.ipynb) | Memilih model per komoditas dari development, mengevaluasi holdout, lalu membangun dan memvalidasi artefak final | `artifacts/food_price_model.joblib`, `artifacts/metadata_final.json` |
+| [`10_final_joblib.ipynb`](10_final_joblib.ipynb) | Memilih model per komoditas dari development, mengevaluasi holdout, lalu membangun dan memvalidasi artefak final serta menyinkronkan berkas runtime | `backend/artifacts/food_price_model_final.joblib`, `backend/artifacts/metadata_final.json` |
 
 Notebook pendamping [`_shared_helpers.ipynb`](_shared_helpers.ipynb) berisi konfigurasi, fitur, model, dan metode interval yang dipakai bersama. Notebook tersebut diimpor oleh tahap terkait; tidak perlu dijalankan sendiri.
 
@@ -249,7 +249,7 @@ Parameter LightGBM dan LSTM saat ini berjalan dengan konfigurasi CPU. ARIMA juga
 
 ## Aplikasi web lokal (eksperimental)
 
-Aplikasi terdiri dari frontend React/Vite di `frontend/` dan backend FastAPI di root repo. Frontend adalah halaman editorial interaktif berbahasa Indonesia untuk menjelajahi temuan riset, evaluasi kandidat model, proyeksi harga Joblib, serta perbandingan harga provinsi. Backend menyajikan metadata dan inferensi dari artefak lokal. Aplikasi tidak melatih ulang model ketika dibuka dan belum ditujukan sebagai layanan publik atau operasional.
+Aplikasi terdiri dari frontend React/Vite di `frontend/` dan satu backend FastAPI kanonis di `backend/`. `app.py` dan `food_price_service.py` di root hanya menjadi entrypoint/compatibility wrapper untuk menjalankan backend dan menjaga import notebook tetap berfungsi. Backend menyajikan metadata dan inferensi dari artefak final di `backend/artifacts/food_price_model_final.joblib`. Aplikasi tidak melatih ulang model ketika dibuka dan belum ditujukan sebagai layanan publik atau operasional.
 
 ### Isi frontend
 
@@ -282,7 +282,7 @@ npm ci
 npm run dev
 ```
 
-Buka `http://127.0.0.1:5173`. Server Vite meneruskan permintaan `/api/*` ke backend `http://127.0.0.1:8000`. Backend juga menyajikan UI statis lama di `http://127.0.0.1:8000`; untuk frontend React terbaru gunakan alamat Vite. Perintah `npm run build` membuat hasil build produksi di `frontend/dist`, sedangkan `npm run preview` menyajikan build tersebut untuk pratinjau lokal.
+Buka `http://127.0.0.1:5173`. Server Vite meneruskan permintaan `/api/*` ke backend `http://127.0.0.1:8000`. Perintah `npm run build` membuat hasil build produksi di `frontend/dist`, sedangkan `npm run preview` menyajikan build tersebut untuk pratinjau lokal.
 
 ### Deploy frontend ke Vercel
 
@@ -290,7 +290,7 @@ Saat mengimpor repo, pilih `frontend/` sebagai **Root Directory**. Vercel akan m
 
 ### Deploy backend ke Vercel
 
-Backend siap deploy mandiri dari salinan di `backend/`; file penelitian dan aplikasi lokal di root tetap tersedia. Buat project Vercel terpisah dari repo yang sama, pilih `backend/` sebagai **Root Directory**, lalu deploy. `backend/vercel.json` menyertakan artefak final, helper notebook, dan dua berkas evaluasi yang dibutuhkan fungsi; backend ini hanya melayani API.
+Backend siap deploy mandiri dari `backend/`. Buat project Vercel terpisah dari repo yang sama, pilih `backend/` sebagai **Root Directory**, lalu deploy dengan preset Container. `backend/Dockerfile.vercel` memasang GNU OpenMP runtime untuk LightGBM dan mengemas artefak final, helper, serta berkas evaluasi yang dibutuhkan API.
 
 Setelah domain frontend tersedia, tambahkan `FOOD_PRICE_CORS_ORIGINS` di **Project Settings → Environment Variables** pada project backend. Isinya origin frontend, tanpa path, misalnya `https://mahoraga.example` (pisahkan beberapa origin dengan koma). Pada project frontend, set `VITE_API_BASE_URL` ke origin backend HTTPS tanpa garis miring di akhir, lalu buat deployment baru. Backend memakai `backend/artifacts/food_price_model_final.joblib` secara default; `FOOD_PRICE_ARTIFACT` hanya diperlukan bila ingin memilih path artefak lain.
 
@@ -304,4 +304,8 @@ Frontend menggunakan React, Vite, Tailwind CSS, GSAP, dan ScrollTrigger. Kompone
 
 Frontend menyediakan pilihan cepat 1, 5, dan 20 hari serta input horizon kustom. Backend menghitung jalur satu langkah per hari kerja dan tidak menerapkan batas horizon produk tetap; tanggal mengikuti kalender Senin–Jumat tanpa mengecualikan hari libur nasional. Interval empiris 90% dari artefak hanya tersedia sampai horizon kalibrasi yang dikirim oleh `/api/meta` (saat ini horizon 1–5); di luar itu UI menampilkan jalur titik dan memberi keterangan bahwa interval tidak tersedia. Evaluasi historis untuk horizon 1–5 berasal dari holdout strategi Joblib terpilih, sementara metrik horizon 6–365 berasal dari benchmark Recursive LightGBM notebook 06 dan bukan strategi yang menghasilkan proyeksi itu. Di atas 365 hari, metrik historis tidak ditampilkan.
 
-Backend lokal di root menggunakan `artifacts/food_price_model.joblib`; salinan untuk deploy di `backend/` menggunakan `backend/artifacts/food_price_model_final.joblib`. Lokasi artefak dapat diganti dengan `FOOD_PRICE_ARTIFACT`; host dan port backend lokal dapat diatur dengan `FOOD_PRICE_HOST` dan `FOOD_PRICE_PORT` (default `127.0.0.1:8000`). Notebook 08 membuat artefak pembanding lama dan dapat menimpa artefak bernama `food_price_model.joblib`; salinan deploy mengambil artefak final bernama eksplisit.
+Backend lokal maupun deployment memakai implementasi dan artefak yang sama di `backend/`; lokasi artefak dapat diganti dengan `FOOD_PRICE_ARTIFACT`. Host dan port lokal dapat diatur dengan `FOOD_PRICE_HOST` dan `FOOD_PRICE_PORT` (default `127.0.0.1:8000`). Artefak pembanding dari notebook 08 disimpan sebagai `artifacts/food_price_model_comparison.joblib` dan tidak dipakai oleh aplikasi. Notebook 10 menghasilkan artefak runtime kanonis dan menyinkronkan helper serta CSV evaluasi ke `backend/`.
+
+## Lisensi
+
+Kode dan dokumentasi asli proyek ini dilisensikan di bawah MIT; lihat [LICENSE](LICENSE). Lisensi ini tidak memberikan hak atas data PIHPS, aset media seperti `frontend/public/assets/Mahoraga.webp`, atau dependency pihak ketiga. Lihat [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) dan ketentuan pemilik sumber masing-masing.
