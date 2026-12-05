@@ -29,38 +29,75 @@ export default function ForecastPanel({ forecast, loading, commodityName, modelN
   const [visiblePathCount, setVisiblePathCount] = useState(40);
 
   useGSAP(() => {
-    if (!forecast || !lineRef.current) return;
+    const panel = panelRef.current;
+    if (!panel) return;
+
+    if (!forecast) {
+      const placeholderPath = panel.querySelector("[data-placeholder-trajectory]");
+      const placeholderPoint = panel.querySelector("[data-placeholder-point]");
+      const placeholderCursor = panel.querySelector("[data-placeholder-cursor]");
+      const placeholderCopy = panel.querySelector(".forecast-placeholder-copy");
+      if (!placeholderPath) return;
+      const length = placeholderPath.getTotalLength();
+      const reveal = gsap.timeline({ paused: true });
+      reveal.fromTo(placeholderPath, { strokeDasharray: length, strokeDashoffset: length }, { strokeDashoffset: 0, duration: 2.8, ease: "none" }, 0);
+      let cursorMotion;
+      if (placeholderCursor) {
+        const cursorProgress = { length: 0 };
+        const moveCursor = () => {
+          const point = placeholderPath.getPointAtLength(cursorProgress.length);
+          placeholderCursor.setAttribute("cx", point.x);
+          placeholderCursor.setAttribute("cy", point.y);
+        };
+        moveCursor();
+        gsap.set(placeholderCursor, { autoAlpha: 0, scale: 0.6, transformOrigin: "center center" });
+        reveal.to(placeholderCursor, { autoAlpha: 1, scale: 1, duration: 0.3, ease: "power2.out" }, 0.05);
+        cursorMotion = gsap.to(cursorProgress, { length, duration: 2.8, ease: "none", repeat: -1, yoyo: true, paused: true, onUpdate: moveCursor });
+      }
+      if (placeholderPoint) {
+        reveal.fromTo(placeholderPoint, { scale: 0.55, autoAlpha: 0, transformOrigin: "center center" }, { scale: 1, autoAlpha: 1, duration: 0.55, ease: "back.out(2.2)" }, 2.45);
+        reveal.to(placeholderPoint, { scale: 1.35, duration: 0.4, repeat: 2, yoyo: true, ease: "sine.inOut" }, "<+0.1");
+      }
+      if (placeholderCopy) reveal.from(placeholderCopy, { y: 24, autoAlpha: 0, filter: "blur(8px)", duration: 0.95, ease: "power3.out" }, 0.4);
+      const enter = () => { reveal.restart(); cursorMotion?.restart(); };
+      const leave = () => { reveal.pause(0); cursorMotion?.pause(0); };
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => (entry.isIntersecting ? enter() : leave()));
+      }, { threshold: 0.08, rootMargin: "0px 0px -12% 0px" });
+      observer.observe(panel);
+      return () => observer.disconnect();
+    }
+
+    if (!lineRef.current) return;
     const length = lineRef.current.getTotalLength();
-    gsap.fromTo(lineRef.current, { strokeDasharray: length, strokeDashoffset: length }, { strokeDashoffset: 0, duration: 1.35, ease: "power2.out" });
-    gsap.fromTo(".forecast-result h3, .forecast-result .rounded-2xl", { y: 18, opacity: 0 }, { y: 0, opacity: 1, duration: 0.65, stagger: 0.08, ease: "power3.out" });
+    gsap.fromTo(lineRef.current, { strokeDasharray: length, strokeDashoffset: length }, { strokeDashoffset: 0, duration: 2.6, ease: "none" });
+    gsap.fromTo(".forecast-chart-stage", { y: 30, autoAlpha: 0, filter: "blur(7px)" }, { y: 0, autoAlpha: 1, filter: "blur(0px)", duration: 1.05, ease: "power3.out" });
+    gsap.fromTo(".forecast-insights > *", { y: 24, autoAlpha: 0, filter: "blur(5px)" }, { y: 0, autoAlpha: 1, filter: "blur(0px)", duration: 0.9, stagger: 0.18, ease: "power3.out" });
     ScrollTrigger.refresh();
   }, { scope: panelRef, dependencies: [forecast] });
 
   useEffect(() => {
-    if (loading && panelRef.current) gsap.to(panelRef.current, { scale: 0.995, duration: 0.3, ease: "power2.out" });
-    if (!loading && panelRef.current) gsap.to(panelRef.current, { scale: 1, duration: 0.55, ease: "back.out(1.8)" });
+    if (loading && panelRef.current) gsap.to(panelRef.current, { scale: 0.997, duration: 0.25, ease: "power2.out" });
+    if (!loading && panelRef.current) gsap.to(panelRef.current, { scale: 1, duration: 0.4, ease: "power2.out" });
   }, [loading]);
 
   useEffect(() => setVisiblePathCount(40), [forecast]);
 
   if (!forecast) {
     return (
-        <div ref={panelRef} className="forecast-result flex min-h-[430px] flex-col justify-between overflow-hidden rounded-[1.7rem] border border-ink/10 bg-[#eeece3] p-6 md:p-8" data-forecast-panel>
-        <div className="flex items-center justify-between text-[10px] uppercase tracking-[.2em] text-ink/50"><span>Output Joblib</span><span className="flex items-center gap-2"><i className="size-2 rounded-full bg-forest/60" />Horizon {horizon} hari kerja</span></div>
-        <div>
-          <div className={`chart-placeholder ${loading ? "is-loading" : ""}`} aria-hidden="true">
-            <svg viewBox="0 0 720 250" className="h-auto w-full" preserveAspectRatio="none">
-              {[55, 110, 165, 220].map((y) => <line key={y} x1="0" y1={y} x2="720" y2={y} stroke="#c9c8be" strokeWidth="1" strokeDasharray="2 7" />)}
-              <path d="M0 166 C110 150 155 184 250 137 S390 160 475 113 S600 126 720 76" fill="none" stroke="#a9b59b" strokeWidth="2" strokeDasharray="5 9" />
-              <circle cx="545" cy="101" r="7" fill="#d8ed68" stroke="#183d2b" strokeWidth="2" />
-            </svg>
-          </div>
-          <div className="mt-4 flex justify-between text-[10px] text-ink/50"><span>Chart akan membaca data model</span><span>Proyeksi · {horizon} hari kerja</span></div>
+      <div ref={panelRef} className="forecast-result forecast-placeholder" data-forecast-panel>
+        <div className="forecast-panel-topline"><span>Pratinjau pembacaan</span><span>{commodityName || "Komoditas"} <i /> {horizon} hari kerja</span></div>
+        <div className="forecast-placeholder-chart">
+          <svg viewBox="0 0 900 300" className="chart-svg h-auto w-full" preserveAspectRatio="none" aria-hidden="true">
+            {[60, 120, 180, 240].map((y) => <line key={y} x1="0" y1={y} x2="900" y2={y} stroke="#d7d5ca" strokeWidth="1" strokeDasharray="2 8" />)}
+            <path d="M0 202 C110 198 145 151 250 168 S400 127 510 147 S660 92 760 116 S845 78 900 63" fill="none" stroke="#9aa28d" strokeWidth="3" strokeDasharray="7 10" opacity=".32" />
+            <path data-placeholder-trajectory d="M0 202 C110 198 145 151 250 168 S400 127 510 147 S660 92 760 116 S845 78 900 63" fill="none" stroke="#52725c" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+            <circle data-placeholder-cursor cx="0" cy="202" r="10" fill="#b9ca8b" stroke="#294936" strokeWidth="2" />
+            <circle data-placeholder-point cx="760" cy="116" r="7" fill="#294936" stroke="#f5f2ea" strokeWidth="3" />
+          </svg>
+          <div className="forecast-placeholder-copy"><span className="font-editorial text-3xl">Siap membaca jalur harga.</span><p>{loading ? "Model sedang menghitung proyeksi…" : "Jalankan proyeksi untuk melihat riwayat, sasaran harga, dan rentang kalibrasinya."}</p></div>
         </div>
-        <div className="flex items-end justify-between gap-5 border-t border-ink/15 pt-5">
-          <div><span className="block text-[9px] uppercase tracking-[.18em] text-ink/50">Strategi terpilih · {commodityName}</span><strong className="mt-1 block font-editorial text-2xl font-normal">{loading ? "Joblib sedang menghitung…" : modelName}</strong><p className="mt-2 max-w-lg text-xs leading-5 text-ink/55">Masukkan horizon berapa pun. Jalur dihitung satu hari per langkah; rentang kalibrasi empiris tersedia sampai 5 hari.</p></div>
-          <span className="font-editorial text-5xl text-forest/25">↗</span>
-        </div>
+        <div className="forecast-placeholder-foot"><span>Strategi Joblib terpilih</span><strong>{loading ? "Sedang menghitung…" : modelName}</strong><span className="forecast-placeholder-mark">↗</span></div>
       </div>
     );
   }
@@ -75,7 +112,7 @@ export default function ForecastPanel({ forecast, loading, commodityName, modelN
   const min = prices.reduce((value, price) => Math.min(value, price), Infinity);
   const max = prices.reduce((value, price) => Math.max(value, price), -Infinity);
   const pad = (max - min) * 0.13 || 1;
-  const bounds = { left: 8, right: 712, top: 18, bottom: 220, min: min - pad, max: max + pad, count: allPoints.length };
+  const bounds = { left: 8, right: 892, top: 18, bottom: 270, min: min - pad, max: max + pad, count: allPoints.length };
   const historyPath = makePath(history, bounds);
   const forecastStart = history.length - 1;
   const forecastValues = [history.at(-1), ...path].filter(Boolean);
@@ -85,46 +122,47 @@ export default function ForecastPanel({ forecast, loading, commodityName, modelN
   const [, upperY] = pointFor(allPoints.length - 1, interval?.upper ?? 0, bounds);
 
   return (
-    <div ref={panelRef} className="forecast-result overflow-hidden rounded-[1.7rem] border border-ink/10 bg-[#eeece3] p-6 md:p-8" data-forecast-panel>
-      <div className="flex flex-wrap items-start justify-between gap-5">
-        <div><span className="text-[10px] uppercase tracking-[.2em] text-ink/50">{forecast.commodity || commodityName} · {forecast.horizon_business_days || horizon} hari kerja</span><h3 className="mt-4 font-editorial text-4xl tracking-[-.04em] md:text-5xl">Rp {formatMoney(forecast.price_point_rupiah_per_kg)}<span className="ml-2 font-sans text-xs tracking-normal text-ink/50">/ kg</span></h3><p className="mt-2 text-xs text-ink/55">Target {formatDate(forecast.target_date)}</p><p className="mt-3 inline-flex rounded-full bg-forest/10 px-3 py-1 text-[10px] uppercase tracking-[.12em] text-forest">Model · {forecast.selected_model || modelName}</p></div>
-        {interval ? <div className="rounded-2xl bg-[#dfe7d5] px-4 py-3"><span className="block text-[9px] uppercase tracking-[.15em] text-ink/50">Rentang kalibrasi · nominal {Math.round(intervalLevel * 100)}%</span><strong className="mt-1 block font-editorial text-lg font-normal">Rp {formatMoney(interval.lower)} – {formatMoney(interval.upper)}</strong></div> : <div className="max-w-sm rounded-2xl border border-amber-800/20 bg-amber-100/60 px-4 py-3"><span className="block text-[9px] uppercase tracking-[.15em] text-amber-900/65">Rentang kalibrasi</span><strong className="mt-1 block text-sm font-medium text-amber-950">Belum tersedia untuk horizon ini</strong><p className="mt-1 text-[10px] leading-4 text-amber-950/70">Artefak hanya mengkalibrasi interval sampai 5 hari.</p></div>}
+    <div ref={panelRef} className="forecast-result" data-forecast-panel>
+      <div className="forecast-panel-topline"><span>Hasil proyeksi</span><span>{forecast.commodity || commodityName} <i /> {forecast.horizon_business_days || horizon} hari kerja</span></div>
+      <div className="forecast-result-grid">
+        <section className="forecast-chart-stage" aria-label="Grafik riwayat dan proyeksi harga">
+          <div className="forecast-chart-heading"><div><span className="forecast-overline">Harga nasional · Rp/kg</span><h3 className="font-editorial text-2xl md:text-3xl">Riwayat & kemungkinan</h3></div><div className="forecast-chart-legend"><span><i className="actual-line" />Aktual</span><span><i className="projected-line" />Proyeksi</span>{interval && <span><i className="interval-mark" />Rentang</span>}</div></div>
+          <div className="relative">
+            <svg viewBox="0 0 900 300" className="chart-svg h-auto w-full" role="img" aria-label={`Riwayat dan proyeksi harga ${forecast.commodity || commodityName}`}>
+              {[60, 120, 180, 240].map((y) => <line key={y} x1="0" y1={y} x2="900" y2={y} stroke="#d7d5ca" strokeWidth="1" strokeDasharray="2 8" />)}
+              {interval && <line x1={lowerX} y1={Math.min(lowerY, upperY)} x2={lowerX} y2={Math.max(lowerY, upperY)} stroke="#bfc8ad" strokeWidth="16" strokeLinecap="round" />}
+              {history.length > 1 && <line x1={pointFor(forecastStart, history.at(-1)?.price ?? 0, bounds)[0]} y1="12" x2={pointFor(forecastStart, history.at(-1)?.price ?? 0, bounds)[0]} y2="280" stroke="#b8b5aa" strokeWidth="1" strokeDasharray="4 7" />}
+              <path d={historyPath} fill="none" stroke="#819078" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+              <path ref={lineRef} d={forecastPath} fill="none" stroke="#294936" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" strokeDasharray="9 7" />
+              <circle cx={targetX} cy={targetY} r="7" fill="#294936" stroke="#f5f2ea" strokeWidth="3" />
+              {interval && <><circle cx={lowerX} cy={upperY} r="3.5" fill="#75836a" /><circle cx={lowerX} cy={lowerY} r="3.5" fill="#75836a" /></>}
+            </svg>
+          </div>
+          <div className="forecast-chart-dates"><span>{formatDate(history[0]?.date)}</span><span>Mulai proyeksi</span><span>{formatDate(path.at(-1)?.date)}</span></div>
+        </section>
+
+        <aside className="forecast-insights">
+          <div className="forecast-price-block"><span className="forecast-overline">Harga sasaran · {formatDate(forecast.target_date)}</span><h3 className="font-editorial text-4xl tracking-[-.045em] md:text-5xl">Rp {formatMoney(forecast.price_point_rupiah_per_kg)}</h3><span className="forecast-model-tag">Model · {forecast.selected_model || modelName}</span></div>
+          {interval ? <div className="forecast-interval"><span className="forecast-overline">Rentang kalibrasi · nominal {Math.round(intervalLevel * 100)}%</span><strong>Rp {formatMoney(interval.lower)} – {formatMoney(interval.upper)}</strong><p>Interval empiris pada tanggal sasaran, bukan jaminan harga.</p></div> : <div className="forecast-warning"><span className="forecast-overline">Rentang kalibrasi</span><strong>Belum tersedia untuk horizon ini</strong><p>Artefak hanya mengkalibrasi interval sampai 5 hari.</p></div>}
+          {forecast.evaluation?.mae_log_change_pct != null ? <div className="forecast-evaluation">
+            <div><span className="forecast-overline">Backtest · {forecast.evaluation.model}</span><p className="forecast-evaluation-note">{forecast.evaluation.sample_count} origin historis · horizon sama</p></div>
+            <div className="forecast-metric-pair"><div><span>MAE</span><strong>{forecast.evaluation.mae_log_change_pct.toFixed(2)}%</strong></div><div><span>RMSE</span><strong>{forecast.evaluation.rmse_log_change_pct.toFixed(2)}%</strong></div></div>
+            {forecast.evaluation.mae_rupiah_per_kg != null && <p className="forecast-eval-rupiah">MAE harga acuan · Rp {formatMoney(forecast.evaluation.mae_rupiah_per_kg)}/kg</p>}
+            {forecast.evaluation.warning && <p className="forecast-eval-warning">{forecast.evaluation.warning}</p>}
+          </div> : <div className="forecast-warning">{forecast.evaluation?.warning || "Metrik historis untuk horizon ini belum tersedia."}</div>}
+        </aside>
       </div>
-      {isNaiveForecast && <p className="mt-4 rounded-xl border border-ink/10 bg-white/60 px-4 py-3 text-[10px] leading-5 text-ink/70">Model Naive memakai asumsi harga tidak berubah dari catatan terakhir. Karena itu, proyeksi {forecast.horizon_business_days} hari ini datar di Rp {formatMoney(forecast.price_point_rupiah_per_kg)}/kg. Ini keluaran model yang dipilih dari evaluasi, bukan grafik yang gagal memuat prediksi.</p>}
-      {forecast.evaluation?.mae_log_change_pct != null ? <div className="mt-6 rounded-2xl border border-ink/10 bg-white/70 p-4 md:p-5">
-        <div className="flex flex-wrap items-baseline justify-between gap-3"><div><span className="text-[9px] uppercase tracking-[.18em] text-ink/45">Metrik backtest · {forecast.evaluation.model}</span><p className="mt-1 text-[10px] text-ink/55">Horizon sama · {forecast.evaluation.sample_count} origin historis</p></div><span className="text-[9px] text-ink/45">Perubahan log kumulatif</span></div>
-        <div className="mt-4 grid grid-cols-2 gap-3"><div><span className="block text-[9px] uppercase tracking-[.12em] text-ink/45">MAE</span><strong className="font-editorial text-2xl font-normal">{forecast.evaluation.mae_log_change_pct.toFixed(2)}%</strong></div><div><span className="block text-[9px] uppercase tracking-[.12em] text-ink/45">RMSE</span><strong className="font-editorial text-2xl font-normal">{forecast.evaluation.rmse_log_change_pct.toFixed(2)}%</strong></div>{forecast.evaluation.mae_rupiah_per_kg != null && <div className="col-span-2 text-xs text-ink/60">MAE harga acuan: Rp {formatMoney(forecast.evaluation.mae_rupiah_per_kg)}/kg</div>}</div>
-        <p className="mt-3 text-[10px] leading-5 text-amber-900/80">{forecast.evaluation.warning}</p>
-      </div> : <div className="mt-6 rounded-2xl border border-amber-800/20 bg-amber-100/60 p-4 text-[10px] leading-5 text-amber-950/80">{forecast.evaluation?.warning || "Metrik historis untuk horizon ini belum tersedia."}</div>}
-      {forecast.warning && <p className="mt-3 rounded-xl bg-amber-100/60 px-4 py-3 text-[10px] leading-5 text-amber-950/80">{forecast.warning}</p>}
-      <div className="mt-8 rounded-2xl border border-ink/10 bg-[#f7f6f0] p-4 md:p-6">
-        <div className="mb-4 flex items-center justify-between"><div><span className="text-[9px] uppercase tracking-[.18em] text-ink/45">Harga nasional</span><h4 className="font-editorial text-2xl">Riwayat & kemungkinan</h4></div><div className="flex flex-wrap gap-4 text-[9px] text-ink/55"><span className="flex items-center gap-2"><i className="h-[2px] w-5 bg-forest" />Aktual</span><span className="flex items-center gap-2"><i className="h-[2px] w-5 border-t-2 border-dashed border-forest" />Proyeksi</span></div></div>
-        <div className="relative">
-          <svg viewBox="0 0 720 250" className="chart-svg h-auto w-full" role="img" aria-label={`Riwayat dan proyeksi harga ${forecast.commodity || commodityName}`}>
-            {[55, 110, 165, 220].map((y) => <line key={y} x1="0" y1={y} x2="720" y2={y} stroke="#dddcd2" strokeWidth="1" />)}
-            {interval && <line x1={lowerX} y1={Math.min(lowerY, upperY)} x2={lowerX} y2={Math.max(lowerY, upperY)} stroke="#bbcb9e" strokeWidth="14" strokeLinecap="round" />}
-            <line x1={pointFor(forecastStart, history.at(-1)?.price ?? 0, bounds)[0]} y1="10" x2={pointFor(forecastStart, history.at(-1)?.price ?? 0, bounds)[0]} y2="230" stroke="#9a9e91" strokeWidth="1" strokeDasharray="4 7" />
-            <path d={historyPath} fill="none" stroke="#477052" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
-            <path ref={lineRef} d={forecastPath} fill="none" stroke="#214b35" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" strokeDasharray="8 7" />
-            <circle cx={targetX} cy={targetY} r="6" fill="#d5ed66" stroke="#214b35" strokeWidth="3" />
-            {interval && <><circle cx={lowerX} cy={upperY} r="3" fill="#789447" /><circle cx={lowerX} cy={lowerY} r="3" fill="#789447" /></>}
-          </svg>
+
+      {isNaiveForecast && <p className="forecast-warning mt-5">Model Naive memakai asumsi harga tidak berubah dari catatan terakhir. Karena itu, proyeksi {forecast.horizon_business_days} hari ini datar di Rp {formatMoney(forecast.price_point_rupiah_per_kg)}/kg.</p>}
+      {forecast.warning && <p className="forecast-warning mt-3">{forecast.warning}</p>}
+      <details className="forecast-path-details">
+        <summary><span>Jalur harga per hari</span><span>{path.length} hari <i>＋</i></span></summary>
+        <div className="grid max-h-[28rem] grid-cols-2 gap-2 overflow-y-auto pt-4 pr-2 sm:grid-cols-3 lg:grid-cols-5">
+          {path.slice(0, visiblePathCount).map((item, index) => <div key={item.date} className="joblib-day-cell"><span>Hari {index + 1} · {formatDate(item.date)}</span><strong>{formatMoney(item.price)}</strong></div>)}
         </div>
-        <div className="mt-3 flex justify-between gap-4 text-[9px] text-ink/50"><span>{formatDate(history[0]?.date)}</span><span>Mulai proyeksi</span><span>{formatDate(path.at(-1)?.date)}</span></div>
-      </div>
-      <div className="mt-6">
-        <div className="mb-3 flex items-baseline justify-between gap-4"><h4 className="font-editorial text-2xl">Jalur per hari</h4><span className="text-[9px] uppercase tracking-[.14em] text-ink/45">Harga proyeksi · Rp/kg</span></div>
-        <div className="grid max-h-[28rem] grid-cols-2 gap-2 overflow-y-auto pr-2 sm:grid-cols-3 lg:grid-cols-5">
-          {path.slice(0, visiblePathCount).map((item, index) => (
-            <div key={item.date} className="rounded-xl border border-ink/10 bg-[#f7f6f0] px-3 py-3">
-              <span className="block text-[9px] uppercase tracking-[.12em] text-ink/45">Hari {index + 1} · {formatDate(item.date)}</span>
-              <strong className="mt-1 block font-editorial text-lg font-normal">{formatMoney(item.price)}</strong>
-            </div>
-          ))}
-        </div>
-        {visiblePathCount < path.length && <button type="button" onClick={() => setVisiblePathCount((count) => count + 40)} className="mt-3 rounded-full border border-ink/20 px-4 py-2 text-[10px] text-ink/70">Tampilkan 40 hari berikutnya ({path.length - visiblePathCount} tersisa)</button>}
-      </div>
-      <p className="mt-4 text-[10px] leading-5 text-ink/50">{interval ? "Rentang ditampilkan pada tanggal sasaran. Ini interval empiris dari backtest, bukan jaminan harga." : "Untuk horizon di atas 5 hari, hasil adalah jalur titik tanpa rentang interval yang tervalidasi."}</p>
+        {visiblePathCount < path.length && <button type="button" onClick={() => setVisiblePathCount((count) => count + 40)} className="forecast-more-days">Tampilkan 40 hari berikutnya ({path.length - visiblePathCount} tersisa)</button>}
+      </details>
+      <p className="forecast-method-note">Prediksi dihitung rekursif satu langkah per hari kerja. {interval ? "Rentang ditampilkan pada tanggal sasaran dan berasal dari backtest." : "Untuk horizon di atas 5 hari, hasil adalah jalur titik tanpa rentang interval tervalidasi."}</p>
     </div>
   );
 }

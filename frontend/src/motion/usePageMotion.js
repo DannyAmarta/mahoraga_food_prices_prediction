@@ -48,8 +48,6 @@ export function usePageMotion(pageRef) {
     const horizonChartLabels = many(".horizon-chart-group text");
     const meridianBridge = one("[data-meridian-bridge]");
     const revealItems = many("[data-reveal]");
-    const methodRows = many("[data-method-row]");
-    const commodityTiles = many("[data-commodity-grid] > *");
     const eventTiles = many("[data-event-card]");
     const eventSpatialTypes = many("[data-event-spatial-type]");
     const eventSection = one("[data-event-section]");
@@ -63,7 +61,6 @@ export function usePageMotion(pageRef) {
     const eventOutroKicker = one("[data-event-outro-kicker]");
     const eventOutroLines = many("[data-event-outro-line]");
     const eventOutroCopy = one("[data-event-outro-copy]");
-    const eventExitWash = one("[data-event-exit-wash]");
     const eventProgress = one("[data-event-progress]");
     const eventDepthReadout = one("[data-event-depth]");
     const eventVelocityReadout = one("[data-event-velocity]");
@@ -245,23 +242,6 @@ export function usePageMotion(pageRef) {
         if (meridianBridge) horizonEntrance.fromTo(meridianBridge, { scaleX: 0, transformOrigin: "left center" }, { scaleX: 1, ease: "none" }, 0);
       }
 
-      const methodTrack = one("[data-method-track]");
-      if (methodRows.length && methodTrack) gsap.fromTo(methodRows, { x: -22, autoAlpha: 0 }, {
-        x: 0,
-        autoAlpha: 1,
-        ease: "none",
-        stagger: 0.1,
-        scrollTrigger: { trigger: methodTrack, start: "top 84%", end: "bottom 58%", scrub: 0.55 },
-      });
-
-      if (commodityTiles.length) gsap.fromTo(commodityTiles, { y: 24, autoAlpha: 0 }, {
-        y: 0,
-        autoAlpha: 1,
-        stagger: 0.07,
-        ease: "none",
-        scrollTrigger: { trigger: one("[data-commodity-grid]"), start: "top 88%", end: "top 54%", scrub: 0.55 },
-      });
-
       if (eventTiles.length && eventStage && eventWorld && wide) {
         const cardCount = eventTiles.filter((card) => card.dataset.eventCopy === "0").length;
         const loopCount = 2;
@@ -419,31 +399,6 @@ export function usePageMotion(pageRef) {
           { x: 0, y: 0, autoAlpha: 1, ease: "none" }, 0.58);
       }
 
-      if (eventExitWash && eventSection) {
-        gsap.fromTo(eventExitWash, { yPercent: 100 }, {
-          yPercent: -100,
-          ease: "none",
-          scrollTrigger: {
-            trigger: eventSection,
-            start: "bottom bottom",
-            end: "bottom -70%",
-            scrub: 0.9,
-            invalidateOnRefresh: true,
-            onUpdate: (self) => {
-              eventExitWash.style.visibility = self.progress > 0 && self.progress < 1 ? "visible" : "hidden";
-            },
-          },
-        });
-      }
-
-      const coverageNumbers = many(".coverage-number");
-      if (coverageNumbers.length) gsap.fromTo(coverageNumbers, { y: 16, autoAlpha: 0 }, {
-        y: 0,
-        autoAlpha: 1,
-        stagger: 0.08,
-        ease: "none",
-        scrollTrigger: { trigger: one("#cakupan"), start: "top 78%", end: "top 42%", scrub: 0.55 },
-      });
 
       if (orbit) gsap.to(orbit, {
         rotate: 28,
@@ -480,6 +435,8 @@ export function usePageMotion(pageRef) {
       };
     });
 
-    return () => media.revert();
+    return () => {
+      media.revert();
+    };
   }, { scope: pageRef });
 }

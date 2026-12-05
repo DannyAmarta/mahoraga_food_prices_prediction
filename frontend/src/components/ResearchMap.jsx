@@ -288,13 +288,26 @@ export default function ResearchMap({ province: selectedProvince, onProvinceChan
           </div>
 
           <aside className="map-inspector border-t border-ink/15 pt-5 lg:sticky lg:top-24 lg:border-l lg:border-t-0 lg:pl-7 lg:pt-0" aria-live="polite" data-map-inspector>
-            <label htmlFor="map-commodity" className="block text-[10px] uppercase tracking-[.16em] text-ink/50" data-inspector-label>Komoditas</label>
-            <div className="relative mt-1 border-b border-ink/20">
-              <select id="map-commodity" value={commodityId} onChange={(event) => changeCommodity(event.target.value)} className="w-full appearance-none bg-transparent py-2 pr-7 font-editorial text-xl text-ink outline-none focus:border-forest">
-                {commodityOptions.map(([id, name]) => <option key={id} value={id}>{name}</option>)}
-              </select>
-              <span className="pointer-events-none absolute right-1 top-2 text-ink/55" aria-hidden="true">⌄</span>
-            </div>
+            <p id="map-commodity-label" className="block text-[10px] uppercase tracking-[.16em] text-ink/50" data-inspector-label>Komoditas</p>
+            <details className="map-commodity-control map-commodity-dropdown mt-1">
+              <summary className="map-commodity-summary">
+                <span className="min-w-0 truncate font-editorial text-lg text-ink">{selectedCommodity}</span>
+                <span className="map-commodity-chevron shrink-0" aria-hidden="true">⌄</span>
+              </summary>
+              <div className="map-commodity-options mt-2" role="listbox" aria-labelledby="map-commodity-label">
+                {commodityOptions.map(([id, name], index) => {
+                  const selected = id === commodityId;
+                  return <button key={id} type="button" role="option" aria-selected={selected} className={`map-commodity-option ${selected ? "is-selected" : ""}`} onClick={(event) => {
+                    changeCommodity(id);
+                    event.currentTarget.closest("details")?.removeAttribute("open");
+                  }}>
+                    <span className="map-commodity-number">{String(index + 1).padStart(2, "0")}</span>
+                    <span className="min-w-0 flex-1">{name}</span>
+                    <span className="map-commodity-check" aria-hidden="true">{selected ? "✓" : ""}</span>
+                  </button>;
+                })}
+              </div>
+            </details>
 
             <div className="mt-7" data-inspector-content>
               <span className="text-[10px] uppercase tracking-[.16em] text-ink/50" data-inspector-reveal>Provinsi terpilih</span>
