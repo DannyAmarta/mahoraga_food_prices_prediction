@@ -40,7 +40,7 @@ export default function ForecastPanel({ forecast, loading, commodityName, modelN
       if (!placeholderPath) return;
       const length = placeholderPath.getTotalLength();
       const reveal = gsap.timeline({ paused: true });
-      reveal.fromTo(placeholderPath, { strokeDasharray: length, strokeDashoffset: length }, { strokeDashoffset: 0, duration: 2.8, ease: "none" }, 0);
+      reveal.fromTo(placeholderPath, { strokeDasharray: length, strokeDashoffset: length }, { strokeDashoffset: 0, duration: 1.65, ease: "none" }, 0);
       let cursorMotion;
       if (placeholderCursor) {
         const cursorProgress = { length: 0 };
@@ -52,13 +52,13 @@ export default function ForecastPanel({ forecast, loading, commodityName, modelN
         moveCursor();
         gsap.set(placeholderCursor, { autoAlpha: 0, scale: 0.6, transformOrigin: "center center" });
         reveal.to(placeholderCursor, { autoAlpha: 1, scale: 1, duration: 0.3, ease: "power2.out" }, 0.05);
-        cursorMotion = gsap.to(cursorProgress, { length, duration: 2.8, ease: "none", repeat: -1, yoyo: true, paused: true, onUpdate: moveCursor });
+        cursorMotion = gsap.to(cursorProgress, { length, duration: 1.65, ease: "none", repeat: -1, yoyo: true, paused: true, onUpdate: moveCursor });
       }
       if (placeholderPoint) {
-        reveal.fromTo(placeholderPoint, { scale: 0.55, autoAlpha: 0, transformOrigin: "center center" }, { scale: 1, autoAlpha: 1, duration: 0.55, ease: "back.out(2.2)" }, 2.45);
+        reveal.fromTo(placeholderPoint, { scale: 0.55, autoAlpha: 0, transformOrigin: "center center" }, { scale: 1, autoAlpha: 1, duration: 0.42, ease: "back.out(2.2)" }, 1.42);
         reveal.to(placeholderPoint, { scale: 1.35, duration: 0.4, repeat: 2, yoyo: true, ease: "sine.inOut" }, "<+0.1");
       }
-      if (placeholderCopy) reveal.from(placeholderCopy, { y: 24, autoAlpha: 0, filter: "blur(8px)", duration: 0.95, ease: "power3.out" }, 0.4);
+      if (placeholderCopy) reveal.from(placeholderCopy, { y: 24, autoAlpha: 0, filter: "blur(8px)", duration: 0.68, ease: "power3.out" }, 0.24);
       const enter = () => { reveal.restart(); cursorMotion?.restart(); };
       const leave = () => { reveal.pause(0); cursorMotion?.pause(0); };
       const observer = new IntersectionObserver((entries) => {
@@ -70,9 +70,9 @@ export default function ForecastPanel({ forecast, loading, commodityName, modelN
 
     if (!lineRef.current) return;
     const length = lineRef.current.getTotalLength();
-    gsap.fromTo(lineRef.current, { strokeDasharray: length, strokeDashoffset: length }, { strokeDashoffset: 0, duration: 2.6, ease: "none" });
-    gsap.fromTo(".forecast-chart-stage", { y: 30, autoAlpha: 0, filter: "blur(7px)" }, { y: 0, autoAlpha: 1, filter: "blur(0px)", duration: 1.05, ease: "power3.out" });
-    gsap.fromTo(".forecast-insights > *", { y: 24, autoAlpha: 0, filter: "blur(5px)" }, { y: 0, autoAlpha: 1, filter: "blur(0px)", duration: 0.9, stagger: 0.18, ease: "power3.out" });
+    gsap.fromTo(lineRef.current, { strokeDasharray: length, strokeDashoffset: length }, { strokeDashoffset: 0, duration: 1.55, ease: "none" });
+    gsap.fromTo(".forecast-chart-stage", { y: 30, autoAlpha: 0, filter: "blur(7px)" }, { y: 0, autoAlpha: 1, filter: "blur(0px)", duration: 0.72, ease: "power3.out" });
+    gsap.fromTo(".forecast-insights > *", { y: 24, autoAlpha: 0, filter: "blur(5px)" }, { y: 0, autoAlpha: 1, filter: "blur(0px)", duration: 0.66, stagger: 0.12, ease: "power3.out" });
     ScrollTrigger.refresh();
   }, { scope: panelRef, dependencies: [forecast] });
 

@@ -179,8 +179,8 @@ export default function App() {
       </div>
 
       <header className={`site-nav fixed inset-x-0 top-0 z-40 flex items-center justify-between px-5 py-4 md:px-10 ${activeChapter === "konteks" ? "is-inverse" : ""}`} data-nav>
-        <a href="#atas" className="group flex shrink-0 items-center gap-3" aria-label="Ruang Pangan, ke awal halaman">
-          <span className="grid size-9 place-items-center rounded-full border border-current/25 font-editorial text-lg">R</span>
+        <a href="#atas" className="group flex shrink-0 items-center gap-3" aria-label="Mahoraga — Ruang Pangan, ke awal halaman">
+          <img src="/assets/Mahoraga.webp" alt="Mahoraga" className="h-10 w-auto object-contain" />
           <span className="hidden text-[11px] font-semibold uppercase tracking-[.18em] sm:inline">Ruang Pangan</span>
         </a>
         <nav className="hidden items-center gap-4 text-[11px] lg:flex" aria-label="Navigasi bab">

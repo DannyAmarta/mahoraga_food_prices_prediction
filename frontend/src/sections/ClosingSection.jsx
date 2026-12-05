@@ -34,12 +34,16 @@ export default function ClosingSection() {
     timeline.fromTo("[data-closing-thanks]", { autoAlpha: 0, letterSpacing: ".2em" }, {
       autoAlpha: 1, letterSpacing: ".12em", duration: 1.25,
     }, "-=0.18");
+    timeline.fromTo("[data-closing-mahoraga]", { y: 30, autoAlpha: 0 }, {
+      y: 0, autoAlpha: 1, duration: 1.5, ease: "power2.out",
+    }, "-=0.7");
 
     gsap.set("[data-closing-kicker]", { y: 12, autoAlpha: 0, letterSpacing: ".34em" });
     gsap.set(titleLines, { yPercent: 112, autoAlpha: 0, filter: "blur(7px)" });
     gsap.set("[data-closing-copy]", { y: 20, autoAlpha: 0, filter: "blur(4px)" });
     gsap.set(goals, { y: 18, autoAlpha: 0 });
     gsap.set("[data-closing-thanks]", { autoAlpha: 0, letterSpacing: ".2em" });
+    gsap.set("[data-closing-mahoraga]", { y: 30, autoAlpha: 0 });
 
     const sourceStamp = section.querySelector("[data-closing-source]");
     const stampTimeline = gsap.timeline({ paused: true });
@@ -91,54 +95,59 @@ export default function ClosingSection() {
     <section ref={sectionRef} className="closing-section relative overflow-hidden px-5 py-24 md:px-10 md:py-36" data-closing>
       <div className="closing-orbit absolute -right-24 -top-20 size-[32rem] rounded-full border border-forest/10 md:right-10 md:top-0" aria-hidden="true" />
       <div className="relative mx-auto max-w-[1440px]">
-        <p className="eyebrow" data-closing-kicker>Konteks · Inefficient logistics and supply chains</p>
+        <div className="grid items-center gap-8 md:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] md:gap-10 xl:gap-16">
+          <div className="min-w-0">
+            <p className="eyebrow" data-closing-kicker>Konteks · Inefficient logistics and supply chains</p>
 
-        <h2 className="mt-7 max-w-6xl font-editorial text-[clamp(2.75rem,6.4vw,6.5rem)] leading-[.9] tracking-[-.055em]" aria-label="Harga memberi sinyal. Rantai pasok menentukan seberapa jauh dampaknya.">
-          <span className="closing-line-mask block overflow-hidden pb-1"><span className="inline-block" data-closing-line>Harga memberi sinyal.</span></span>
-          <span className="closing-line-mask block overflow-hidden pb-1"><span className="inline-block" data-closing-line>Rantai pasok menentukan</span></span>
-          <span className="closing-line-mask block overflow-hidden pb-1 pl-[7vw]"><em className="inline-block text-forest/60" data-closing-line>seberapa jauh dampaknya.</em></span>
-        </h2>
+            <h2 className="relative z-10 mt-7 max-w-6xl font-editorial text-[clamp(2.25rem,4.5vw,5.5rem)] leading-[.92] tracking-[-.055em]" aria-label="Harga memberi sinyal. Rantai pasok menentukan seberapa jauh dampaknya.">
+              <span className="closing-line-mask block overflow-hidden pb-1"><span className="inline-block" data-closing-line>Harga memberi sinyal.</span></span>
+              <span className="closing-line-mask block overflow-hidden pb-1"><span className="inline-block" data-closing-line>Rantai pasok menentukan</span></span>
+              <span className="closing-line-mask block overflow-hidden pb-1 pl-[2vw]"><em className="inline-block text-forest/60" data-closing-line>seberapa jauh dampaknya.</em></span>
+            </h2>
 
-        <div className="mt-10 grid gap-10 border-t border-ink/15 pt-7 md:mt-14 md:grid-cols-[minmax(0,1fr)_minmax(20rem,.8fr)] md:gap-16 md:pt-9">
-          <p className="max-w-2xl text-sm leading-7 text-ink/65 md:text-base md:leading-8" data-closing-copy>
-            Ketika distribusi menghadapi hambatan, perubahan harga dapat terasa berbeda antardaerah. Proyek ini membandingkan harga di 34 provinsi dan menampilkan proyeksi nasional jangka pendek. Data yang tersedia belum mengukur biaya logistik, jadi belum bisa memastikan penyebab perbedaan tersebut.
-          </p>
+            <div className="mt-8 border-t border-ink/15 pt-6 md:mt-10 md:pt-7">
+              <p className="max-w-2xl text-sm leading-7 text-ink/65 md:text-base md:leading-8" data-closing-copy>
+                Ketika distribusi menghadapi hambatan, perubahan harga dapat terasa berbeda antardaerah. Proyek ini membandingkan harga di 34 provinsi dan menampilkan proyeksi nasional jangka pendek. Data yang tersedia belum mengukur biaya logistik, jadi belum bisa memastikan penyebab perbedaan tersebut.
+              </p>
 
-          <div className="grid gap-3 sm:grid-cols-2">
-            <article className="closing-goal border border-ink/15 bg-white/25 p-5 md:p-6" data-closing-goal>
-              <span className="eyebrow text-forest">#9 · SDG</span>
-              <h3 className="mt-4 font-editorial text-xl leading-tight text-ink md:text-2xl">Industry, Innovation and Infrastructure</h3>
-              <p className="mt-3 text-xs leading-5 text-ink/55">Infrastruktur dan inovasi untuk mendukung rantai pasok pangan yang lebih tangguh.</p>
-            </article>
-            <article className="closing-goal border border-ink/15 bg-white/25 p-5 md:p-6" data-closing-goal>
-              <span className="eyebrow text-forest">#11 · SDG</span>
-              <h3 className="mt-4 font-editorial text-xl leading-tight text-ink md:text-2xl">Sustainable Cities and Communities</h3>
-              <p className="mt-3 text-xs leading-5 text-ink/55">Memahami perubahan harga sebagai bagian dari ketahanan komunitas.</p>
-            </article>
+              <div className="mt-7 grid gap-3 sm:grid-cols-2">
+                <article className="closing-goal border border-ink/15 bg-white/25 p-5 md:p-6" data-closing-goal>
+                  <span className="eyebrow text-forest">#9 · SDG</span>
+                  <h3 className="mt-4 font-editorial text-xl leading-tight text-ink md:text-2xl">Industry, Innovation and Infrastructure</h3>
+                  <p className="mt-3 text-xs leading-5 text-ink/55">Infrastruktur dan inovasi untuk mendukung rantai pasok pangan yang lebih tangguh.</p>
+                </article>
+                <article className="closing-goal border border-ink/15 bg-white/25 p-5 md:p-6" data-closing-goal>
+                  <span className="eyebrow text-forest">#11 · SDG</span>
+                  <h3 className="mt-4 font-editorial text-xl leading-tight text-ink md:text-2xl">Sustainable Cities and Communities</h3>
+                  <p className="mt-3 text-xs leading-5 text-ink/55">Memahami perubahan harga sebagai bagian dari ketahanan komunitas.</p>
+                </article>
+              </div>
+            </div>
+
+            <div className="mt-10 flex flex-col gap-6 border-t border-ink/15 pt-6 sm:flex-row sm:items-end sm:justify-between md:mt-12">
+              <a
+                href="https://github.com/DannyAmarta/mahoraga_food_prices_prediction"
+                target="_blank"
+                rel="noreferrer"
+                className="closing-source-stamp group relative inline-flex w-fit items-center gap-3 border-2 border-double border-forest/55 bg-paper/80 px-4 py-3 text-forest shadow-[0_3px_0_0_rgba(41,73,54,0.16)] transition-shadow hover:shadow-[0_5px_0_0_rgba(41,73,54,0.2)]"
+                data-closing-source
+              >
+                <img src="/assets/Mahoraga.webp" alt="" aria-hidden="true" className="h-10 w-auto shrink-0 object-contain" />
+                <span className="flex flex-col gap-1 text-left">
+                  <span className="font-editorial text-lg leading-none">View the project on GitHub</span>
+                  <span className="text-[8px] uppercase tracking-[.2em] text-ink/45">Open source · project repository</span>
+                </span>
+                <span className="ml-2 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" aria-hidden="true">↗</span>
+              </a>
+
+              <div className="flex items-end justify-between gap-4 sm:ml-auto sm:justify-end">
+                <p className="font-editorial text-lg italic text-ink/60" data-closing-thanks>Thanks for stopping by.</p>
+              </div>
+            </div>
           </div>
-        </div>
 
-        <div className="mt-12 flex flex-col gap-6 border-t border-ink/15 pt-6 sm:flex-row sm:items-end sm:justify-between md:mt-16">
-          <a
-            href="https://github.com/DannyAmarta/mahoraga_food_prices_prediction"
-            target="_blank"
-            rel="noreferrer"
-            className="closing-source-stamp group relative inline-flex w-fit items-center gap-3 border-2 border-double border-forest/55 bg-paper/80 px-4 py-3 text-forest shadow-[0_3px_0_0_rgba(41,73,54,0.16)] transition-shadow hover:shadow-[0_5px_0_0_rgba(41,73,54,0.2)]"
-            data-closing-source
-          >
-            <span className="relative grid size-10 shrink-0 place-items-center rounded-full border border-forest/45 font-editorial text-xs italic tracking-[.08em]" aria-hidden="true">
-              <span className="absolute -inset-1 rounded-full border border-forest/35 opacity-0" data-stamp-echo />
-              RP
-            </span>
-            <span className="flex flex-col gap-1 text-left">
-              <span className="font-editorial text-lg leading-none">View the project on GitHub</span>
-              <span className="text-[8px] uppercase tracking-[.2em] text-ink/45">Open source · project repository</span>
-            </span>
-            <span className="ml-2 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" aria-hidden="true">↗</span>
-          </a>
-
-          <div className="flex flex-col gap-2 sm:items-end">
-            <p className="font-editorial text-lg italic text-ink/60" data-closing-thanks>Thanks for stopping by.</p>
+          <div className="flex items-center justify-center md:self-stretch">
+            <img src="/assets/Mahoraga.webp" alt="Mahoraga" loading="lazy" decoding="async" className="closing-mahoraga h-56 w-auto object-contain object-bottom sm:h-64 md:h-[clamp(28rem,45vw,42rem)]" data-closing-mahoraga />
           </div>
         </div>
       </div>
