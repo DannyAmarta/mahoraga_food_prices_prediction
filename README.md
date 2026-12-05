@@ -247,14 +247,51 @@ Secara gabungan terdapat 295 dari 325 interval yang mencakup aktual (90,8%); agr
 
 Parameter LightGBM dan LSTM saat ini berjalan dengan konfigurasi CPU. ARIMA juga tetap CPU. Belum ada sakelar GPU notebook yang dikonfigurasi atau divalidasi.
 
-## Aplikasi prediksi lokal (eksperimental)
+## Aplikasi web lokal (eksperimental)
 
-Eksperimen rekursif multi-horizon tersedia di `06_recursive_horizon.ipynb`; evaluasi intervalnya ada di `07_multi_step_intervals.ipynb`; perbandingan kandidat ada di `09_joblib_evaluation.ipynb`; seleksi dan artefak final ada di `10_final_joblib.ipynb`. Jalankan 06, 07, dan 09 berurutan, lalu 10 untuk membuat snapshot Joblib final. Gunakan 08 hanya untuk artefak pembanding lama.
+Aplikasi terdiri dari frontend React/Vite di `frontend/` dan backend FastAPI di root repo. Frontend adalah halaman editorial interaktif berbahasa Indonesia untuk menjelajahi temuan riset, evaluasi kandidat model, proyeksi harga Joblib, serta perbandingan harga provinsi. Backend menyajikan metadata dan inferensi dari artefak lokal. Aplikasi tidak melatih ulang model ketika dibuka dan belum ditujukan sebagai layanan publik atau operasional.
 
-Dengan environment Python 3.11 yang dependensinya sudah terpasang, jalankan dari folder repo:
+### Isi frontend
+
+Bagian bernomor di antarmuka mengikuti urutan riset:
+
+1. **02 — Sebaran harga** (`#hasil-horizon`) — peta interaktif 34 provinsi, pilihan komoditas, horizon evaluasi, dan panel harga provinsi.
+2. **03 — Harga melewati banyak musim** — jendela pandemi, krisis minyak goreng/HET, perubahan BBM, El Niño, dan Ramadan–Lebaran, beserta cara membaca analisisnya.
+3. **04 — Transparansi** — penjelasan alur eksperimen dan metode interval.
+4. **05 — Evaluasi kandidat model** (`#cakupan`) — grafik kinerja enam kandidat, dapat difilter menurut komoditas, horizon atau periode, dan metrik yang tersedia.
+5. **06 — Prediksi langsung dari Joblib** (`#joblib`) — pilih komoditas dan horizon hari kerja, lalu lihat harga sasaran, jalur proyeksi, interval jika tersedia, dan metrik historis.
+6. **07 — Perbandingan antardaerah** (`#riwayat`) — pilih salah satu dari lima komoditas untuk membandingkan seri bulanan pada 34 provinsi.
+
+Halaman juga memuat hero pembuka, transisi editorial antarbab, penutup, dan footer; elemen-elemen itu tidak memakai nomor bab.
+
+Peta dan grafik perbandingan provinsi adalah visualisasi data historis, bukan prediksi harga provinsi. Peta memakai snapshot harga provinsi yang disimpan di `frontend/src/data/`; grafik riwayat memakai agregasi bulanan dari data provinsi. Titik bulanan menggunakan observasi terakhir yang tersedia pada bulan itu dan nilai yang kosong tidak diinterpolasi.
+
+### Menjalankan aplikasi
+
+Gunakan CPython 3.11 untuk backend. Siapkan environment dan pasang dependency Python sesuai bagian [Menyiapkan dan menjalankan](#menyiapkan-dan-menjalankan), kemudian di terminal pertama dari root repo jalankan:
 
 ```powershell
 python app.py
 ```
 
-Buka `http://127.0.0.1:8000`. Antarmuka menerima komoditas dan horizon 1–5 hari kerja; tanggal sasaran dihitung dari tanggal data terakhir dengan kalender Senin–Jumat tanpa pengecualian hari libur nasional. Backend menyediakan `GET /api/meta` dan `POST /api/predict`. Hasil adalah snapshot eksperimen, bukan layanan langsung yang melatih ulang saat dibuka. Prosedur pembaruan dan validasi tercatat di [MODEL_MAINTENANCE.md](MODEL_MAINTENANCE.md).
+Di terminal kedua, jalankan frontend:
+
+```powershell
+cd frontend
+npm install
+npm run dev
+```
+
+Buka `http://127.0.0.1:5173`. Server Vite meneruskan permintaan `/api/*` ke backend `http://127.0.0.1:8000`. Backend juga menyajikan UI statis lama di `http://127.0.0.1:8000`; untuk frontend React terbaru gunakan alamat Vite. Perintah `npm run build` membuat hasil build produksi di `frontend/dist`, sedangkan `npm run preview` menyajikan build tersebut untuk pratinjau lokal.
+
+Frontend menggunakan React, Vite, Tailwind CSS, GSAP, dan ScrollTrigger. Komponen halaman berada di `frontend/src/sections/` dan `frontend/src/components/`, animasi per bagian berada di `frontend/src/motion/`, visualisasi dan snapshot JSON lokal berada di `frontend/src/components/` dan `frontend/src/data/`, serta token/gaya khusus berada di `frontend/src/style.css`. Aset gambar lokal tersimpan di `frontend/public/assets/`; video hero menggunakan sumber eksternal dengan poster lokal sebagai fallback.
+
+### Integrasi API dan batas proyeksi
+
+- `GET /health` memeriksa proses backend.
+- `GET /api/meta` memuat daftar komoditas, tanggal data terakhir, kalender, strategi terpilih per komoditas, dan batas horizon interval yang tersedia.
+- `POST /api/predict` menerima JSON seperti `{"commodity":"com_1","horizon":5}`. `horizon` adalah bilangan bulat hari kerja positif.
+
+Frontend menyediakan pilihan cepat 1, 5, dan 20 hari serta input horizon kustom. Backend menghitung jalur satu langkah per hari kerja dan tidak menerapkan batas horizon produk tetap; tanggal mengikuti kalender Senin–Jumat tanpa mengecualikan hari libur nasional. Interval empiris 90% dari artefak hanya tersedia sampai horizon kalibrasi yang dikirim oleh `/api/meta` (saat ini horizon 1–5); di luar itu UI menampilkan jalur titik dan memberi keterangan bahwa interval tidak tersedia. Evaluasi historis untuk horizon 1–5 berasal dari holdout strategi Joblib terpilih, sementara metrik horizon 6–365 berasal dari benchmark Recursive LightGBM notebook 06 dan bukan strategi yang menghasilkan proyeksi itu. Di atas 365 hari, metrik historis tidak ditampilkan.
+
+API menggunakan `artifacts/food_price_model.joblib`. Lokasi artefak dapat diganti dengan `FOOD_PRICE_ARTIFACT`; host dan port backend dapat diatur dengan `FOOD_PRICE_HOST` dan `FOOD_PRICE_PORT` (default `127.0.0.1:8000`). Tanpa artefak yang valid, halaman tetap dapat dibuka, tetapi metadata dan proyeksi model tidak tersedia. Untuk memperbarui artefak final, jalankan notebook 09 dan 10 sesuai alur di atas; notebook 08 membuat artefak pembanding lama dan dapat menimpa artefak final.

@@ -1,16 +1,16 @@
-# Frontend demo — React, Tailwind, GSAP
+# Frontend Ruang Pangan
 
-Frontend baru berdiri di `frontend/` dan tidak mengubah berkas sumber dalam `../DESIGN(DO NOT CHANGE)/`. Aplikasi memakai Vite untuk dev server, Tailwind utility classes pada JSX, dan GSAP/ScrollTrigger untuk timeline serta animasi scroll. Pinned scene menggunakan scrub progresif agar gerak gambar dan teks mengikuti scroll dengan lembut.
+Frontend React untuk menjelajahi hasil riset harga pangan Indonesia dan mencoba proyeksi dari artefak Joblib lokal. Dokumentasi proyek, alur eksperimen, data, dan keterbatasan model ada di [README utama](../README.md).
 
-## Menjalankan demo
+## Menjalankan secara lokal
 
-Terminal pertama, dari root repo, jalankan backend model:
+Frontend memerlukan backend FastAPI untuk memuat metadata model dan menjalankan proyeksi. Jalankan backend dari root repo di terminal pertama:
 
 ```powershell
 python app.py
 ```
 
-Terminal kedua:
+Di terminal kedua, jalankan Vite:
 
 ```powershell
 cd frontend
@@ -18,25 +18,45 @@ npm install
 npm run dev
 ```
 
-Buka alamat Vite yang ditampilkan (default `http://127.0.0.1:5173`). Permintaan `/api/*` diteruskan ke backend di `http://127.0.0.1:8000`.
+Buka `http://127.0.0.1:5173`. Vite meneruskan `/api/*` ke `http://127.0.0.1:8000`. Tanpa backend atau artefak Joblib, halaman dan konten berbasis snapshot tetap dapat dilihat, tetapi metadata dan proyeksi model tidak tersedia.
 
-Source frontend dapat dirender tanpa API, tetapi tanggal snapshot, strategi per komoditas, dan hasil proyeksi memerlukan backend beserta dependensinya. Metadata Joblib mengisi pilihan model aktual, level interval nominal, tanggal data, dan status konvergensi ARIMA.
+Perintah lain:
 
-Horizon dapat dimasukkan sebagai bilangan hari kerja positif tanpa batas produk tetap; service memproyeksikan satu langkah per hari sampai tanggal target. Rentang empiris nominal 90% dari artefak hanya tersedia pada horizon 1–5. Setelah itu UI menampilkan jalur titik tanpa menyamarkan rentang yang belum dikalibrasi.
+```powershell
+npm run build
+npm run preview
+```
 
-MAE/RMSE untuk horizon 1–5 berasal dari holdout historis strategi Joblib terpilih (13 origin per kombinasi). Untuk horizon 6–365, angka yang tersedia adalah benchmark Recursive LightGBM notebook 06 per komoditas, bukan metrik strategi Joblib terpilih; UI memberi label dan peringatan ini. Di atas horizon 365 belum ada metrik historis sehingga MAE/RMSE tidak ditampilkan. Semua metrik memakai perubahan log kumulatif, bukan rupiah; backtest historis bukan jaminan akurasi prediksi baru.
+## Isi halaman
 
-Notebook 10 memilih strategi per komoditas dari origin development sebelum 1 Januari 2024 dan mengevaluasi pilihan pada holdout terpisah sebelum melatih snapshot Joblib. Aplikasi tidak melatih ulang model saat dibuka. Prediksi menggunakan seri harga nasional, sehingga artefak ini tidak menyediakan prediksi harga per provinsi untuk divisualisasikan sebagai peta.
+Halaman disusun di `src/App.jsx` dengan bab bernomor berikut:
 
-Video hero memakai file video referensi yang di-host eksternal dan fallback ke gambar poster lokal.
+1. **02 — Sebaran harga**: peta interaktif 34 provinsi, pilihan komoditas dan horizon, serta panel harga provinsi.
+2. **03 — Harga melewati banyak musim**: jendela peristiwa dan konteks pembacaannya.
+3. **04 — Transparansi**: metode eksperimen.
+4. **05 — Evaluasi kandidat model**: enam kandidat dengan pilihan komoditas, horizon/periode, dan metrik.
+5. **06 — Prediksi langsung dari Joblib**: pilihan komoditas, tombol horizon cepat, dan horizon kustom.
+6. **07 — Perbandingan antardaerah**: riwayat bulanan lima komoditas di 34 provinsi.
 
-## Susunan
+Ada juga hero pembuka, transisi editorial, penutup, dan footer yang tidak memakai nomor bab.
 
-- `src/App.jsx`: struktur halaman dan interaksi form prediksi.
-- `src/components/ForecastPanel.jsx`: chart aktual/proyeksi, jalur harga harian, strategi terpilih, dan interval endpoint.
-- `src/components/SiteFooter.jsx`: footer.
-- `src/motion/usePageMotion.js`: intro timeline, pinned hero exit, pinned image reveal, scroll scrub section, stagger, angka, dan interaksi GSAP.
-- `src/style.css`: Tailwind import, token visual, dan beberapa aturan khusus.
-- `public/assets/`: salinan aset visual untuk demo; file template asli tidak dimodifikasi.
+Peta dan riwayat provinsi menggunakan snapshot lokal, bukan endpoint API dan bukan hasil proyeksi harga tingkat provinsi. Grafik bulanan mengambil observasi terakhir yang tersedia untuk setiap bulan; nilai kosong tidak diinterpolasi.
 
-Chart menempatkan interval empiris pada tanggal target saja. Endpoint model memberikan satu rentang untuk horizon yang dipilih, jadi chart tidak menggambarkan rentang itu seolah berlaku di setiap hari antara origin dan target.
+## Proyeksi dan API
+
+Frontend menggunakan `GET /api/meta` untuk mengisi daftar komoditas, tanggal data terakhir, strategi, dan tingkat interval. Saat formulir dikirim, frontend mengirim `POST /api/predict` dengan `commodity` dan `horizon` (bilangan bulat hari kerja positif).
+
+Pilihan cepatnya adalah 1, 5, dan 20 hari. Input kustom menerima horizon positif tanpa batas produk tetap di backend. Jalur harga dihitung rekursif satu langkah per hari kerja; kalender hanya mengecualikan akhir pekan. Interval empiris nominal 90% tersedia sampai batas kalibrasi artefak, saat ini lima hari. UI menjelaskan bahwa horizon di luar batas tersebut hanya menampilkan jalur titik. Evaluasi historis untuk horizon 1–5 berasal dari holdout strategi Joblib terpilih; metrik horizon 6–365 berasal dari benchmark Recursive LightGBM notebook 06; metrik tidak ditampilkan di atas horizon 365.
+
+## Struktur kode
+
+- `src/App.jsx`: komposisi halaman, navigasi, pemuatan metadata, state form, serta permintaan proyeksi.
+- `src/sections/`: bagian hero, temuan, peristiwa, metode, evaluasi, proyeksi, dan penutup.
+- `src/components/`: peta, pemilih komoditas, panel proyeksi, grafik harga, dan footer.
+- `src/motion/`: timeline GSAP, interaksi scroll, dan animasi grafik per bagian.
+- `src/data/`: snapshot peta, riwayat bulanan, bentuk provinsi, dan data kinerja model.
+- `src/style.css`: impor Tailwind, token warna/typography, dan aturan komponen khusus.
+- `public/assets/`: aset gambar lokal; video hero memakai sumber eksternal dan fallback poster lokal.
+- `vite.config.js`: host Vite lokal dan proxy API ke backend.
+
+Teknologi utama: React, Vite, Tailwind CSS, GSAP, dan ScrollTrigger. Sumber dan kontrak API backend dijelaskan di README utama.
